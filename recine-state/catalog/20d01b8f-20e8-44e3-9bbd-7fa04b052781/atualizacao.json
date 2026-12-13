@@ -1,22 +1,21 @@
 {
-  "updatedAt": "2026-12-13T00:09:31.241Z",
+  "updatedAt": "2026-12-13T14:19:34.555Z",
   "coverage": {
-    "start": "2026-12-12",
+    "start": "2026-12-13",
     "end": "2027-01-27"
   },
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-13T00:09:31.241Z"
+      "updatedAt": "2026-12-13T14:19:34.555Z"
     },
     "velox": {
       "status": "ok",
-      "updatedAt": "2026-12-13T00:09:31.241Z"
+      "updatedAt": "2026-12-13T14:19:34.555Z"
     }
   },
   "mock": false,
   "dates": [
-    "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
@@ -44,13 +43,13 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-13T00:09:31.241Z",
+    "attemptedAt": "2026-12-13T14:19:34.555Z",
     "requests": {
       "ingresso": {
         "programming": 6
       },
       "velox": {
-        "programming": 21
+        "programming": 19
       }
     },
     "scopes": {
@@ -58,7 +57,6 @@
         {
           "target": "cinemark-riomar",
           "dates": [
-            "2026-12-12",
             "2026-12-13",
             "2026-12-14",
             "2026-12-15",
@@ -86,12 +84,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 449
+          "sessions": 444
         },
         {
           "target": "uci-shopping-recife",
           "dates": [
-            "2026-12-12",
             "2026-12-13",
             "2026-12-14",
             "2026-12-15",
@@ -114,12 +111,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 293
+          "sessions": 284
         },
         {
           "target": "uci-recife-de-lux",
           "dates": [
-            "2026-12-12",
             "2026-12-13",
             "2026-12-14",
             "2026-12-15",
@@ -134,12 +130,11 @@
             "2026-12-29"
           ],
           "status": "ok",
-          "sessions": 127
+          "sessions": 123
         },
         {
           "target": "uci-tacaruna",
           "dates": [
-            "2026-12-12",
             "2026-12-13",
             "2026-12-14",
             "2026-12-15",
@@ -162,12 +157,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 273
+          "sessions": 264
         },
         {
           "target": "uci-plaza",
           "dates": [
-            "2026-12-12",
             "2026-12-13",
             "2026-12-14",
             "2026-12-15",
@@ -190,12 +184,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 176
+          "sessions": 171
         },
         {
           "target": "kinoplex-boa-vista",
           "dates": [
-            "2026-12-12",
             "2026-12-13",
             "2026-12-14",
             "2026-12-15",
@@ -223,15 +216,14 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 317
+          "sessions": 315
         }
       ],
       "velox": [
         {
           "target": "FJN",
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "dates": [
-            "2026-12-12",
             "2026-12-13",
             "2026-12-14",
             "2026-12-15",
@@ -240,15 +232,6 @@
             "2026-12-18",
             "2026-12-19",
             "2026-12-20"
-          ],
-          "status": "ok",
-          "sessions": 10
-        },
-        {
-          "target": "FJN",
-          "date": "2026-12-13",
-          "dates": [
-            "2026-12-13"
           ],
           "status": "ok",
           "sessions": 7
@@ -318,9 +301,8 @@
         },
         {
           "target": "RSV",
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "dates": [
-            "2026-12-12",
             "2026-12-13",
             "2026-12-14",
             "2026-12-15",
@@ -332,15 +314,6 @@
             "2026-12-21",
             "2026-12-22",
             "2026-12-23"
-          ],
-          "status": "ok",
-          "sessions": 16
-        },
-        {
-          "target": "RSV",
-          "date": "2026-12-13",
-          "dates": [
-            "2026-12-13"
           ],
           "status": "ok",
           "sessions": 16
@@ -471,7 +444,7 @@
         "externalIds": {
           "ingresso": "34380"
         },
-        "reason": "Classificação do fornecedor: Show Musical",
+        "reason": "Show musical transmitido na sessão Live Viewing.",
         "sessions": 8
       },
       {
@@ -479,7 +452,7 @@
         "externalIds": {
           "ingresso": "32896"
         },
-        "reason": "Exibição de espetáculo de balé identificada pelo título e gênero do fornecedor",
+        "reason": "Exibição de espetáculo de balé identificada pelo título e gênero do fornecedor.",
         "sessions": 3
       }
     ]
@@ -487,29 +460,16 @@
   "tmdb": {
     "status": "ok",
     "requests": {
-      "search": 2,
-      "details": 13
+      "search": 0,
+      "details": 0
     },
-    "matched": 79,
+    "matched": 75,
     "ambiguous": 0,
     "unmatched": 0,
     "unchecked": 0,
     "special": 1,
-    "cached": 66,
-    "filled": {
-      "tmdbId": 13,
-      "imdbId": 12,
-      "synopsis": 13,
-      "tmdbOriginalTitle": 13,
-      "originalReleaseYear": 13,
-      "tmdbPosterUrl": 13,
-      "tmdbFallbackPosterUrl": 7,
-      "trailerUrl": 7,
-      "score": 11,
-      "voteCount": 13,
-      "productionCountries": 13,
-      "backdrop": 9
-    },
+    "cached": 76,
+    "filled": {},
     "errors": [],
     "review": [
       {
