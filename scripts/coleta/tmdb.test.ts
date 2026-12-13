@@ -100,7 +100,7 @@ test('TMDB escolhe por evidência, prefere mídias PT-BR, conserva dados locais 
 });
 
 test('pareamentos persistentes preservam IDs de sessão, registram divergências e mantêm a URL antiga como alias', () => {
-  const reference = new URL('../../public/data/real/ec3f0c33-a3b2-431c-bd21-3eb1a3aed0fb/', import.meta.url);
+  const reference = new URL('../../fixtures/catalogo/antes-da-deduplicacao/', import.meta.url);
   return Promise.all(['filmes', 'cinemas', 'sessoes', 'atualizacao'].map(name => readFile(new URL(name + '.json', reference), 'utf8')))
     .then(data => {
       const [movies, cinemas, sessions, update] = data.map(value => JSON.parse(value)) as [
