@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
@@ -50,8 +50,13 @@ test('TMDB escolhe por evidência, prefere mídias PT-BR, conserva dados locais 
         images: { posters: [{ file_path: '/ingles.jpg', iso_639_1: 'en' }, { file_path: '/portugues.jpg', iso_639_1: 'pt' }] },
         translations: { translations: [{ iso_639_1: 'pt', iso_3166_1: 'BR', data: { overview: 'Sinopse brasileira' } }] },
         videos: { results: [
-          { site: 'YouTube', key: '01234567890', type: 'Trailer', iso_639_1: 'en', official: true },
-          { site: 'YouTube', key: 'abcdefghijk', type: 'Trailer', iso_639_1: 'pt', iso_3166_1: 'BR' },
+          { site: 'YouTube', key: '01234567890', name: 'Official Trailer', type: 'Trailer', iso_639_1: 'en', official: true },
+          { site: 'YouTube', key: 'abcdefghijk', name: 'Trailer brasileiro', type: 'Trailer', iso_639_1: 'pt', iso_3166_1: 'BR' },
+          { site: 'YouTube', key: 'abcdefghijk', type: 'Trailer', iso_639_1: 'en' },
+          { site: 'YouTube', key: 'behind12345', name: 'Bastidores', type: 'Behind the Scenes', iso_639_1: 'pt',
+            published_at: '2026-11-22T12:00:00.000Z' },
+          { site: 'YouTube', key: 'inválido', type: 'Trailer' },
+          { site: 'Vimeo', key: '12345678901', type: 'Trailer' },
         ] },
       });
     };
@@ -75,6 +80,11 @@ test('TMDB escolhe por evidência, prefere mídias PT-BR, conserva dados locais 
     assert.equal(matched.tmdbFallbackPosterUrl, 'https://image.tmdb.org/t/p/w500/ingles.jpg');
     assert.equal(matched.providerPosterUrl, base.poster);
     assert.equal(matched.trailerUrl, 'https://www.youtube.com/watch?v=abcdefghijk');
+    assert.deepEqual(matched.tmdbVideos?.map(video => [video.key, video.name, video.type]), [
+      ['abcdefghijk', 'Trailer brasileiro', 'Trailer'], ['01234567890', 'Official Trailer', 'Trailer'],
+      ['behind12345', 'Bastidores', 'Behind the Scenes'],
+    ]);
+    assert.equal(matched.tmdbVideos?.[2].publishedAt, '2026-11-22T12:00:00.000Z');
     assert.equal(matched.isNational, true);
     assert.equal(matched.durationMinutes, 101);
     assert.equal(matched.classification, '14');
@@ -92,8 +102,40 @@ test('TMDB escolhe por evidência, prefere mídias PT-BR, conserva dados locais 
     assert.equal(unavailable.report.status, 'partial');
     assert.equal(unavailable.report.matched, 1);
     assert.equal(unavailable.movies[0].synopsis, matched.synopsis);
+    assert.deepEqual(unavailable.movies[0].tmdbVideos, matched.tmdbVideos);
     assert.equal(unavailable.report.ambiguous, 1);
     assert.equal(unavailable.report.unmatched, 1);
+
+    const partialDetails = await enrichTmdb([base], { path, token, now: new Date('2027-02-01'),
+      fetch: async () => Response.json({ ...pt, overview: 'Sinopse atualizada sem a lista de vídeos' }) });
+    assert.deepEqual(partialDetails.report.requests, { search: 0, details: 1 });
+    assert.equal(partialDetails.movies[0].synopsis, 'Sinopse atualizada sem a lista de vídeos');
+    assert.deepEqual(partialDetails.movies[0].tmdbVideos, matched.tmdbVideos);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
+test('preenche uma vez a lista de vídeos no cache antigo sem revisar o filme já identificado', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'recine-tmdb-videos-'));
+  try {
+    const path = join(dir, 'tmdb.json');
+    const movie = { ...base, tmdbId: 90 };
+    const prior = { checkedAt: when.toISOString(), status: 'matched', fingerprint: 'anterior',
+      data: { tmdbId: 90, synopsis: 'Sinopse preservada' } };
+    await writeFile(path, JSON.stringify({ version: 1, entries: { [movie.id]: prior } }));
+    const options = { path, token: 'test', now: when, preserveMatched: true, fetch: async (url: URL | RequestInfo) => {
+      assert.equal(new URL(String(url)).pathname, '/3/movie/90');
+      return Response.json({ ...pt, overview: 'Outra sinopse', videos: { results: [] } });
+    } };
+    const first = await enrichTmdb([movie], options);
+    assert.deepEqual(first.report.requests, { search: 0, details: 1 });
+    assert.deepEqual(first.movies[0].tmdbVideos, []);
+    assert.equal(first.movies[0].synopsis, prior.data.synopsis);
+
+    const again = await enrichTmdb([movie], options);
+    assert.deepEqual(again.report.requests, { search: 0, details: 0 });
+    assert.deepEqual(again.movies, first.movies);
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

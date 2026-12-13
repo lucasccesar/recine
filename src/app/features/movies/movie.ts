@@ -1,7 +1,7 @@
 import { Title } from '@angular/platform-browser';
 import { ChangeDetectionStrategy, Component, computed, effect, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { LucideArrowDown, LucideArrowLeft, LucideArrowUpRight, LucideCalendarDays, LucideClock3, LucidePlay, LucideStar } from '@lucide/angular';
+import { LucideArrowDown, LucideArrowLeft, LucideArrowUpRight, LucideCalendarDays, LucideClock3, LucideStar } from '@lucide/angular';
 import { ProgrammingStore } from '../../core/services/programming-store';
 import { ScheduleQuery } from '../../core/services/schedule-query';
 import { Watchlist } from '../../core/services/watchlist';
@@ -14,13 +14,14 @@ import { SessionGroup } from '../../shared/components/session-group';
 import { Share } from '../../shared/components/share';
 import { Empty, LoadError, Loading, UpdateIndicator } from '../../shared/components/states';
 import { WatchlistButton } from '../../shared/components/watchlist-button';
+import { MovieVideos } from './movie-videos';
 
 @Component({
   changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [ScheduleQuery],
   imports: [
-    RouterLink, LucideArrowDown, LucideArrowLeft, LucideArrowUpRight, LucideCalendarDays, LucideClock3, LucidePlay, LucideStar,
-    DatePicker, SessionFilters, Poster, Rating, SessionGroup, Share, Empty, LoadError, Loading, UpdateIndicator, WatchlistButton,
+    RouterLink, LucideArrowDown, LucideArrowLeft, LucideArrowUpRight, LucideCalendarDays, LucideClock3, LucideStar,
+    DatePicker, SessionFilters, Poster, Rating, SessionGroup, Share, Empty, LoadError, Loading, UpdateIndicator, WatchlistButton, MovieVideos,
   ],
   templateUrl: './movie.html',
 })

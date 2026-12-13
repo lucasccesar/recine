@@ -40,6 +40,8 @@ Forneça `TMDB_READ_ACCESS_TOKEN` no ambiente do comando ou no `.env` na raiz. O
 
 As associações verificadas e as sessões compostas ficam em [scripts/coleta/movie-links.ts](scripts/coleta/movie-links.ts). Uma sessão composta mantém a identidade e o pôster do fornecedor, com o resultado da busca guardado no cache. As URLs antigas dos filmes consolidados continuam funcionando por meio dos aliases. `atualizacao.json` registra divergências, eventos excluídos, buscas pendentes, requisições e cobertura dos metadados. Relançamentos usam sinais explícitos da programação. Nacionalidade usa os países de produção do TMDB e aceita confirmação explícita dos fornecedores como fallback.
 
+Os detalhes do TMDB incluem vídeos do YouTube, como trailers, teasers, clipes e bastidores. O Recine abre a galeria na página do filme e carrega o player só ao escolher reproduzir. Para caches antigos, a primeira atualização dos filmes identificados consulta os detalhes pelo ID já registrado. A lista vazia também é armazenada no cache. O trailer existente cobre catálogos antigos e filmes sem vídeos do TMDB.
+
 A busca usa o título sem qualificadores da versão, preservando o nome exibido. Se os títulos da busca forem inconclusivos, compara títulos alternativos e traduções, datas regionais, direção, elenco e duração quando esses dados estiverem disponíveis. O cache registra a pontuação, a decisão e as evidências dos candidatos examinados. O lançamento brasileiro, a data original e a estreia internacional informados pelo TMDB ficam em campos separados e preservam a data publicada pelo fornecedor.
 
 O relatório em `atualizacao.json` e no terminal distingue escopos com sessões, escopos vazios e falhas. Registra as tentativas HTTP de programação, as datas anunciadas, duplicatas e sessões preservadas. Uma falha mantém as sessões da coleta anterior para o complexo da Ingresso.com ou a data da Velox. Na falha da página inicial da Velox, a programação anterior do complexo é preservada. Uma atualização parcial ou completa retira as sessões de dias civis passados no Recife e mantém as sessões do dia atual, inclusive as já iniciadas. Cada fornecedor mantém o horário de sua última coleta completa. O comando retorna código 1 em coletas parciais ou falhas. Se todos os escopos falharem, o catálogo anterior fica ativo e o diagnóstico sai no terminal.
@@ -126,6 +128,7 @@ Datas civis usam `YYYY-MM-DD`. Instantes usam ISO 8601 com segundos e offset exp
 | `releaseDate` | Data civil de lançamento. Opcional. |
 | `score` | Avaliação numérica entre 0 e 10. Opcional. |
 | `trailerUrl` | URL HTTPS para uma página de trailer ou caminho relativo para um vídeo local. Opcional. |
+| `tmdbVideos` | Lista opcional de vídeos do YouTube vindos do TMDB. Cada entrada inclui chave, nome e tipo, com indicação oficial, idioma e data de publicação quando disponíveis. |
 
 ### `cinemas.json`
 

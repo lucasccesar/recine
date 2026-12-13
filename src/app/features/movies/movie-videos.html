@@ -1,0 +1,73 @@
+@if (videos().length) {
+  <button #opener class="button-secondary" type="button" aria-haspopup="dialog" (click)="open(dialog)">
+    <svg lucidePlay [size]="16" aria-hidden="true"></svg> Vídeos
+    <span class="video-count" [attr.aria-label]="videos().length === 1 ? '1 vídeo' : videos().length + ' vídeos'">{{ videos().length }}</span>
+  </button>
+  <dialog #dialog class="quick-dialog movie-videos-dialog" aria-labelledby="movie-videos-title"
+    (close)="close(opener)" (click)="closeOnBackdrop($event, dialog)">
+    <header class="dialog-header">
+      <div>
+        <h2 id="movie-videos-title">Vídeos</h2>
+        <p class="video-meta">{{ movie().title }}</p>
+      </div>
+      <button class="icon-button" type="button" aria-label="Fechar vídeos" (click)="dialog.close()" autofocus>
+        <svg lucideX [size]="21" aria-hidden="true"></svg>
+      </button>
+    </header>
+    @if (opened() && selected(); as video) {
+      <div class="dialog-content">
+        <div class="movie-video-player">
+          @if (embed(); as url) {
+            <iframe [src]="url" [title]="video.name" allow="autoplay; encrypted-media; picture-in-picture"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          } @else if (!video.url.startsWith('https://')) {
+            <video [src]="video.url" [poster]="movie().backdrop ?? ''" [attr.aria-label]="video.name" controls preload="none"></video>
+          } @else {
+            @let image = video.thumbnail && !failedImages().has(video.thumbnail) ? video.thumbnail : movie().backdrop;
+            @if (image && !failedImages().has(image)) {
+              <img [src]="image" alt="" (error)="markImageFailed(image)">
+            }
+            @if (video.key) {
+              <button class="video-play icon-button" type="button" [attr.aria-label]="'Reproduzir ' + video.name" (click)="playing.set(true)">
+                <svg lucidePlay [size]="25" aria-hidden="true"></svg>
+              </button>
+            } @else {
+              <a class="video-play icon-button" [href]="video.url" target="_blank" rel="noopener noreferrer"
+                [attr.aria-label]="'Assistir ' + video.name + ' em nova aba'">
+                <svg lucideArrowUpRight [size]="24" aria-hidden="true"></svg>
+              </a>
+            }
+          }
+        </div>
+        <div class="movie-video-caption">
+          <div>
+            <h3>{{ video.name }}</h3>
+            <p class="video-meta">{{ video.type }}@if (video.official) { · Oficial }</p>
+          </div>
+          @if (video.key) {
+            <a class="text-button" [href]="video.url" target="_blank" rel="noopener noreferrer">
+              Ver no YouTube <svg lucideArrowUpRight [size]="14" aria-hidden="true"></svg>
+            </a>
+          }
+        </div>
+        @if (videos().length > 1) {
+          <h3 class="movie-video-more">Mais vídeos</h3>
+          <div class="movie-video-thumbnails" role="group" aria-label="Selecionar vídeo">
+            @for (option of videos(); track option.key ?? option.url; let index = $index) {
+              <button type="button" class="movie-video-card" [attr.aria-pressed]="selectedIndex() === index" (click)="select(index)">
+                <span class="movie-video-thumb">
+                  @if (option.thumbnail && !failedImages().has(option.thumbnail)) {
+                    <img [src]="option.thumbnail" alt="" loading="lazy" (error)="markImageFailed(option.thumbnail)">
+                  }
+                  <svg lucidePlay [size]="14" aria-hidden="true"></svg>
+                </span>
+                <strong>{{ option.name }}</strong>
+                <span class="video-meta">{{ option.type }}</span>
+              </button>
+            }
+          </div>
+        }
+      </div>
+    }
+  </dialog>
+}

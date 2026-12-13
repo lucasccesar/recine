@@ -271,8 +271,6 @@ cine-select-filter { display: block; min-width: 0; }
 .share-control { @apply relative; }
 .share-manual { @apply absolute z-10 flex w-64 flex-col gap-1 rounded-lg border border-line bg-surface-raised p-2 text-xs; inset: 48px auto auto 0; }
 .share-manual input { @apply w-full rounded border border-line bg-base px-2 py-1 text-sm; }
-.trailer-block { padding-bottom: var(--space-10); scroll-margin-top: var(--anchor-offset, var(--space-4)); }
-.trailer-block video { width: min(100%, 768px); height: auto; max-height: 72vh; aspect-ratio: 16/9; background: var(--surface); border: 1px solid var(--color-line); border-radius: 10px; }
 
 .cinema-results { margin-top: 20px; }
 .cinema-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; }
@@ -344,6 +342,31 @@ body:has(.quick-dialog[open]) { overflow: hidden; }
 .dialog-header .icon-button { flex: none; width: 43px; height: 43px; }
 .dialog-content { @apply grid gap-2.5 p-3.5; }
 .dialog-footer { bottom: 0; justify-content: flex-end; border-top: 1px solid var(--color-line); }
+.movie-videos-dialog { width: min(calc(100% - 30px), 780px); }
+.video-meta { @apply text-xs text-muted; }
+.video-count { @apply rounded-full bg-accent-soft px-1.5 text-xs text-accent; }
+.movie-video-player {
+  @apply relative grid place-items-center overflow-hidden rounded-lg border border-line bg-base;
+  aspect-ratio: 16 / 9;
+}
+.movie-video-player > :is(img, iframe, video) { @apply absolute inset-0 h-full w-full; }
+.movie-video-player > img { object-fit: cover; }
+.movie-video-player .video-play { @apply relative z-10 rounded-full border-line bg-surface text-ink; width: 54px; height: 54px; }
+.movie-video-player .video-play:hover { @apply border-accent text-accent; }
+.movie-video-caption { @apply flex flex-wrap items-start justify-between gap-2; }
+.movie-video-caption h3, .movie-video-more { @apply text-sm font-semibold; }
+.movie-video-more { @apply mt-2; }
+.movie-video-thumbnails {
+  @apply grid gap-2 overflow-x-auto p-1;
+  grid-auto-flow: column;
+  grid-auto-columns: clamp(126px, 25%, 174px);
+}
+.movie-video-card { @apply grid content-start gap-1 rounded-lg border border-line bg-surface p-1.5 text-left; }
+.movie-video-card[aria-pressed="true"] { @apply border-accent bg-accent-soft; }
+.movie-video-card strong { @apply line-clamp-2 text-xs; overflow-wrap: anywhere; }
+.movie-video-thumb { @apply relative grid place-items-center overflow-hidden rounded-md bg-base; aspect-ratio: 16 / 9; }
+.movie-video-thumb img { @apply absolute inset-0 h-full w-full object-cover; }
+.movie-video-thumb svg { @apply relative rounded-full bg-base p-1; width: 24px; height: 24px; }
 
 .upcoming-tools { margin-block: 15px 20px; }
 .upcoming-day { margin-block: 18px; }

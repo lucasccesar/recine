@@ -2,7 +2,7 @@ import { randomUUID } from 'node:crypto';
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { dirname } from 'node:path';
 import { z } from 'zod';
-import type { Movie, TmdbCandidateReview, TmdbReport } from '../../src/app/core/models/schedule.ts';
+import { YOUTUBE_VIDEO_KEY, type Movie, type TmdbCandidateReview, type TmdbReport } from '../../src/app/core/models/schedule.ts';
 import { dateKey, datePart, optionalText, stableId } from './common.ts';
 import { matchingOverride } from './catalog.ts';
 import { specialScreenings, tmdbLinks } from './movie-links.ts';
@@ -27,8 +27,8 @@ const details = searchMovie.extend({
   external_ids: z.object({ imdb_id: optionalText }).nullish(),
   images: z.object({ posters: z.array(imageSchema).optional(), backdrops: z.array(imageSchema).optional() }).nullish(),
   videos: z.object({ results: z.array(z.object({
-    site: z.string(), key: z.string(), type: z.string(), official: z.boolean().optional(),
-    iso_639_1: z.string().optional(), iso_3166_1: z.string().optional(),
+    site: z.string(), key: z.string(), type: z.string(), name: optionalText, official: z.boolean().nullish(),
+    iso_639_1: optionalText, iso_3166_1: optionalText, published_at: optionalText,
   })) }).nullish(),
   translations: z.object({ translations: z.array(z.object({
     iso_639_1: z.string(), iso_3166_1: z.string(), data: z.object({ overview: optionalText, title: optionalText }),
@@ -43,11 +43,16 @@ const details = searchMovie.extend({
   }).nullish(),
 });
 const https = z.url().refine(value => value.startsWith('https://'));
+const videoList = z.array(z.object({
+  key: z.string().regex(YOUTUBE_VIDEO_KEY), name: z.string().min(1), type: z.string().min(1),
+  official: z.boolean().optional(), language: z.string().min(1).optional(), publishedAt: z.iso.datetime().optional(),
+}));
 const metadataSchema = z.object({
   tmdbId: positive, imdbId: imdb.optional(), synopsis: z.string().min(1).optional(),
   tmdbOriginalTitle: z.string().min(1).optional(), originalReleaseYear: positive.optional(),
   tmdbOriginalReleaseDate: dateKey.optional(), tmdbInternationalReleaseDate: dateKey.optional(), tmdbBrazilianReleaseDate: dateKey.optional(),
   backdrop: https.optional(), tmdbPosterUrl: https.optional(), tmdbFallbackPosterUrl: https.optional(), trailerUrl: https.optional(),
+  tmdbVideos: videoList.optional(),
   score: z.number().min(0).max(10).optional(), voteCount: z.number().int().nonnegative().optional(),
   durationMinutes: positive.optional(), productionCountries: z.array(country).optional(),
 });
@@ -99,11 +104,24 @@ function mediaData(raw: z.output<typeof details>, work: TmdbIdentity): Metadata 
     || (language === null && !row.iso_639_1)).sort((a, b) => (b.vote_average ?? 0) - (a.vote_average ?? 0))[0]?.file_path;
   const fallbackPoster = best(raw.original_language) ?? raw.poster_path ?? best(null);
   const ptPoster = best('pt');
-  const videos = raw.videos?.results?.filter(video => video.site === 'YouTube' && video.type === 'Trailer'
-    && /^[A-Za-z0-9_-]{11}$/.test(video.key)) ?? [];
-  const weightVideo = (video: typeof videos[number]) => (video.iso_639_1 === 'pt' ? video.iso_3166_1 === 'BR' ? 8 : 6
-    : video.iso_639_1 === raw.original_language ? 4 : 0) + (video.official ? 1 : 0);
-  const video = videos.sort((a, b) => weightVideo(b) - weightVideo(a))[0];
+  const videos = raw.videos?.results.filter(video => video.site.toLowerCase() === 'youtube'
+    && YOUTUBE_VIDEO_KEY.test(video.key) && video.type.trim()) ?? [];
+  const weightVideo = (video: typeof videos[number]) => (video.type === 'Trailer' ? 16 : 0)
+    + (video.iso_639_1 === 'pt' ? video.iso_3166_1 === 'BR' ? 8 : 6
+      : video.iso_639_1 && video.iso_639_1 === raw.original_language ? 4 : 0) + (video.official ? 1 : 0);
+  videos.sort((a, b) => weightVideo(b) - weightVideo(a));
+  const byKey = new Map<string, typeof videos[number]>();
+  for (const video of videos) if (!byKey.has(video.key)) byKey.set(video.key, video);
+  const tmdbVideos = [...byKey.values()].map(video => {
+    const publishedAt = Date.parse(video.published_at ?? '');
+    return {
+      key: video.key, name: video.name ?? video.type.trim(), type: video.type.trim(),
+      ...(video.official != null && { official: video.official }),
+      ...(video.iso_639_1 && { language: video.iso_639_1 }),
+      ...(Number.isFinite(publishedAt) && { publishedAt: new Date(publishedAt).toISOString() }),
+    };
+  });
+  const trailer = tmdbVideos.find(video => video.type === 'Trailer');
   const translation = raw.translations?.translations;
   const synopsis = translation?.find(row => row.iso_639_1 === 'pt' && row.iso_3166_1 === 'BR' && row.data.overview)?.data.overview
     ?? translation?.find(row => row.iso_639_1 === 'pt' && row.data.overview)?.data.overview ?? raw.overview;
@@ -116,7 +134,8 @@ function mediaData(raw: z.output<typeof details>, work: TmdbIdentity): Metadata 
     backdrop: image('w1280', raw.backdrop_path ?? raw.images?.backdrops?.[0]?.file_path),
     tmdbPosterUrl: image('w500', ptPoster ?? fallbackPoster),
     tmdbFallbackPosterUrl: ptPoster && ptPoster !== fallbackPoster ? image('w500', fallbackPoster) : undefined,
-    trailerUrl: video ? 'https://www.youtube.com/watch?v=' + video.key : undefined,
+    trailerUrl: trailer ? 'https://www.youtube.com/watch?v=' + trailer.key : undefined,
+    tmdbVideos: raw.videos ? tmdbVideos : undefined,
     durationMinutes: raw.runtime || undefined, productionCountries: raw.production_countries?.length
       ? [...new Set(raw.production_countries.map(row => row.iso_3166_1))] : undefined,
     score: raw.vote_count && raw.vote_average != null ? raw.vote_average : undefined,
@@ -139,6 +158,7 @@ function enrich(movie: Movie, data: Metadata): Movie {
     tmdbFallbackPosterUrl: data.tmdbFallbackPosterUrl ?? movie.tmdbFallbackPosterUrl,
     backdrop: movie.backdrop ?? data.backdrop,
     trailerUrl: movie.trailerUrl ?? data.trailerUrl,
+    tmdbVideos: data.tmdbVideos ?? movie.tmdbVideos,
     score: data.score ?? movie.score, voteCount: data.voteCount ?? movie.voteCount,
     durationMinutes: movie.durationMinutes ?? data.durationMinutes,
     productionCountries: data.productionCountries ?? movie.productionCountries,
@@ -311,8 +331,9 @@ export async function enrichTmdb(movies: readonly Movie[], options: Options) {
     const maxAge = entry?.status === 'matched' ? (activeMissing ? 7 : 30) : 14;
     const compatible = entry?.status === 'matched' ? !special && entry.data.tmdbId === knownId
       : entry?.status === 'special' ? Boolean(special) : !special && !knownId && entry?.fingerprint === fingerprint;
-    const fresh = entry && compatible && (entry.status === 'special' || (options.preserveMatched && entry.status === 'matched')
-      || +now - Date.parse(entry.checkedAt) < maxAge * day);
+    const needsVideos = entry?.status === 'matched' && entry.data.tmdbVideos === undefined;
+    const fresh = entry && compatible && (entry.status === 'special' || (!needsVideos
+      && ((options.preserveMatched && entry.status === 'matched') || +now - Date.parse(entry.checkedAt) < maxAge * day)));
     if (token && !suspended && !fresh) {
       try {
         const base = { checkedAt: now.toISOString(), fingerprint };
@@ -334,10 +355,12 @@ export async function enrichTmdb(movies: readonly Movie[], options: Options) {
             const evidence = result.evidence.length ? result.evidence : explicit && !older
               ? [reviewCandidate(corroboration, true, 'Associação explícita validada nos detalhes oficiais do TMDB')]
               : older?.evidence;
-            entry = { ...base, status: 'matched', evidence,
+            const backfillVideos = options.preserveMatched && older && needsVideos;
+            entry = { ...base, checkedAt: backfillVideos ? older.checkedAt : base.checkedAt, status: 'matched', evidence,
               previousCandidates: older?.previousCandidates ?? (prior?.status === 'ambiguous' ? prior.candidates : undefined),
-              data: { ...older?.data, ...Object.fromEntries(Object.entries(data).filter(([, value]) => value !== undefined)),
-                tmdbId: data.tmdbId } };
+              data: backfillVideos ? { ...older.data, tmdbVideos: data.tmdbVideos }
+                : { ...older?.data, ...Object.fromEntries(Object.entries(data).filter(([, value]) => value !== undefined)),
+                  tmdbId: data.tmdbId } };
           } else {
             entry = { ...base, status: result.candidates.length ? 'ambiguous' : 'unmatched',
               candidates: result.candidates, evidence: result.evidence };
@@ -358,7 +381,7 @@ export async function enrichTmdb(movies: readonly Movie[], options: Options) {
     }
     if (entry && entry === prior && compatible) report.cached++;
     if (special) return { movie: { ...movie, specialScreening: 'compilation', tmdbId: undefined, imdbId: undefined,
-      tmdbPosterUrl: undefined, tmdbFallbackPosterUrl: undefined }, entry: entry?.status === 'special' ? entry : undefined };
+      tmdbPosterUrl: undefined, tmdbFallbackPosterUrl: undefined, tmdbVideos: undefined }, entry: entry?.status === 'special' ? entry : undefined };
     if (entry?.status === 'matched' && entry.data.tmdbId === (explicit ?? movie.tmdbId ?? entry.data.tmdbId)) {
       return { movie: enrich(movie, entry.data), entry };
     }
@@ -385,7 +408,7 @@ export async function enrichTmdb(movies: readonly Movie[], options: Options) {
           candidates: entry.candidates, evidence: entry.evidence });
       } else report.unchecked++;
       for (const field of ['tmdbId', 'imdbId', 'synopsis', 'tmdbOriginalTitle', 'originalReleaseYear', 'backdrop',
-        'tmdbPosterUrl', 'tmdbFallbackPosterUrl', 'trailerUrl', 'score', 'voteCount', 'durationMinutes', 'productionCountries'] as const) {
+        'tmdbPosterUrl', 'tmdbFallbackPosterUrl', 'trailerUrl', 'tmdbVideos', 'score', 'voteCount', 'durationMinutes', 'productionCountries'] as const) {
         if (batch[item][field] === undefined && movie[field] !== undefined) report.filled[field] = (report.filled[field] ?? 0) + 1;
       }
     }

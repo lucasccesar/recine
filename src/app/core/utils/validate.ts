@@ -1,4 +1,4 @@
-import { Cinema, FORMATS, LANGUAGES, Movie, RATINGS, Schedule, Session, UpdateMetadata } from '../models/schedule';
+import { Cinema, FORMATS, LANGUAGES, Movie, RATINGS, Schedule, Session, UpdateMetadata, YOUTUBE_VIDEO_KEY } from '../models/schedule';
 import { isDateKey, recifeDate } from './dates';
 
 type ObjectRecord = Record<string, unknown>;
@@ -22,6 +22,15 @@ const optional = (value: unknown, guard: (value: unknown) => boolean) => value =
 const nonnegativeInteger = (value: unknown) => value === 0 || positiveInteger(value);
 const dates = (value: unknown) => Array.isArray(value) && value.every(date) && new Set(value).size === value.length;
 const format = (value: unknown) => FORMATS.some(option => option === value);
+
+function movieVideos(value: unknown): boolean {
+  return Array.isArray(value) && value.every(video => object(video)
+    && text(video['key']) && YOUTUBE_VIDEO_KEY.test(video['key'])
+    && text(video['name']) && text(video['type'])
+    && optional(video['official'], entry => typeof entry === 'boolean')
+    && optional(video['language'], text) && optional(video['publishedAt'], instant))
+    && new Set(value.map(video => video.key)).size === value.length;
+}
 
 export function isMovie(value: unknown): value is Movie {
   if (!object(value)) return false;
@@ -47,7 +56,7 @@ export function isMovie(value: unknown): value is Movie {
     && optional(value['productionCountries'], entry => Array.isArray(entry)
       && entry.every(code => typeof code === 'string' && /^[A-Z]{2}$/.test(code)))
     && ['isNational', 'isRerelease'].every(key => optional(value[key], entry => typeof entry === 'boolean'))
-    && optional(trailerUrl, media);
+    && optional(trailerUrl, media) && optional(value['tmdbVideos'], movieVideos);
 }
 
 function cinema(value: unknown): value is Cinema {

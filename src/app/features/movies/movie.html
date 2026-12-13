@@ -42,13 +42,7 @@
           <p class="synopsis">{{ film.synopsis || 'Sinopse ainda não disponível.' }}</p>
           <div class="detail-actions">
             <a class="button-primary" [routerLink]="[]" queryParamsHandling="preserve" fragment="sessoes"><svg lucideArrowDown [size]="16" aria-hidden="true"></svg> Ir para sessões</a>
-            @if (film.trailerUrl; as trailer) {
-              @if (trailer.startsWith('https://')) {
-                <a class="button-secondary" [href]="trailer" target="_blank" rel="noopener noreferrer"><svg lucidePlay [size]="16" aria-hidden="true"></svg> Trailer <svg lucideArrowUpRight [size]="13" aria-hidden="true"></svg></a>
-              } @else {
-                <a class="button-secondary" [routerLink]="[]" queryParamsHandling="preserve" fragment="trailer"><svg lucidePlay [size]="16" aria-hidden="true"></svg> Trailer</a>
-              }
-            }
+            <cine-movie-videos [movie]="film" />
             <div class="movie-detail-links">
               @if (links().imdb; as url) {
                 <a class="button-secondary" [href]="url" target="_blank" rel="noopener noreferrer"
@@ -91,12 +85,6 @@
       <cine-empty title="Nenhuma sessão para este filme" description="Escolha outra data para consultar os horários." />
     }
   </section>
-  @if (film.trailerUrl && !film.trailerUrl.startsWith('https://')) {
-    <section class="container-page trailer-block" id="trailer" tabindex="-1" aria-labelledby="trailer-title">
-      <div class="section-heading"><h2 id="trailer-title">Trailer</h2></div>
-      <video [src]="film.trailerUrl" [attr.poster]="film.backdrop ?? null" width="768" height="432" controls preload="none" [attr.aria-label]="'Trailer visual de ' + film.title"></video>
-    </section>
-  }
 } @else {
   <div class="container-page interior"><cine-empty [pageTitle]="true" title="Filme não encontrado" description="Este título pode ter saído do catálogo. Confira os filmes com programação disponível." actionLabel="Voltar para a programação" link="/" /></div>
 }

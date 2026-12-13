@@ -5,6 +5,17 @@ export type Format = '2D' | '3D' | 'IMAX' | 'XD' | 'VIP' | 'XPLUS' | '4DX' | 'In
 export type Rating = 'L' | '10' | '12' | '14' | '16' | '18';
 export type SessionStatus = 'disponivel' | 'indisponivel' | 'pre-venda' | 'iniciada' | 'encerrada';
 
+export const YOUTUBE_VIDEO_KEY = /^[A-Za-z0-9_-]{11}$/;
+
+export interface MovieVideo {
+  key: string;
+  name: string;
+  type: string;
+  official?: boolean;
+  language?: string;
+  publishedAt?: string;
+}
+
 export interface Movie {
   id: string;
   tmdbId?: number;
@@ -32,6 +43,7 @@ export interface Movie {
   score?: number;
   voteCount?: number;
   trailerUrl?: string;
+  tmdbVideos?: MovieVideo[];
   productionCountries?: string[];
   identityCredits?: { directors?: string[]; cast?: string[] };
   isNational?: boolean;
