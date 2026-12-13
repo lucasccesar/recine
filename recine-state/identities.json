@@ -1,0 +1,739 @@
+[
+  {
+    "id": "filme-ingresso-02355d80a6c77393272d55b731ba2d27",
+    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
+    "originalTitle": "Spider-Man: A New Brand New Day",
+    "externalIds": {
+      "ingresso": "34541"
+    },
+    "tmdbId": 969681
+  },
+  {
+    "id": "filme-ingresso-040f8fd788388734a6af4671b55bfff2",
+    "title": "O Nascimento De Cristo: Zero D.C",
+    "originalTitle": "Zero AD",
+    "externalIds": {
+      "ingresso": "31958"
+    },
+    "tmdbId": 1408207
+  },
+  {
+    "id": "filme-ingresso-05bbb40dcfb1d18693052490eaa62708",
+    "title": "Godzilla Minus Zero/ C",
+    "originalTitle": "Godzilla Minus Zero/ C",
+    "externalIds": {
+      "ingresso": "34551"
+    },
+    "tmdbId": 1381071
+  },
+  {
+    "id": "filme-ingresso-096713c2019343139ee31712b755e381",
+    "title": "Noite Ainda Mais Infeliz",
+    "originalTitle": "Violent Night 2",
+    "externalIds": {
+      "ingresso": "31536"
+    },
+    "tmdbId": 1078446
+  },
+  {
+    "id": "filme-ingresso-0ce63a441c2fdd2b48baefeac4f7b88d",
+    "title": "Amadeo E O Hipotético Mundo Novo",
+    "originalTitle": "Amadeo E O Hipotético Mundo Novo",
+    "externalIds": {
+      "ingresso": "33447"
+    },
+    "tmdbId": 1702037
+  },
+  {
+    "id": "filme-ingresso-3fa62c3bf860c5db4b73d8839f0debf8",
+    "title": "Era Uma Vez Minha 1ª Vez",
+    "originalTitle": "Era Uma Vez Minha 1ª Vez",
+    "externalIds": {
+      "ingresso": "33452"
+    },
+    "tmdbId": 1400119
+  },
+  {
+    "id": "filme-ingresso-43ba264a331901437d9d3788cb4e3f17",
+    "title": "One Piece: Aventura Em Dobro",
+    "originalTitle": "One Piece: Double Adventure",
+    "externalIds": {
+      "ingresso": "34531"
+    },
+    "specialScreening": "compilation"
+  },
+  {
+    "id": "filme-ingresso-4dff2ec1fae21122f95c0bcdeba668e2",
+    "title": "Pecadora",
+    "originalTitle": "Pecadora",
+    "externalIds": {
+      "ingresso": "31318"
+    },
+    "tmdbId": 1401334
+  },
+  {
+    "id": "filme-ingresso-513bd6233a2d15a0693504f306515a3e",
+    "title": "Antártida",
+    "originalTitle": "Antártida",
+    "externalIds": {
+      "ingresso": "33386"
+    },
+    "tmdbId": 1401757
+  },
+  {
+    "id": "filme-ingresso-55948c6096be1b350671c53490b1a8a6",
+    "title": "Behemoth! Uma Vida Composta Em Peças",
+    "originalTitle": "Behemoth!",
+    "externalIds": {
+      "ingresso": "33218",
+      "velox": "98046"
+    },
+    "tmdbId": 1452168
+  },
+  {
+    "id": "filme-ingresso-66602cd1136eae45f4dad6e9e8bb8dff",
+    "title": "Os Farofeiros 3",
+    "originalTitle": "Os Farofeiros 3",
+    "externalIds": {
+      "ingresso": "30202"
+    },
+    "tmdbId": 1260263
+  },
+  {
+    "id": "filme-ingresso-756ca7728955a66bfdd9a515eff08078",
+    "aliasIds": [
+      "filme-velox-a2035e7fe9355bdc67f309556e057a77"
+    ],
+    "title": "Duna - Parte 3",
+    "originalTitle": "Dune: Part Three",
+    "externalIds": {
+      "ingresso": "31537",
+      "velox": "90062"
+    },
+    "tmdbId": 1170608
+  },
+  {
+    "id": "filme-ingresso-770f10f8445a5eb8819b498aa9e37246",
+    "title": "Shrek (25º Aniversário)",
+    "originalTitle": "Shrek (25th Anniversary)",
+    "externalIds": {
+      "ingresso": "33422"
+    },
+    "tmdbId": 808,
+    "isRerelease": true
+  },
+  {
+    "id": "filme-ingresso-7b0c0de2d6e6da354edcff0a4bf5267c",
+    "title": "A Paixão De Cristo (Relançamento)",
+    "originalTitle": "The Passion of the Christ",
+    "externalIds": {
+      "ingresso": "33644"
+    },
+    "tmdbId": 615,
+    "isRerelease": true
+  },
+  {
+    "id": "filme-ingresso-83b0bb1283206fa320407b93b64f82f2",
+    "title": "Antes Do Amanhecer (Relançamento)",
+    "originalTitle": "Before Sunrise",
+    "externalIds": {
+      "ingresso": "34529"
+    },
+    "tmdbId": 76,
+    "isRerelease": true
+  },
+  {
+    "id": "filme-ingresso-862fef04bb62a9a9b17fdca2b200a8d2",
+    "title": "Um Tio Quase Perfeito 3",
+    "originalTitle": "Um Tio Quase Perfeito 3",
+    "externalIds": {
+      "ingresso": "32104"
+    },
+    "tmdbId": 1368568
+  },
+  {
+    "id": "filme-ingresso-87c22e7b3d9659050b8e0ceb07e2a54f",
+    "title": "Entrando Numa Grande Fria",
+    "originalTitle": "Focker In-Law",
+    "externalIds": {
+      "ingresso": "30651"
+    },
+    "tmdbId": 1400336
+  },
+  {
+    "id": "filme-ingresso-899a8d278f4bcce7382200e898339050",
+    "title": "Se Eu Fosse Você 3",
+    "originalTitle": "Se Eu Fosse Você 3",
+    "externalIds": {
+      "ingresso": "30640"
+    },
+    "tmdbId": 1523898
+  },
+  {
+    "id": "filme-ingresso-95c32da277af8a2353878c15ce29e97a",
+    "title": "Eu Sou O Rocky",
+    "originalTitle": "I Play Rocky",
+    "externalIds": {
+      "ingresso": "32254",
+      "velox": "95812"
+    },
+    "tmdbId": 1286656
+  },
+  {
+    "id": "filme-ingresso-9e33329945848800d8383a1c948ddba4",
+    "title": "Diário De Uma Paixão (Relançamento)",
+    "originalTitle": "The Notebook",
+    "externalIds": {
+      "ingresso": "34528"
+    },
+    "tmdbId": 11036,
+    "isRerelease": true
+  },
+  {
+    "id": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad",
+    "title": "Enfeitiçadas: Bem-Vindos A Hexe",
+    "originalTitle": "Hexed",
+    "externalIds": {
+      "ingresso": "32983",
+      "velox": "95824"
+    },
+    "tmdbId": 1538497
+  },
+  {
+    "id": "filme-ingresso-a483f59657dba798e43c98b112287756",
+    "title": "Verão Da Lata",
+    "originalTitle": "Verão Da Lata",
+    "externalIds": {
+      "ingresso": "33717"
+    },
+    "tmdbId": 1587351
+  },
+  {
+    "id": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc",
+    "aliasIds": [
+      "filme-velox-2d56e96b2a1c04172104c5fb96d08826"
+    ],
+    "title": "Vingadores: Doutor Destino",
+    "originalTitle": "Avengers: Doomsday",
+    "externalIds": {
+      "ingresso": "25347",
+      "velox": "90060"
+    },
+    "tmdbId": 1003596
+  },
+  {
+    "id": "filme-ingresso-e997b8e666ab51ee9aed77928a66583b",
+    "title": "Galinha Pintadinha - O Filme",
+    "originalTitle": "Galinha Pintadinha",
+    "externalIds": {
+      "ingresso": "32271"
+    },
+    "tmdbId": 1615391
+  },
+  {
+    "id": "filme-ingresso-f043016cec3732267e97d99545afe0ce",
+    "title": "Minha Melhor Amiga",
+    "originalTitle": "Minha Melhor Amiga",
+    "externalIds": {
+      "ingresso": "31942"
+    },
+    "tmdbId": 1257147
+  },
+  {
+    "id": "filme-ingresso-f12287dffe78f264266d6a8d28a72436",
+    "title": "Nosso Lar 3 - Vida Eterna",
+    "originalTitle": "Nosso Lar 3 - Vida Eterna",
+    "externalIds": {
+      "ingresso": "30641"
+    },
+    "tmdbId": 1508855
+  },
+  {
+    "id": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e",
+    "title": "Jogos Vorazes: Amanhecer Na Colheita",
+    "originalTitle": "The Hunger Games - Sunrise On The Reaping",
+    "externalIds": {
+      "ingresso": "29919"
+    },
+    "tmdbId": 1300968
+  },
+  {
+    "id": "filme-ingresso-ffadf382c6581fcb5a5f3efef647b017",
+    "title": "Psicopata Vitoriana",
+    "originalTitle": "Victorian Psycho",
+    "externalIds": {
+      "ingresso": "32252"
+    },
+    "tmdbId": 1379486
+  },
+  {
+    "id": "filme-velox-01a9978fd81d9ce1613f8cbf0a03429b",
+    "title": "Pequenas Margaridas",
+    "originalTitle": "Sedmikrásky",
+    "externalIds": {
+      "velox": "100264"
+    },
+    "tmdbId": 46919
+  },
+  {
+    "id": "filme-velox-02928a17e96e11399549b95c72edc180",
+    "title": "Minotauro",
+    "originalTitle": "Minotaur",
+    "externalIds": {
+      "velox": "98054"
+    },
+    "tmdbId": 848700
+  },
+  {
+    "id": "filme-velox-0c3f82deec40354f811bc7b98cdb5199",
+    "title": "Morte e vida Madalena",
+    "originalTitle": "Morte e vida Madalena",
+    "externalIds": {
+      "velox": "84954"
+    },
+    "tmdbId": 1480321
+  },
+  {
+    "id": "filme-velox-0dc1cf78d926d21e45504c9112e10a15",
+    "title": "Samba Traoré",
+    "originalTitle": "Samba Traoré",
+    "externalIds": {
+      "velox": "100288"
+    },
+    "tmdbId": 241172
+  },
+  {
+    "id": "filme-velox-1146a2251ea4a953ab071e7450c3e312",
+    "title": "O Homem do Fraque Verde",
+    "originalTitle": "O homem do fraque verde",
+    "externalIds": {
+      "velox": "94214"
+    },
+    "tmdbId": 1717013
+  },
+  {
+    "id": "filme-velox-176150e6a9fcfa2088598d068ee775ea",
+    "title": "Para Vigo Me Voy!",
+    "originalTitle": "Para Vigo me voy!",
+    "externalIds": {
+      "velox": "98040"
+    },
+    "tmdbId": 1477082
+  },
+  {
+    "id": "filme-velox-1e0319785590c4373d95b8234ee238c0",
+    "title": "O Ser Querido",
+    "originalTitle": "El Ser Querido",
+    "externalIds": {
+      "velox": "97632"
+    },
+    "tmdbId": 1074074
+  },
+  {
+    "id": "filme-velox-218cff9e0d87fc2143ee5c1fe6ef119c",
+    "title": "Uma Infância Alemã",
+    "originalTitle": "Amrum",
+    "externalIds": {
+      "velox": "88762"
+    },
+    "tmdbId": 1269644
+  },
+  {
+    "id": "filme-velox-241e642940fa5941d6b60a278da91fae",
+    "title": "Três Vezes Adeus",
+    "originalTitle": "Tre ciotole",
+    "externalIds": {
+      "velox": "93814"
+    },
+    "tmdbId": 1433339
+  },
+  {
+    "id": "filme-velox-28a2218d5c7a348eed15469243659376",
+    "title": "A bola preta",
+    "originalTitle": "La bola negra",
+    "externalIds": {
+      "velox": "100108"
+    },
+    "tmdbId": 1422041
+  },
+  {
+    "id": "filme-velox-2c184b3f5e00bf583c8ff61327618867",
+    "title": "Tudo Pode Ser Visto",
+    "originalTitle": "You Can See Everything",
+    "externalIds": {
+      "velox": "98364"
+    },
+    "tmdbId": 1765072
+  },
+  {
+    "id": "filme-velox-30401e7c96c91fbacdc29822a3d96802",
+    "title": "Mirrors No. 3",
+    "originalTitle": "Miroirs No. 3",
+    "externalIds": {
+      "velox": "91392"
+    },
+    "tmdbId": 1178602
+  },
+  {
+    "id": "filme-velox-30fe2944e78f5d5b81a399fbd92f1fd6",
+    "title": "Anatomia do caos",
+    "originalTitle": "Anatomia do caos",
+    "externalIds": {
+      "velox": "90072"
+    },
+    "tmdbId": 1705584
+  },
+  {
+    "id": "filme-velox-33e2606f24aebda2460c587062c1b863",
+    "title": "Fjord",
+    "originalTitle": "Fjord",
+    "externalIds": {
+      "velox": "100272"
+    },
+    "tmdbId": 1401459
+  },
+  {
+    "id": "filme-velox-3a2f347e4f8f59e5e6aa1d69a7546d54",
+    "title": "Os Irmãos Segreto",
+    "originalTitle": "I fratelli Segreto",
+    "externalIds": {
+      "velox": "99172"
+    },
+    "tmdbId": 1800849
+  },
+  {
+    "id": "filme-velox-3b051fedd44b3a58493300298259565c",
+    "title": "Ran (relançamento)",
+    "originalTitle": "Ran",
+    "externalIds": {
+      "velox": "94140"
+    },
+    "tmdbId": 11645,
+    "isRerelease": true
+  },
+  {
+    "id": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8",
+    "title": "O Covarde",
+    "originalTitle": "Coward",
+    "externalIds": {
+      "velox": "98088"
+    },
+    "tmdbId": 1437981
+  },
+  {
+    "id": "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72",
+    "title": "Tigre de papel",
+    "originalTitle": "Paper Tiger",
+    "externalIds": {
+      "velox": "100298"
+    },
+    "tmdbId": 1381273
+  },
+  {
+    "id": "filme-velox-4c3ab753d755cf9c54c7f5372d5a86eb",
+    "title": "A Sombra Do Meu Pai",
+    "originalTitle": "My Father's Shadow",
+    "externalIds": {
+      "velox": "88390"
+    },
+    "tmdbId": 1432605
+  },
+  {
+    "id": "filme-velox-4c46192cc1bdcb86a7c668c27ed1c90b",
+    "title": "Fiz um foguete imaginando que você vinha",
+    "originalTitle": "Fiz um foguete imaginando que você vinha",
+    "externalIds": {
+      "velox": "98050"
+    },
+    "tmdbId": 1616523
+  },
+  {
+    "id": "filme-velox-4feaf58375eca9bab16c9c7cec1d02c4",
+    "title": "Jim Queen",
+    "originalTitle": "Jim Queen",
+    "externalIds": {
+      "velox": "95822"
+    },
+    "tmdbId": 1061798
+  },
+  {
+    "id": "filme-velox-54307bc756048b4db4e1414c8f4efd7d",
+    "title": "Ao Sabor das Cinzas",
+    "originalTitle": "Ao sabor das cinzas",
+    "externalIds": {
+      "velox": "94150"
+    },
+    "tmdbId": 1613093
+  },
+  {
+    "id": "filme-velox-563e9396973226806f6a15e72c5fe898",
+    "title": "Privadas de suas vidas",
+    "originalTitle": "Privadas de suas vidas",
+    "externalIds": {
+      "velox": "100268"
+    },
+    "tmdbId": 1278021
+  },
+  {
+    "id": "filme-velox-57bef418410b12d5e1a26ab1c8521003",
+    "title": "Anistia 79",
+    "originalTitle": "Anistia 79",
+    "externalIds": {
+      "velox": "91384"
+    },
+    "tmdbId": 1611769
+  },
+  {
+    "id": "filme-velox-5896a274baec086d26d7c7a61236d7da",
+    "title": "Contos Paralelos",
+    "originalTitle": "Parallel Tales",
+    "externalIds": {
+      "velox": "94162"
+    },
+    "tmdbId": 1157869
+  },
+  {
+    "id": "filme-velox-5b798b8617cffed62b82e2ee2303d302",
+    "title": "A Prisioneira",
+    "originalTitle": "La Captive",
+    "externalIds": {
+      "velox": "100360"
+    },
+    "tmdbId": 47244
+  },
+  {
+    "id": "filme-velox-69169bb4d8d0a4629a64611f6184b366",
+    "title": "Consequências Paralelas",
+    "originalTitle": "Consequências paralelas",
+    "externalIds": {
+      "velox": "94178"
+    },
+    "tmdbId": 1312325
+  },
+  {
+    "id": "filme-velox-692a1bf8877be6c12e8ea90092150f88",
+    "title": "O Momento",
+    "originalTitle": "The Moment",
+    "externalIds": {
+      "velox": "100294"
+    },
+    "tmdbId": 1422562
+  },
+  {
+    "id": "filme-velox-6a65a31c3b3101009b4cf5b583d8449b",
+    "title": "Digger",
+    "originalTitle": "Digger",
+    "externalIds": {
+      "velox": "94142"
+    },
+    "tmdbId": 1248832
+  },
+  {
+    "id": "filme-velox-6c051b3f3eaab60ab19b74dbb0774b42",
+    "title": "O Sentido da Vida",
+    "originalTitle": "Soudain",
+    "externalIds": {
+      "velox": "97108"
+    },
+    "tmdbId": 1476614
+  },
+  {
+    "id": "filme-velox-6fb2768cc0cb824917c412dd600bf77d",
+    "title": "Yellow Cake",
+    "originalTitle": "Yellow cake",
+    "externalIds": {
+      "velox": "94220"
+    },
+    "tmdbId": 1493089
+  },
+  {
+    "id": "filme-velox-704c4d59f0d4c510aa9c533cbd00accc",
+    "title": "Tilaï",
+    "originalTitle": "Tilaï",
+    "externalIds": {
+      "velox": "100280"
+    },
+    "tmdbId": 65482
+  },
+  {
+    "id": "filme-velox-74c80e2f2a72a2641219a6b4d05962ce",
+    "title": "A Odisseia",
+    "originalTitle": "The Odyssey",
+    "externalIds": {
+      "velox": "90038"
+    },
+    "tmdbId": 1368337
+  },
+  {
+    "id": "filme-velox-82f7fb70c7a18e3ad1762ba6e1f3f490",
+    "title": "A Condessa Sangrenta",
+    "originalTitle": "Die Blutgräfin",
+    "externalIds": {
+      "velox": "100238"
+    },
+    "tmdbId": 1251608
+  },
+  {
+    "id": "filme-velox-858aaf0da213ac3071a9fe05272dbb9e",
+    "title": "Talismã",
+    "originalTitle": "Talismã",
+    "externalIds": {
+      "velox": "98062"
+    },
+    "tmdbId": 1472651
+  },
+  {
+    "id": "filme-velox-8a304b07034758275c5fb9db9189196a",
+    "title": "BuenosAires",
+    "originalTitle": "BuenosAires",
+    "externalIds": {
+      "velox": "88752"
+    },
+    "tmdbId": 1576547
+  },
+  {
+    "id": "filme-velox-8f78d89d44695576c6c38c7a0e107e63",
+    "title": "Josephine: Fragmentos de um Crime",
+    "originalTitle": "Josephine",
+    "externalIds": {
+      "velox": "95798"
+    },
+    "tmdbId": 1299329
+  },
+  {
+    "id": "filme-velox-94e0d72c282c1aba87fc2154f6ac012c",
+    "title": "Salomé",
+    "originalTitle": "Salomé",
+    "externalIds": {
+      "velox": "96978"
+    },
+    "tmdbId": 1291199
+  },
+  {
+    "id": "filme-velox-b91ad701216c338c7fa90e670de4dcf3",
+    "title": "NAZA",
+    "originalTitle": "NAZA",
+    "externalIds": {
+      "velox": "95076"
+    },
+    "tmdbId": 1755291
+  },
+  {
+    "id": "filme-velox-bf3622b9ff162b1859ef57b6977eab99",
+    "title": "Aqui Não Entra Luz",
+    "originalTitle": "Aqui Não Entra Luz",
+    "externalIds": {
+      "velox": "88472"
+    },
+    "tmdbId": 1539301
+  },
+  {
+    "id": "filme-velox-c008329595638243fe21df32b58d2aa3",
+    "title": "Ray Gunn",
+    "originalTitle": "Ray Gunn",
+    "externalIds": {
+      "velox": "98824"
+    },
+    "tmdbId": 940009
+  },
+  {
+    "id": "filme-velox-c09392aa65215a8ca2b76c7dd1f2845e",
+    "title": "A Cronologia da Água",
+    "originalTitle": "The Chronology of Water",
+    "externalIds": {
+      "velox": "82848"
+    },
+    "tmdbId": 524635
+  },
+  {
+    "id": "filme-velox-c41558760f113acb5786eb5e72301c5c",
+    "title": "O Homem mais Solitário da Cidade",
+    "originalTitle": "The Loneliest Man in Town",
+    "externalIds": {
+      "velox": "100284"
+    },
+    "tmdbId": 1426957
+  },
+  {
+    "id": "filme-velox-c71ac2f574e5dbb73177d1b08a098970",
+    "title": "Magalhães",
+    "originalTitle": "Magalhães",
+    "externalIds": {
+      "velox": "100302"
+    },
+    "tmdbId": 975335
+  },
+  {
+    "id": "filme-velox-c82e3b32c9b9c801dac0276b08311e5d",
+    "title": "As Cores Do Tempo",
+    "originalTitle": "La venue de L'avenir",
+    "externalIds": {
+      "velox": "90094"
+    },
+    "tmdbId": 1235304
+  },
+  {
+    "id": "filme-velox-ca87d3fd0c19e2684500e439e9c907f8",
+    "title": "Filhas da Noite",
+    "originalTitle": "Filhas da Noite",
+    "externalIds": {
+      "velox": "98080"
+    },
+    "tmdbId": 1398369
+  },
+  {
+    "id": "filme-velox-cb441b1a1b2b59f5193b25da77bddf62",
+    "title": "Os Demônios",
+    "originalTitle": "The Devils",
+    "externalIds": {
+      "velox": "99732"
+    },
+    "tmdbId": 31767
+  },
+  {
+    "id": "filme-velox-d1c39637df55c9b91032e496e2124b81",
+    "title": "Acampamento Miasma: Adolescência, sexo e morte",
+    "originalTitle": "Teenage sex and death at Camp Miasma",
+    "externalIds": {
+      "velox": "91374"
+    },
+    "tmdbId": 1240889
+  },
+  {
+    "id": "filme-velox-d7518b03dd8aa76eb3f881b80d3a4ca3",
+    "title": "A Professora de Piano (Relançamento)",
+    "originalTitle": "La Pianiste",
+    "externalIds": {
+      "velox": "91818"
+    },
+    "tmdbId": 1791,
+    "isRerelease": true
+  },
+  {
+    "id": "filme-velox-e0042e830ec6a7b81fa45e11ec68821d",
+    "title": "Feito Pipa",
+    "originalTitle": "Feito Pipa",
+    "externalIds": {
+      "velox": "92380"
+    },
+    "tmdbId": 1393615
+  },
+  {
+    "id": "filme-velox-e392670ccca1fb558e9bd09343ed1208",
+    "title": "Ana, en Passant",
+    "originalTitle": "Ana, en Passant",
+    "externalIds": {
+      "velox": "95764"
+    },
+    "tmdbId": 1458095
+  },
+  {
+    "id": "filme-velox-ff1b6297f6e1abf0d8c9cd86e53a655c",
+    "title": "A Margem do Rio",
+    "originalTitle": "A Margem do Rio",
+    "externalIds": {
+      "velox": "100276"
+    },
+    "tmdbId": 1405205
+  }
+]

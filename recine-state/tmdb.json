@@ -1,0 +1,2065 @@
+{
+  "version": 1,
+  "entries": {
+    "filme-ingresso-05bbb40dcfb1d18693052490eaa62708": {
+      "checkedAt": "2026-12-13T01:28:39.431Z",
+      "fingerprint": "filme-71d2105bd43e6a686702cc1878b9aa52",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1381071,
+        "imdbId": "tt34384661",
+        "synopsis": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal. No momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante.",
+        "tmdbOriginalTitle": "ゴジラ-0.0",
+        "originalReleaseYear": 2026,
+        "tmdbOriginalReleaseDate": "2026-11-03",
+        "tmdbInternationalReleaseDate": "2026-09-26",
+        "tmdbBrazilianReleaseDate": "2026-11-05",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=XbWoyfA44qA",
+        "score": 7.6,
+        "voteCount": 358,
+        "durationMinutes": 135,
+        "productionCountries": [
+          "JP"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 1381071,
+          "title": "Godzilla Minus Zero",
+          "originalTitle": "ゴジラ-0.0",
+          "year": 2026,
+          "durationMinutes": 135,
+          "internationalReleaseDate": "2026-09-26",
+          "brazilianReleaseDate": "2026-11-05",
+          "score": 13,
+          "decision": "accepted",
+          "reasons": [
+            "Título confirmado após normalização",
+            "Ano informado coincide com a estreia original ou internacional",
+            "Duração idêntica",
+            "Associação explícita validada nos detalhes oficiais do TMDB"
+          ]
+        }
+      ]
+    },
+    "filme-ingresso-02355d80a6c77393272d55b731ba2d27": {
+      "checkedAt": "2026-12-13T01:28:39.431Z",
+      "fingerprint": "filme-3882f92a0dd7f7efd83d9029e0537098",
+      "status": "matched",
+      "data": {
+        "tmdbId": 969681,
+        "imdbId": "tt22084616",
+        "synopsis": "É um novo dia para Peter Parker. Combatendo o crime em tempo integral como Homem-Aranha em um mundo que não se lembra mais dele e lidando com a pressão de ver seus antigos amigos seguirem em frente sem sua presença, Peter passa por uma mudança que talvez nem ele tenha o poder de controlar. Mas essa transformação também pode ser a única coisa capaz de deter uma surpreendente nova ameaça à cidade e às pessoas que ele ama: um poderoso vilão que ninguém sequer consegue enxergar.",
+        "tmdbOriginalTitle": "Spider-Man: Brand New Day",
+        "originalReleaseYear": 2026,
+        "tmdbOriginalReleaseDate": "2026-07-29",
+        "tmdbInternationalReleaseDate": "2026-07-27",
+        "tmdbBrazilianReleaseDate": "2026-07-29",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/wZhxtK387ZLFQQ38l1Z3ELdszVa.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/ghF1JYv7P5BgWHYfq9dqhqqNfz8.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=QrxivJMVCyU",
+        "score": 8.427,
+        "voteCount": 7531,
+        "durationMinutes": 143,
+        "productionCountries": [
+          "US"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 969681,
+          "title": "Homem-Aranha: Um Novo Dia",
+          "originalTitle": "Spider-Man: Brand New Day",
+          "year": 2026,
+          "durationMinutes": 143,
+          "internationalReleaseDate": "2026-07-27",
+          "brazilianReleaseDate": "2026-07-29",
+          "score": 7,
+          "decision": "accepted",
+          "reasons": [
+            "Título confirmado após normalização",
+            "Ano original ou internacional próximo ao informado",
+            "Associação explícita validada nos detalhes oficiais do TMDB"
+          ]
+        }
+      ]
+    },
+    "filme-ingresso-040f8fd788388734a6af4671b55bfff2": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-1435e730118f9af8ea4a3f80aad1940f",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1408207,
+        "imdbId": "tt34491649",
+        "synopsis": "Um rei consumido pelo medo recebe uma profecia sobre o nascimento de uma criança que ameaça seu reinado. Determinado a impedir o cumprimento dessa promessa divina, ele ordena a morte do menino. Mas uma mãe, guiada pela fé, protege seu filho e aceita o plano de Deus. Em meio à perseguição, uma batalha espiritual se desenrola pela salvação da humanidade. Esta é a origem de uma fé que mudará o mundo para sempre.",
+        "tmdbOriginalTitle": "Zero A.D.: The Birth of Christ",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=lRF1Etsd4wo",
+        "score": 8.429,
+        "voteCount": 7,
+        "durationMinutes": 115,
+        "productionCountries": [
+          "US",
+          "MA"
+        ]
+      }
+    },
+    "filme-ingresso-3fa62c3bf860c5db4b73d8839f0debf8": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-87ae095104eecde129261c252eb07907",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1400119,
+        "imdbId": "tt39796908",
+        "synopsis": "A primeira vez não costuma ser exatamente como a gente espera. Especialmente se a gente espera demais. Teresa, Clara, Tuca e Patty têm pressa e decidem criar um pacto: perder a virgindade antes da noite de formatura do colégio. Só esqueceram de um pequeno detalhe: os tempos não são iguais para todas.",
+        "tmdbOriginalTitle": "Era Uma Vez Minha 1ª Vez",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/n2gLZAl4sjCOhdYn8hmRLMEPZxS.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/6byulzTctYTBIvJGS4bsNSnmBof.jpg",
+        "score": 5,
+        "voteCount": 1,
+        "durationMinutes": 89,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-ingresso-0ce63a441c2fdd2b48baefeac4f7b88d": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-a0a9b36ac1061ace5f2e241a08c693ee",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1702037,
+        "imdbId": "tt43299790",
+        "synopsis": "Em um Brasil escravocrata de 1830, um jovem africano genial inventa a câmera fotográfica antes dos europeus e usa sua criação para ajudar na libertação de pessoas escravizadas, enquanto tem que lidar com um amor impossível pela filha de um poderoso barão.",
+        "tmdbOriginalTitle": "Amadeo e o Hipotético Mundo Novo",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/piouHovXWjuX3EcLc42ZUuRRVI.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/tbifMuw0GWpVJe0qZXfOgbE1Hma.jpg",
+        "score": 10,
+        "voteCount": 1,
+        "durationMinutes": 105,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-ingresso-096713c2019343139ee31712b755e381": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-b1c68a5e1d128150a2a2a9f7787b8f48",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1078446,
+        "imdbId": "tt32432428",
+        "synopsis": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
+        "tmdbOriginalTitle": "Violent Night 2",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/e2olETeXHDasOr30feVU7JCxFJN.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=FmM2giDwLAE",
+        "score": 6.7,
+        "voteCount": 69,
+        "durationMinutes": 110,
+        "productionCountries": [
+          "US"
+        ]
+      }
+    },
+    "filme-ingresso-43ba264a331901437d9d3788cb4e3f17": {
+      "checkedAt": "2026-12-13T01:28:39.431Z",
+      "fingerprint": "filme-884650670e01dbee51a9996256a2e511",
+      "status": "special",
+      "candidates": [],
+      "evidence": []
+    },
+    "filme-ingresso-513bd6233a2d15a0693504f306515a3e": {
+      "checkedAt": "2026-12-13T01:28:39.431Z",
+      "fingerprint": "filme-b007f9cbc1b5aef949f0bcd149feb451",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1401757,
+        "imdbId": "tt5691086",
+        "synopsis": "Na Estação Comandante Diniz, na Antártida, a cientista Inês é vítima de um crime brutal. Isolados pelo frio extremo e sem possibilidade de resgate imediato, todos os homens da base se tornam suspeitos, inclusive as maiores autoridades da missão. A subcomandante Elisabeth assume a difícil investigação enquanto as mulheres da estação precisam enfrentar o medo, o silêncio e a violência em um ambiente onde ninguém parece estar acima de qualquer suspeita. Em meio ao isolamento e às tempestades, elas descobrem que o verdadeiro perigo está entre elas.",
+        "tmdbOriginalTitle": "Antártida",
+        "originalReleaseYear": 2026,
+        "tmdbOriginalReleaseDate": "2026-09-17",
+        "tmdbBrazilianReleaseDate": "2026-09-17",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/juOaP7qyl9d6UQ2rv5n9FAqgcRA.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/5bg61sH6kqPVWcBoFUDoe6eqfoX.jpg",
+        "score": 7,
+        "voteCount": 3,
+        "durationMinutes": 94,
+        "productionCountries": [
+          "BR"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 1401757,
+          "title": "Antártida",
+          "originalTitle": "Antártida",
+          "year": 2026,
+          "durationMinutes": 94,
+          "brazilianReleaseDate": "2026-09-17",
+          "score": 11,
+          "decision": "accepted",
+          "reasons": [
+            "Título confirmado após normalização",
+            "Título original coincide com o principal do TMDB",
+            "Ano original ou internacional próximo ao informado",
+            "Duração próxima",
+            "Associação explícita validada nos detalhes oficiais do TMDB"
+          ]
+        }
+      ],
+      "previousCandidates": [
+        1525507,
+        1401757,
+        186620,
+        1375917,
+        17895
+      ]
+    },
+    "filme-ingresso-4dff2ec1fae21122f95c0bcdeba668e2": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-06d22da227a1653bbd9e5ea3e31bf1d8",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1401334,
+        "imdbId": "tt34384168",
+        "synopsis": "Isabel é uma jovem bastante religiosa que tem sua vida transformada quando começa a trabalhar com Enrico, um homem livre e sedutor. À medida que tenta negar a atração pelo colega e o despertar de suas vontades mais proibidas, a moça se vê confrontando tudo o que sempre acreditou rejeitar.",
+        "tmdbOriginalTitle": "Pecadora",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/44fticgCv4YNNMBm03ca3WGkHJT.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/3jLwNepjuZ3ZQWxxTft645SqG84.jpg",
+        "score": 10,
+        "voteCount": 1,
+        "durationMinutes": 113,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-ingresso-66602cd1136eae45f4dad6e9e8bb8dff": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-48a72610fb4519fb7a4618e645cfcd2d",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1260263,
+        "imdbId": "tt31917730",
+        "synopsis": "Rocha decide bancar o casamento da filha em uma ilha e convida seus fiéis parceiros de trabalho Alexandre, Lima e Diguinho, acompanhados de suas famílias, para a celebração, com tudo pago. O cenário parecia perfeito para uma viagem inesquecível, mas a paz dura pouco e logo dá lugar a uma sucessão de surpresas e perrengues",
+        "tmdbOriginalTitle": "Os Farofeiros 3",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1FwuEcVE9xDlljPncsOHBAIE12m.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/8VINm6QWFqh2GgNQxIb9scxxe9w.jpg",
+        "score": 8.25,
+        "voteCount": 4,
+        "durationMinutes": 102,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-ingresso-756ca7728955a66bfdd9a515eff08078": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-f629454eab706368325f5987ea1b122a",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1170608,
+        "imdbId": "tt31378509",
+        "synopsis": "Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.",
+        "tmdbOriginalTitle": "Dune: Part Three",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/1vqK5KEGbD8ItrxHZnvuvvdBhKe.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
+        "score": 5.2,
+        "voteCount": 26,
+        "durationMinutes": 150,
+        "productionCountries": [
+          "US",
+          "AE"
+        ]
+      }
+    },
+    "filme-ingresso-55948c6096be1b350671c53490b1a8a6": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-720ab83d2fc99de46e029ddcb6191544",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1452168,
+        "imdbId": "tt36415529",
+        "synopsis": "Alex Serian é um violoncelista talentoso que retorna a Los Angeles após passar duas décadas viajando pelo mundo. Ao revisitar o passado e redescobrir sua conexão com a arte que o guiou a vida toda, ele embarca em uma jornada de autoconhecimento que promete mudar sua forma de enxergar a si mesmo e o mundo.",
+        "tmdbOriginalTitle": "Behemoth!",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/uJga2NnCFaRldcFluPlVu5SsgxK.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=I6tMFYT9s7E",
+        "score": 7.1,
+        "voteCount": 38,
+        "durationMinutes": 127,
+        "productionCountries": [
+          "US"
+        ]
+      }
+    },
+    "filme-ingresso-83b0bb1283206fa320407b93b64f82f2": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-a605ba407defadf5b8af2d7d0c679766",
+      "status": "matched",
+      "data": {
+        "tmdbId": 76,
+        "imdbId": "tt0112471",
+        "synopsis": "Um jovem estadunidense e uma estudante francesa, se conhecem no trem para Viena e começam a conversar. Ele a convence a desembarcar em Viena e gradativamente vão se envolvendo em uma paixão crescente. Mas no dia seguinte ela irá para Paris e ele voltará aos Estados Unidos.",
+        "tmdbOriginalTitle": "Before Sunrise",
+        "originalReleaseYear": 1995,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/qA2TyqPldTtoTVY3LKrNIG5g6bH.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/gUD2xpkiWaCUabnwMgopECylsKc.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/y36A7pURSv72kHpJ93WvZT1EuqG.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=jGvcbSabADM",
+        "score": 7.97,
+        "voteCount": 5030,
+        "durationMinutes": 100,
+        "productionCountries": [
+          "AT",
+          "US"
+        ]
+      }
+    },
+    "filme-ingresso-7b0c0de2d6e6da354edcff0a4bf5267c": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-393223ee7c905d9a337b23004355a8c0",
+      "status": "matched",
+      "data": {
+        "tmdbId": 615,
+        "imdbId": "tt0335345",
+        "synopsis": "As últimas 12 horas da vida de Jesus de Nazaré. No meio da noite, Jesus é traído por Judas e preso por soldados no Monte das Oliveiras, sob o comando de religiosos hebreus, liderados por Caifás. Após ser severamente espancado pelos seus captores, Jesus é entregue para o governador romano na Judéia, Poncio Pilatos, que não entende o que aquele homem possa ter feito de tão horrível para pedirem a pena máxima.",
+        "tmdbOriginalTitle": "The Passion of the Christ",
+        "originalReleaseYear": 2004,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/4840rkbpsiuow5ew155oVKcqJwj.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/ptGYQgdYCR8GVMVjpJ8QNJSxlkf.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/v9f9MMrq2nGQrN7cHnQRmEq9lSE.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=XWTYrHwnt2M",
+        "score": 7.536,
+        "voteCount": 5464,
+        "durationMinutes": 127,
+        "productionCountries": [
+          "US"
+        ]
+      }
+    },
+    "filme-ingresso-770f10f8445a5eb8819b498aa9e37246": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-ef081738353743bd1ec7cebea8d883bb",
+      "status": "matched",
+      "data": {
+        "tmdbId": 808,
+        "imdbId": "tt0126029",
+        "synopsis": "Em um pântano distante vive Shrek, um ogro solitário que vê, sem mais nem menos, sua vida ser invadida por uma série de personagens de contos de fada. Todos eles foram expulsos de suas casas pelo maligno Lorde Farquaad. Determinado a recuperar a tranquilidade, Shrek faz um acordo com Farquaad: todos os personagens poderão retornar aos seus lares se ele e seu amigo Burro resgatarem uma princesa que foi aprisionada por um dragão.",
+        "tmdbOriginalTitle": "Shrek",
+        "originalReleaseYear": 2001,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/wxeqfC221YMptRRdzxlijAh7q8l.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=CNhIGX-I4NU",
+        "score": 7.781,
+        "voteCount": 19746,
+        "durationMinutes": 90,
+        "productionCountries": [
+          "US"
+        ]
+      }
+    },
+    "filme-ingresso-899a8d278f4bcce7382200e898339050": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-52ca5cf79ba976fba914e6458cf8acd4",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1523898,
+        "imdbId": "tt2216550",
+        "synopsis": "Duas décadas depois da última troca de corpos, Cláudio e Helena vivem uma nova fase da vida ao lado da filha Bia, agora adulta e casada com Aquiles. Tudo parece em equilíbrio até que uma situação inesperada abala a dinâmica da família e coloca as relações à prova. Quando o raio parece cair mais uma vez no mesmo lugar, a família toda é levada a aprender a se colocar no lugar do outro, de um jeito bem literal.",
+        "tmdbOriginalTitle": "Se Eu Fosse Você 3",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1NtHLLXZHNilJ1d8st16ly0CTyW.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/blMdOSGF1Q9cfHoWYzSkPtY91ts.jpg",
+        "score": 5.6,
+        "voteCount": 6,
+        "durationMinutes": 92,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-ingresso-862fef04bb62a9a9b17fdca2b200a8d2": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-e50ce906b1197ebc1023ed84e3a32ca7",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1368568,
+        "imdbId": "tt48462493",
+        "synopsis": "Tio Tony está se sentindo cada vez mais abandonado pelos sobrinhos, que cresceram e estão independentes. Até que um dia um bebê é deixado na porta da casa dele. Sem saber o que fazer, ele aciona os sobrinhos e, juntos, eles criam planos mirabolantes para encontrar os pais da criança.",
+        "tmdbOriginalTitle": "Um Tio Quase Perfeito 3",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ulU6cKsHNg8fQDIFNDIIJhWhhNj.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/rA3I7qzs47r4iVRxVLYgP3i7rc5.jpg",
+        "score": 3.5,
+        "voteCount": 2,
+        "durationMinutes": 95,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-ingresso-87c22e7b3d9659050b8e0ceb07e2a54f": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-f7ab833fc2b3f614b6791ef26378ec6c",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1400336,
+        "imdbId": "tt34966140",
+        "synopsis": "Henry, filho de Greg e Pam Focker, enfrenta o caos familiar ao decidir se casar com uma mulher de personalidade forte que parece ser totalmente incompatível com ele.",
+        "tmdbOriginalTitle": "Focker In-Law",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=YpaWFI2xuN8",
+        "score": 7,
+        "voteCount": 145,
+        "durationMinutes": 105,
+        "productionCountries": [
+          "US"
+        ]
+      }
+    },
+    "filme-ingresso-95c32da277af8a2353878c15ce29e97a": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-afe692f262c8bf491d6e2ac36b4569b7",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1286656,
+        "imdbId": "tt11995650",
+        "synopsis": "Antes de Rocky se tornar uma lenda que atravessa gerações, Stallone precisou lutar para sobreviver. Na pele de um ator fracassado, ele escreve a história definitiva de um perdedor e precisa lutar pela chance de interpretar o papel de sua vida: Rocky Balboa. Conheça a trajetória por trás da criação de Rocky: Um Lutador.",
+        "tmdbOriginalTitle": "I Play Rocky",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/DFmXHiHe1D18lUWsjiTvSlbV8f.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=jq5oCjhQtIc",
+        "score": 8.235,
+        "voteCount": 136,
+        "durationMinutes": 128,
+        "productionCountries": [
+          "US",
+          "AU"
+        ]
+      }
+    },
+    "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-b22313fa803b0fa11f06580884e142d2",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1538497,
+        "imdbId": "tt38077943",
+        "synopsis": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
+        "tmdbOriginalTitle": "Hexed",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=wukJysJNcA4",
+        "score": 6.4,
+        "voteCount": 112,
+        "durationMinutes": 103,
+        "productionCountries": [
+          "US",
+          "CA"
+        ]
+      }
+    },
+    "filme-ingresso-9e33329945848800d8383a1c948ddba4": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-94f8436d12171b462f029a8bf9e201d3",
+      "status": "matched",
+      "data": {
+        "tmdbId": 11036,
+        "imdbId": "tt0332280",
+        "synopsis": "Na década de 40, o operário Noah Calhoun e a rica Allie estão desesperadamente apaixonados, mas os pais da jovem não aprovam o namoro. Quando Noah vai para a Segunda Guerra Mundial, parece ser o fim do romance. Enquanto isso, Allie se envolve com outro homem. Mas quando Noah retorna para a pequena cidade anos mais tarde, próximo ao casamento de Allie, logo se torna claro que a paixão ainda não acabou.",
+        "tmdbOriginalTitle": "The Notebook",
+        "originalReleaseYear": 2004,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/zdXnJqBaGFVtLoPNuMeKfEYUViZ.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/A07izLVyZCrmq0HTvFg6qdqiZE5.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/rNzQyW4f8B8cQeg7Dgj3n6eT5k9.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=FC6biTjEyZw",
+        "score": 7.885,
+        "voteCount": 13150,
+        "durationMinutes": 123,
+        "productionCountries": [
+          "US"
+        ]
+      }
+    },
+    "filme-ingresso-a483f59657dba798e43c98b112287756": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-ec9fa1441e5f88346228e88b69f34579",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1587351,
+        "imdbId": "tt40423349",
+        "synopsis": "Em 1987, dois policiais que possuem personalidades extremamente opostas precisam se unir no maior caso de suas vidas quando milhares de latas cheias de maconha surgem nas margens das praias brasileiras, prestes a transformar o país em um completo caos.",
+        "tmdbOriginalTitle": "Verão da Lata",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/5uHEjDoxLMi1JS4aQEDy66MEnZq.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/sfisKhq7gMadGapvyj6T3sj4zE6.jpg",
+        "voteCount": 0,
+        "durationMinutes": 82,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-ingresso-e997b8e666ab51ee9aed77928a66583b": {
+      "checkedAt": "2026-12-13T01:28:39.431Z",
+      "fingerprint": "filme-fca69ae0fb1d1e4c0759bb5a3a5a023e",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1615391,
+        "imdbId": "tt39482377",
+        "synopsis": "A Galinha Pintadinha precisa se aventurar em território perigoso para recuperar seu ovo quando uma cegonha desastrada o troca pelo de um gavião.",
+        "tmdbOriginalTitle": "Galinha Pintadinha: O Filme",
+        "originalReleaseYear": 2026,
+        "tmdbOriginalReleaseDate": "2026-10-01",
+        "tmdbBrazilianReleaseDate": "2026-10-01",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/k0vvY97hz4hSkD2VOKaJ8W0EypD.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/pK4g5gMtoOAcKZbVvNvlYfUeS1G.jpg",
+        "score": 6.9,
+        "voteCount": 4,
+        "durationMinutes": 82,
+        "productionCountries": [
+          "BR"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 1615391,
+          "title": "Galinha Pintadinha: O Filme",
+          "originalTitle": "Galinha Pintadinha: O Filme",
+          "year": 2026,
+          "durationMinutes": 82,
+          "brazilianReleaseDate": "2026-10-01",
+          "score": 12,
+          "decision": "accepted",
+          "reasons": [
+            "Título confirmado após normalização",
+            "Ano informado coincide com a estreia original ou internacional",
+            "Duração próxima",
+            "Associação explícita validada nos detalhes oficiais do TMDB"
+          ]
+        }
+      ],
+      "previousCandidates": [
+        1615391,
+        1859733
+      ]
+    },
+    "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-b53ff30e00186bc182e826b738bae250",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1003596,
+        "imdbId": "tt21357150",
+        "synopsis": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
+        "tmdbOriginalTitle": "Avengers: Doomsday",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/s6orZYtTN3MUKrUUogT4vnHIWGh.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=xO4CViVPyNk",
+        "score": 7.7,
+        "voteCount": 20,
+        "durationMinutes": 150,
+        "productionCountries": [
+          "US"
+        ]
+      }
+    },
+    "filme-ingresso-f043016cec3732267e97d99545afe0ce": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-703ffe17a5cbdd47fd86870ff086c03c",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1257147,
+        "imdbId": "tt37458193",
+        "synopsis": "Júlia e Clara são melhores amigas e vivem o auge dos seus 50 anos. Quando suas filhas viajam para um intercâmbio de alguns meses em Portugal, as duas precisam enfrentar a saudade e o vazio deixado pelas meninas. A dupla decide sacudir a rotina e embarca para a Europa para surpreender as meninas, mas encara diversos perrengues na jornada.",
+        "tmdbOriginalTitle": "Minha Melhor Amiga",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/q5IF3IHgKC4cQqQCp0VjllNkJp6.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/2ZOT72pIyQLjVcsMzfkkP87od70.jpg",
+        "score": 6.9,
+        "voteCount": 68,
+        "durationMinutes": 118,
+        "productionCountries": [
+          "BR",
+          "PT"
+        ]
+      }
+    },
+    "filme-ingresso-f12287dffe78f264266d6a8d28a72436": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-6f7a146b2a2f3dfec63b4dd7f149f3c0",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1508855,
+        "imdbId": "tt34737700",
+        "synopsis": "Zenóbia, líder de uma casa espiritual nas zonas umbralinas, enfrenta os abismos mais sombrios para resgatar espíritos arrependidos e salvar Domênico, sua alma gêmea perdida nas trevas. Entre batalhas espirituais e perdão extremo, ela arrisca tudo por um amor que acredita ser eterno.",
+        "tmdbOriginalTitle": "Nosso Lar 3: Vida Eterna",
+        "originalReleaseYear": 2027,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/afDsFDpS9ApGQICId5DN5TGMZn3.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/hTFSwqzsLRM0NQemJKShVZX6oFU.jpg",
+        "voteCount": 0,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-863ee9bd9ae3ba539b2b8582902847ec",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1300968,
+        "imdbId": "tt32558705",
+        "synopsis": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
+        "tmdbOriginalTitle": "The Hunger Games: Sunrise on the Reaping",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/xjwf3vDcE2pYSu0RRLTU65tIhsX.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=0x0wH_B1X7k",
+        "score": 7.63,
+        "voteCount": 683,
+        "durationMinutes": 158,
+        "productionCountries": [
+          "US",
+          "DE"
+        ]
+      }
+    },
+    "filme-velox-01a9978fd81d9ce1613f8cbf0a03429b": {
+      "checkedAt": "2026-12-13T01:11:57.491Z",
+      "fingerprint": "filme-7c038600e0503a2d49d7841bd1e29d5a",
+      "status": "matched",
+      "data": {
+        "tmdbId": 46919,
+        "imdbId": "tt0060959",
+        "synopsis": "Utilizando-se de avançados efeitos especiais para a época, Vera Chytilová dirigiu esta obra surrealista que conta a história de duas garotas chamadas Marie, que decidem se adequar ao mundo como ele está: sendo depravadas. Portanto, ambas partem para uma série de encontros forjados e travessuras, desconstruindo o mundo ao seu redor.",
+        "tmdbOriginalTitle": "Sedmikrásky",
+        "originalReleaseYear": 1966,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/A1Ajyl9qdUvK94ABteqEelk6M1Q.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/eGofFNiE5K8p2XEXC6SrnnM8dE3.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=9vBGo95SJz4",
+        "score": 7.3,
+        "voteCount": 473,
+        "durationMinutes": 76,
+        "productionCountries": [
+          "XC"
+        ]
+      }
+    },
+    "filme-ingresso-ffadf382c6581fcb5a5f3efef647b017": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-bb0da21de7e79ae7cc7385421d15b822",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1379486,
+        "imdbId": "tt34374553",
+        "synopsis": "Winifred Notty vive nos limites da loucura, escondendo desejos violentos por trás de um sorriso impecável. Na Inglaterra de 1858, ela é enviada à sombria mansão Ensor House para disciplinar as crianças do lar. Quando os membros da casa começam a desaparecer um a um, fica claro que o verdadeiro terror sempre esteve dentro de casa.",
+        "tmdbOriginalTitle": "Victorian Psycho",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/PknxspZqEf739GAC4L50jF9aNv.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=sDiFol_2j2I",
+        "score": 6.389,
+        "voteCount": 9,
+        "durationMinutes": 102,
+        "productionCountries": [
+          "US",
+          "GB"
+        ]
+      }
+    },
+    "filme-velox-02928a17e96e11399549b95c72edc180": {
+      "checkedAt": "2026-12-13T01:28:39.431Z",
+      "fingerprint": "filme-7c264262e88a9e10615479a8b8329289",
+      "status": "matched",
+      "data": {
+        "tmdbId": 848700,
+        "imdbId": "tt37118301",
+        "synopsis": "Rússia, 2022. Quando Gleb, um diretor de empresa bem-sucedido, se vê sitiado por pressões corporativas crescentes e por um mundo cada vez mais instável, o colapso de sua vida cuidadosamente organizada acelera rumo à violência.",
+        "tmdbOriginalTitle": "Minotaure",
+        "originalReleaseYear": 2026,
+        "tmdbOriginalReleaseDate": "2026-10-14",
+        "tmdbInternationalReleaseDate": "2026-05-20",
+        "tmdbBrazilianReleaseDate": "2026-12-03",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/3MMxmWhcGJTboXgw6HMAgwbvWuA.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/7XH2vaVsishBS0GuCgO3bOXfCaB.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=wdFIMrC4oW8",
+        "score": 7.273,
+        "voteCount": 75,
+        "durationMinutes": 141,
+        "productionCountries": [
+          "FR",
+          "LV",
+          "US",
+          "CH",
+          "DE"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 848700,
+          "title": "Minotauro",
+          "originalTitle": "Minotaure",
+          "year": 2026,
+          "durationMinutes": 141,
+          "internationalReleaseDate": "2026-05-20",
+          "brazilianReleaseDate": "2026-12-03",
+          "score": 18,
+          "decision": "accepted",
+          "reasons": [
+            "Títulos local e original confirmados",
+            "Dois títulos distintos identificam a mesma obra",
+            "Data do fornecedor coincide com uma estreia ou exibição brasileira",
+            "Duração idêntica",
+            "Associação explícita validada nos detalhes oficiais do TMDB"
+          ]
+        }
+      ],
+      "previousCandidates": [
+        848700,
+        18870,
+        855784,
+        1195572,
+        1651347
+      ]
+    },
+    "filme-velox-0dc1cf78d926d21e45504c9112e10a15": {
+      "checkedAt": "2026-12-13T01:11:57.491Z",
+      "fingerprint": "filme-bb36975ebb19909958e6f3372f74376c",
+      "status": "matched",
+      "data": {
+        "tmdbId": 241172,
+        "imdbId": "tt0108031",
+        "synopsis": "Depois de realizar um assalto em que seu parceiro é morto, Samba retorna à sua aldeia na esperança de esquecer seu passado. Ele encontra Saratou, uma antiga paixão, e se estabelece com ela e seu filho. No entanto, suas memórias ameaçam destruir sua felicidade recém-descoberta.",
+        "tmdbOriginalTitle": "Samba Traoré",
+        "originalReleaseYear": 1993,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/4qKEyvfJ0NJmafcUtuAcZVfCQLx.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/cWhMmNpzf8ysKzuBWHN05JS2UGM.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=88k8_KZG91o",
+        "score": 6.4,
+        "voteCount": 10,
+        "durationMinutes": 85,
+        "productionCountries": [
+          "BF",
+          "FR",
+          "CH"
+        ]
+      }
+    },
+    "filme-velox-0c3f82deec40354f811bc7b98cdb5199": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-e590c3fd3d8be1406379170f0cf431f5",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1480321,
+        "imdbId": "tt37186231",
+        "synopsis": "Madalena é uma produtora de cinema tendo que lidar com a morte recente do pai, sua gravidez de 8 meses e a produção de uma ficção científica B onde tudo parece dar errado. Quando Davi, o diretor do filme e seu ex-marido, desaparece misteriosamente do set, Madalena precisa fazer das tripas coração para conseguir terminar o filme antes do bebê nascer.",
+        "tmdbOriginalTitle": "Morte e Vida Madalena",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1DlC1Enn7wGG3B99m3fB66r53r1.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/5IP6wl9Dlr0N0WP2dAhGeBS78Ye.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=yslO810eIhs",
+        "score": 6,
+        "voteCount": 2,
+        "durationMinutes": 85,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-1146a2251ea4a953ab071e7450c3e312": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-d73cf6362edff432858caae9e19a735b",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1717013,
+        "synopsis": "A história e a mística do Homem da Meia-Noite, personagem icônico do Carnaval de Olinda.  Desde 1932, o boneco gigante percorre as ladeiras históricas da cidade, sempre à meia-noite do sábado para o domingo de Carnaval, conduzindo um cortejo que reúne mais de 300 mil foliões — entre manifestações de fé, devoção popular e a rica miscigenação religiosa brasileira.",
+        "tmdbOriginalTitle": "O Homem do Fraque Verde",
+        "originalReleaseYear": 2026,
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/7KxkpiMsufENKpj6MX9TAz6JJND.jpg",
+        "voteCount": 0,
+        "durationMinutes": 73,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-176150e6a9fcfa2088598d068ee775ea": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-c8b432583c5e5f53e8b0730afa6605df",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1477082,
+        "imdbId": "tt36959167",
+        "synopsis": "Mergulhando na obra de Carlos Diegues, cineasta que retratou a história e o espírito do Brasil desde 1961, o longa navega entre seus filmes e sua trajetória pessoal, recuperando entrevistas do diretor ao longo de seis décadas e apresentando imagens inéditas da última filmagem de Diegues, Deus ainda é brasileiro.",
+        "tmdbOriginalTitle": "Para Vigo Me Voy!",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/qOt2fDCHxHJAXAs4cjthIWNXywh.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/2AaovPHwSoKgkH73MbdJVn5bOrB.jpg",
+        "voteCount": 0,
+        "durationMinutes": 97,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-1e0319785590c4373d95b8234ee238c0": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-8752f73f3b4c00163b73a8ca51f5b63e",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1074074,
+        "imdbId": "tt33451014",
+        "synopsis": "Um aclamado diretor espanhol se reúne com sua filha afastada, uma atriz sem sucesso, para filmar. Os dois precisam lidar com seu relacionamento tenso e problemas do passado que nenhum quer abordar diretamente.",
+        "tmdbOriginalTitle": "El ser querido",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/cOVksdufHNF6OHuH7D3yBSxSBbL.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=2I5LLG2XBco",
+        "score": 7.045,
+        "voteCount": 146,
+        "durationMinutes": 135,
+        "productionCountries": [
+          "ES",
+          "FR"
+        ]
+      }
+    },
+    "filme-velox-218cff9e0d87fc2143ee5c1fe6ef119c": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-76a34c5797d7f7b12e1584d6217b2d14",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1269644,
+        "imdbId": "tt22507216",
+        "synopsis": "Verão de 1945. Nanning é um garoto de 12 anos que caça focas, pesca à noite e trabalha arduamente nos campos para ajudar a mãe a sustentar a família. Com a morte de Hitler, surgem conflitos novos, e um segredo de família ameaça destruir a frágil paz recém-descoberta na ilha de Amrum.",
+        "tmdbOriginalTitle": "Amrum",
+        "originalReleaseYear": 2025,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/oiiQVnnEY4M2pz6iZkq59ls9fP.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/yOthd3JqGOSy1BjgvBcmdS7RPnc.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/ganpIWjNoVbxckEQe6ocG3ouowG.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=-izT0MKkvZY",
+        "score": 7.164,
+        "voteCount": 131,
+        "durationMinutes": 93,
+        "productionCountries": [
+          "DE",
+          "BE"
+        ]
+      }
+    },
+    "filme-velox-2c184b3f5e00bf583c8ff61327618867": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-cedec65888c6697c9d861d2d973f6d14",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1765072,
+        "imdbId": "tt45368240",
+        "synopsis": "Trinta e quatro dias antes de ser enviada para a prisão, a notória fundadora do Vale do Silício, Elizabeth Holmes, convida uma equipe de filmagem cética para documentar cada passo seu. O que começa como um retrato íntimo de uma criminosa enigmática se transforma em uma jornada alucinante de três anos rumo ao abismo.",
+        "tmdbOriginalTitle": "You Can See Everything",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=IEx8D1Wb__U",
+        "score": 8.328,
+        "voteCount": 507,
+        "durationMinutes": 175,
+        "productionCountries": [
+          "US"
+        ]
+      }
+    },
+    "filme-velox-241e642940fa5941d6b60a278da91fae": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-3cfafb4222b48328c6f7cd37f4a00d7f",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1433339,
+        "imdbId": "tt35705184",
+        "synopsis": "Após uma discussão aparentemente trivial, Marta e Antonio terminam o relacionamento. Enquanto Marta se isola e tenta lidar com a separação, um sintoma inesperado chama sua atenção: a repentina perda de apetite. Antonio, um chef em ascensão, mergulha no trabalho para seguir em frente, mas, apesar de ter sido ele quem decidiu terminar, não consegue deixar Marta para trás. À medida que suas vidas tomam rumos diferentes, os dois são obrigados a confrontar as consequências de suas escolhas, as perdas e os futuros que imaginaram juntos.",
+        "tmdbOriginalTitle": "Tre ciotole",
+        "originalReleaseYear": 2025,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/AjnySWm7IlujGTwnjfOa9vwuki3.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/uQJ6Tk6dNn1LANjNLyHJF5Siun6.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=u_dMDb43-Ts",
+        "score": 7.105,
+        "voteCount": 128,
+        "durationMinutes": 120,
+        "productionCountries": [
+          "IT",
+          "ES"
+        ]
+      }
+    },
+    "filme-velox-28a2218d5c7a348eed15469243659376": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-1d4e00edec23b8836660d88e683f9c6f",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1422041,
+        "imdbId": "tt35511966",
+        "synopsis": "As histórias de três homens cujas vidas estão intimamente ligadas pelo desejo, pela dor e pela herança, ao longo de três épocas diferentes: 1932, 1937 e 2017.",
+        "tmdbOriginalTitle": "La bola negra",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/kTI5tOaiirNjusWIagVhIeiXuw3.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=lBVxKt0gKDY",
+        "score": 7.8,
+        "voteCount": 332,
+        "durationMinutes": 155,
+        "productionCountries": [
+          "ES",
+          "FR"
+        ]
+      }
+    },
+    "filme-velox-33e2606f24aebda2460c587062c1b863": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-17df0cef91d58abb4a2db5fce7b6323f",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1401459,
+        "imdbId": "tt35410859",
+        "synopsis": "Uma família romeno-norueguesa se muda para uma pequena cidade e vê a educação de seus filhos ser questionada quando contusões são encontradas no corpo da filha mais velha.",
+        "tmdbOriginalTitle": "Fjord",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/rIhqYAVPmMQaTCiBJI5o21KDFM2.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=frg59VOungA",
+        "score": 7.294,
+        "voteCount": 231,
+        "durationMinutes": 146,
+        "productionCountries": [
+          "RO",
+          "NO",
+          "FR",
+          "FI",
+          "DK",
+          "SE",
+          "US"
+        ]
+      }
+    },
+    "filme-velox-30fe2944e78f5d5b81a399fbd92f1fd6": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-e2512817fbf78c1d2c5892cfad5b1618",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1705584,
+        "imdbId": "tt35095917",
+        "synopsis": "Com acesso inédito ao Senado, a diretora Dandara Ferreira acompanha de dentro a trajetória completa da CPI da Covid-19 e transforma esse material exclusivo no registro cinematográfico de um dos momentos mais marcantes da pandemia no Brasil.",
+        "tmdbOriginalTitle": "Anatomia do Caos",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/aGqSBR1znZdSEBsS6loM1m1tRjl.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/iLrhuzTyKc5Gms5WmfXNdTJmCtN.jpg",
+        "score": 8.5,
+        "voteCount": 4,
+        "durationMinutes": 88,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-30401e7c96c91fbacdc29822a3d96802": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-075638a09c586ce3fd01a38ccbd7c3d8",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1178602,
+        "imdbId": "tt32247943",
+        "synopsis": "Durante um fim de semana no campo, Laura, uma estudante de Berlim, sobrevive milagrosamente a um acidente de carro. Fisicamente ilesa, mas profundamente abalada, ela é acolhida por Betty, que testemunhou o acidente e cuida dela com carinho. Aos poucos, o marido e o filho de Betty superam a relutância inicial, e uma tranquilidade quase familiar se instala. Mas, logo, eles não conseguem mais ignorar o passado e Laura precisa enfrentar a sua própria vida.",
+        "tmdbOriginalTitle": "Miroirs No. 3",
+        "originalReleaseYear": 2025,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/sBmk1aaiepcBfC3l5NpEsdEoawP.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/hlqyA1FsDKSjgA12RMNKlmX797m.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/41P4T0D1i7xbVAnIGplsacP5Uim.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=PqNG8EWydW0",
+        "score": 6.7,
+        "voteCount": 67,
+        "durationMinutes": 86,
+        "productionCountries": [
+          "DE"
+        ]
+      }
+    },
+    "filme-velox-3b051fedd44b3a58493300298259565c": {
+      "checkedAt": "2026-12-13T01:28:39.431Z",
+      "fingerprint": "filme-04a86ccd45ca91d000077dad177be60d",
+      "status": "matched",
+      "data": {
+        "tmdbId": 11645,
+        "imdbId": "tt0089881",
+        "synopsis": "Um senhor feudal decide dividir seu reino entre os três filhos, acreditando que a família permanecerá unida depois de sua morte. No entanto, a disputa pelo poder transforma a herança em uma guerra brutal, marcada por traições, vingança e ambição.",
+        "tmdbOriginalTitle": "乱",
+        "originalReleaseYear": 1985,
+        "tmdbOriginalReleaseDate": "1985-06-01",
+        "tmdbInternationalReleaseDate": "1985-05-25",
+        "tmdbBrazilianReleaseDate": "1986-12-19",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/vxEfLEdPbUJW8ZD9ymGQ6ZJzuyf.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/gWw6iyVEoWtYLRNeyS9nv6sgXlx.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=29ukiH4_GvQ",
+        "score": 8.036,
+        "voteCount": 2001,
+        "durationMinutes": 162,
+        "productionCountries": [
+          "JP",
+          "FR"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 11645,
+          "title": "Ran",
+          "originalTitle": "乱",
+          "year": 1985,
+          "durationMinutes": 162,
+          "internationalReleaseDate": "1985-05-25",
+          "brazilianReleaseDate": "1986-12-19",
+          "score": 14,
+          "decision": "accepted",
+          "reasons": [
+            "Título confirmado após normalização",
+            "Data do fornecedor coincide com uma estreia ou exibição brasileira",
+            "Duração idêntica",
+            "Associação explícita validada nos detalhes oficiais do TMDB"
+          ]
+        }
+      ],
+      "previousCandidates": [
+        635736,
+        11645
+      ]
+    },
+    "filme-velox-3a2f347e4f8f59e5e6aa1d69a7546d54": {
+      "checkedAt": "2026-12-13T01:28:39.431Z",
+      "fingerprint": "filme-350db52b8107b380e1a21db1d29bef17",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1800849,
+        "synopsis": "Da pobreza na Itália às noites vibrantes do Rio de Janeiro, Pasquale, Gaetano e Alfonso Segreto encontram no entretenimento um caminho para mudar de vida. Entre pequenos delitos, ambições e conflitos familiares, os três irmãos italianos tornam-se empresários da diversão e protagonistas do nascimento do cinema brasileiro.",
+        "tmdbOriginalTitle": "Os Irmãos Segreto",
+        "originalReleaseYear": 2026,
+        "tmdbOriginalReleaseDate": "2026-11-26",
+        "tmdbBrazilianReleaseDate": "2026-11-26",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/sNn2NSx18FffICqFyxalwibqahk.jpg",
+        "voteCount": 0,
+        "durationMinutes": 76,
+        "productionCountries": [
+          "BR",
+          "IT"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 1800849,
+          "title": "Os Irmãos Segreto",
+          "originalTitle": "Os Irmãos Segreto",
+          "year": 2026,
+          "durationMinutes": 76,
+          "brazilianReleaseDate": "2026-11-26",
+          "score": 13,
+          "decision": "accepted",
+          "reasons": [
+            "Título confirmado após normalização",
+            "Data do fornecedor coincide com uma estreia ou exibição brasileira",
+            "Duração próxima",
+            "Associação explícita validada nos detalhes oficiais do TMDB"
+          ]
+        }
+      ],
+      "previousCandidates": [
+        1800849,
+        1233249
+      ]
+    },
+    "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8": {
+      "checkedAt": "2026-12-13T01:28:39.431Z",
+      "fingerprint": "filme-a89ac142cae6c290720796b7cbb52dac",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1437981,
+        "imdbId": "tt39328391",
+        "synopsis": "Em 1916, em plena Primeira Guerra Mundial, o jovem soldado belga Pierre é enviado para o brutal fronte de batalha das trincheiras. Para tentar manter a sanidade, ele decide juntar-se a uma trupe de teatro improvisada nos bastidores da linha inimiga. Lá, Pierre conhece Francis, o líder criativo do grupo, e os dois acabam desenvolvendo uma intensa e secreta história de amor.",
+        "tmdbOriginalTitle": "Les Braves",
+        "originalReleaseYear": 2026,
+        "tmdbOriginalReleaseDate": "2026-10-21",
+        "tmdbInternationalReleaseDate": "2026-05-21",
+        "tmdbBrazilianReleaseDate": "2026-12-31",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/pePsTAhnEc7w7jUU3lI7l1SNnN9.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/qy5ytiCeyR9uW5HsLDOFaOQ8yEr.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=T1SAZTIZnrQ",
+        "score": 7.5,
+        "voteCount": 38,
+        "durationMinutes": 128,
+        "productionCountries": [
+          "BE",
+          "FR",
+          "NL",
+          "GB"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 1437981,
+          "title": "Covarde",
+          "originalTitle": "Les Braves",
+          "year": 2026,
+          "durationMinutes": 128,
+          "internationalReleaseDate": "2026-05-21",
+          "brazilianReleaseDate": "2026-12-31",
+          "score": 14,
+          "decision": "accepted",
+          "reasons": [
+            "Título confirmado após normalização",
+            "Data do fornecedor coincide com uma estreia ou exibição brasileira",
+            "Duração idêntica",
+            "Associação explícita validada nos detalhes oficiais do TMDB"
+          ]
+        }
+      ],
+      "previousCandidates": [
+        1408589,
+        740399,
+        166082,
+        453415,
+        1104169
+      ]
+    },
+    "filme-velox-4c46192cc1bdcb86a7c668c27ed1c90b": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-1d63150d9a4145170bb990a5d6a19d9e",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1616523,
+        "imdbId": "tt39368536",
+        "synopsis": "No zumbido hipnótico de uma ressonância magnética, Rosa é orientada a evocar uma lembrança feliz. Nessa odisseia pelo subconsciente, ela reencontra sua mãe, Dalva, e juntas inventam memórias que nunca existiram.",
+        "tmdbOriginalTitle": "Fiz um Foguete Imaginando Que Você Vinha",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/s7fkFamJ1jlDk1IkPPlap8vtIid.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/hjf4K7LRJT10V9YvZUCdXp35ip4.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=XWKbLw0k-28",
+        "voteCount": 0,
+        "durationMinutes": 92,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-7a850a91bd89fca8079383b9d4ada38a",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1381273,
+        "imdbId": "tt34385689",
+        "synopsis": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio boa demais para ser verdade, os dois se envolvem com o perigoso mundo da máfia russa, e os laços familiares começam a se romper, com consequências que mudam suas vidas para sempre.",
+        "tmdbOriginalTitle": "Paper Tiger",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
+        "score": 6.976,
+        "voteCount": 84,
+        "durationMinutes": 115,
+        "productionCountries": [
+          "US",
+          "BR",
+          "IT",
+          "FR",
+          "CY",
+          "GB",
+          "QA"
+        ]
+      }
+    },
+    "filme-velox-4c3ab753d755cf9c54c7f5372d5a86eb": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-232939460b1c313e9ba71ce75d9ce3e0",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1432605,
+        "imdbId": "tt35695538",
+        "synopsis": "Lagos, crise eleitoral de 1993. Dois irmãos viajam à capital nigeriana com o pai, de quem estão afastados, e a família enfrenta uma jornada pela cidade enquanto a agitação política ameaça a volta para casa.",
+        "tmdbOriginalTitle": "My Father's Shadow",
+        "originalReleaseYear": 2025,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/AbxSu97NHWg3zXAPwoFnFzIo2VA.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/oWFTMRTaFSmZQ88HkN5ggWCvLY1.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/pwxgAsfKviP8pt6LHbU97N0UV9l.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=50ICTaEuQxg",
+        "score": 7.15,
+        "voteCount": 60,
+        "durationMinutes": 94,
+        "productionCountries": [
+          "NG",
+          "GB",
+          "IE"
+        ]
+      }
+    },
+    "filme-velox-4feaf58375eca9bab16c9c7cec1d02c4": {
+      "checkedAt": "2026-12-13T01:28:39.431Z",
+      "fingerprint": "filme-22e70ef8d90f90ee1a47373e9d9dbe87",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1061798,
+        "imdbId": "tt36955518",
+        "synopsis": "Jim, ícone sexy da cena queer, vê sua vida virar de cabeça pra baixo quando contrai Heterotopzis, um vírus estranho que transforma homens gays... em héteros. A partir de então, todos viram as costas pra ele, exceto seu último seguidor (e primeiro admirador), Lucien, um jovem que luta pra se aceitar. Juntos, eles partirão em busca de um remédio misterioso capaz de curar Jim e evitar a extinção da sua comunidade.",
+        "tmdbOriginalTitle": "Jim Queen à la recherche de la Chloroqueer",
+        "originalReleaseYear": 2026,
+        "tmdbOriginalReleaseDate": "2026-06-17",
+        "tmdbInternationalReleaseDate": "2026-05-17",
+        "tmdbBrazilianReleaseDate": "2026-11-19",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/vQw05sfFEVCVpysDAU5C8NU1gMO.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/bILLk1YLaCWmJrhBXXWfYqZpMr8.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/nvmGrOzolKlW1z90rLudSjPm9cG.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=CHof1Bc8oeM",
+        "score": 7.8,
+        "voteCount": 118,
+        "durationMinutes": 85,
+        "productionCountries": [
+          "FR",
+          "BE"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 1061798,
+          "title": "Jim Queen à la recherche de la Chloroqueer",
+          "originalTitle": "Jim Queen à la recherche de la Chloroqueer",
+          "year": 2026,
+          "durationMinutes": 85,
+          "internationalReleaseDate": "2026-05-17",
+          "brazilianReleaseDate": "2026-11-19",
+          "score": 14,
+          "decision": "accepted",
+          "reasons": [
+            "Título confirmado após normalização",
+            "Data do fornecedor coincide com uma estreia ou exibição brasileira",
+            "Duração idêntica",
+            "Associação explícita validada nos detalhes oficiais do TMDB"
+          ]
+        }
+      ]
+    },
+    "filme-velox-54307bc756048b4db4e1414c8f4efd7d": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-6b14a59dcacb2dbf1a10f3299236014e",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1613093,
+        "synopsis": "Duas irmãs, Bethânia e Laura, se reencontram para tratar de um assunto familiar. Elas seguem viagem pelas estradas do agreste pernambucano em busca do corpo do pai, Seu Lauro. Em casa, a filha de Bethânia edita um vídeo em que vivos e mortos se confundem num jogo de silêncios e revelações. Ao Sabor das Cinzas é um realismo fantástico sobre o colapso da comunicação e o luto transmitido em tempo real.",
+        "tmdbOriginalTitle": "Ao Sabor das Cinzas",
+        "originalReleaseYear": 2026,
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/m8XvBzhRmA7is8BX3913vauaC9e.jpg",
+        "voteCount": 0,
+        "durationMinutes": 85,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-563e9396973226806f6a15e72c5fe898": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-eb0fa0920ba9c4548167aaf9948d18ba",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1278021,
+        "imdbId": "tt39205756",
+        "synopsis": "À beira de um colapso com sue filhe rebelde, Malu vê a sua rotina ruir quando uma maldição transforma privadas em criaturas assassinas. Sugada para um pesadelo, ela descobre que maternidade, luto e terror existencial não desaparecem com uma descarga.",
+        "tmdbOriginalTitle": "Privadas de Suas Vidas",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6Qd2D84vUrL3jChWnjJ0MH8nQew.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/50AXEt1XBY7fyIhVUSMpwzpFJRz.jpg",
+        "score": 4.3,
+        "voteCount": 3,
+        "durationMinutes": 101,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-5896a274baec086d26d7c7a61236d7da": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-8a177be885f0561b64f4ce3ca402e456",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1157869,
+        "imdbId": "tt36646880",
+        "synopsis": "Em busca de inspiração para seu novo romance, Sylvie, uma escritora francesa em crise criativa, passa os dias observando secretamente os vizinhos do prédio em frente ao seu apartamento em Paris. Tentando recuperar o brilho de seus anos de prestígio, ela transforma a rotina alheia em matéria-prima para sua escrita. Mas, quando contrata Adam para ajudá-la nas tarefas do dia a dia, a linha entre observação e interferência começa a se desfazer, desencadeando consequências inesperadas para ela, seus vizinhos e sua própria ficção.",
+        "tmdbOriginalTitle": "Histoires parallèles",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/vyrIBiX5iD2c5Ru38DljRx9VgEm.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/skVHP9WjL0N7urDMJGXev2RwoK8.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=y3BV9KeJzGM",
+        "score": 5.8,
+        "voteCount": 79,
+        "durationMinutes": 139,
+        "productionCountries": [
+          "FR",
+          "BE",
+          "IT",
+          "US",
+          "SA"
+        ]
+      }
+    },
+    "filme-velox-5b798b8617cffed62b82e2ee2303d302": {
+      "checkedAt": "2026-12-13T01:28:39.431Z",
+      "fingerprint": "filme-404777a26dec0374605527dde44039a9",
+      "status": "matched",
+      "data": {
+        "tmdbId": 47244,
+        "imdbId": "tt0216605",
+        "synopsis": "A relação entre Simon, um jovem possessivo, e Ariane, sua amante passiva. Ele está convencido de que ela está tendo um caso com uma mulher. Enquanto Simon implacavelmente persegue cada movimento dela, os dois se encontram presos em um ciclo de ciúme, desejo erótico e autodestruição. Adaptando o quinto volume de Em Busca do Tempo Perdido de Marcel Proust, Chantal Akerman transforma o material em um estudo hipnotizante de voyeurismo, controle e obsessão sexual neste filme impressionante.",
+        "tmdbOriginalTitle": "La Captive",
+        "originalReleaseYear": 2000,
+        "tmdbOriginalReleaseDate": "2000-09-27",
+        "tmdbInternationalReleaseDate": "2000-05-15",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/5bAnFKlLcjRd6SK3it3tCvfwc2C.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/mcQUooTJx0crr1HqVPPsvbH2xU6.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/i5t2LANNUGap7J3yDMpkaBa6K5u.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=A32wjB41wW8",
+        "score": 5.7,
+        "voteCount": 75,
+        "durationMinutes": 118,
+        "productionCountries": [
+          "FR",
+          "BE"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 47244,
+          "title": "A Prisioneira",
+          "originalTitle": "La Captive",
+          "year": 2000,
+          "durationMinutes": 118,
+          "internationalReleaseDate": "2000-05-15",
+          "score": 16,
+          "decision": "accepted",
+          "reasons": [
+            "Títulos local e original confirmados",
+            "Título original coincide com o principal do TMDB",
+            "Dois títulos distintos identificam a mesma obra",
+            "Ano da data local coincide com o de uma exibição brasileira",
+            "Duração próxima",
+            "Associação explícita validada nos detalhes oficiais do TMDB"
+          ]
+        }
+      ],
+      "previousCandidates": [
+        1293159,
+        47244,
+        16335
+      ]
+    },
+    "filme-velox-57bef418410b12d5e1a26ab1c8521003": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-b1027865346baf7bbc20a18089c4cf1e",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1611769,
+        "synopsis": "Roma, junho de 1979. Exilados brasileiros filmam a Conferência Internacional pela Anistia no Brasil, o maior encontro da esquerda brasileira fora do país. Quase meio século depois, essas imagens reacendem o debate sobre a manutenção do aparato repressivo da ditadura e a impunidade dos torturadores.",
+        "tmdbOriginalTitle": "Anistia 79",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/gWhU724R7ExeGqhtDIQPfECwzXq.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/946BzAqJpXNPoFKKT5fLAKAbMzE.jpg",
+        "voteCount": 0,
+        "durationMinutes": 105,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-69169bb4d8d0a4629a64611f6184b366": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-c66c736c49c81ed57349c4648f640eb8",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1312325,
+        "imdbId": "tt32821479",
+        "synopsis": "Max e seus amigos, Pedro e Bruna, descobrem uma máquina do tempo e decidem testá-la. O que começa como uma aventura rapidamente se transforma em pesadelo quando Pedro, inexplicavelmente, tenta matar Max, que precisa voltar alguns segundos no passado, repetidas vezes, para sobreviver e descobrir a verdade. Presos em uma linha temporal instável, os três amigos enfrentam verdades sombrias sobre si mesmos, o peso de suas escolhas e as consequências imprevisíveis de tentar reescrever o destino.",
+        "tmdbOriginalTitle": "Consequências Paralelas",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/pUru4nzbQMJQQyiosJC0308ZDF1.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/cI4VHendujuxnXzuOX8b8jLJl5m.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=83GZgAPphCQ",
+        "score": 6,
+        "voteCount": 1,
+        "durationMinutes": 80,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-692a1bf8877be6c12e8ea90092150f88": {
+      "checkedAt": "2026-12-13T01:28:39.431Z",
+      "fingerprint": "filme-09c7028be39d3a3aab8d13abb43ba072",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1422562,
+        "imdbId": "tt35524793",
+        "synopsis": "Uma estrela pop em ascensão lida com a complexidade da fama e as pressões da indústria enquanto se prepara para sua primeira turnê de arena.",
+        "tmdbOriginalTitle": "The Moment",
+        "originalReleaseYear": 2026,
+        "tmdbOriginalReleaseDate": "2026-01-30",
+        "tmdbInternationalReleaseDate": "2026-01-23",
+        "tmdbBrazilianReleaseDate": "2026-02-19",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/lQUsfSUcai6ZOHQHgobSlF0IDUV.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/br52pIFl1dLvoDwMtFtmm6BapIH.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/dYgCgTqqMnWdsnP2XirdcFB28ch.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=2oiLhpZp7sY",
+        "score": 6.2,
+        "voteCount": 107,
+        "durationMinutes": 103,
+        "productionCountries": [
+          "US"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 1422562,
+          "title": "The Moment",
+          "originalTitle": "The Moment",
+          "year": 2026,
+          "durationMinutes": 103,
+          "internationalReleaseDate": "2026-01-23",
+          "brazilianReleaseDate": "2026-02-19",
+          "score": 17,
+          "decision": "accepted",
+          "reasons": [
+            "Títulos local e original confirmados",
+            "Título original coincide com o principal do TMDB",
+            "Dois títulos distintos identificam a mesma obra",
+            "Ano da data local coincide com o de uma exibição brasileira",
+            "Duração idêntica",
+            "Associação explícita validada nos detalhes oficiais do TMDB"
+          ]
+        }
+      ],
+      "previousCandidates": [
+        1422562,
+        1630468,
+        1135899,
+        1307447,
+        174376
+      ]
+    },
+    "filme-velox-6a65a31c3b3101009b4cf5b583d8449b": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-92ade0aa96e2421e70930a29566f8e7b",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1248832,
+        "imdbId": "tt31450459",
+        "synopsis": "O homem mais poderoso do mundo embarca em uma missão frenética para provar que é o salvador da humanidade, antes que o desastre desencadeado por ele destrua tudo.",
+        "tmdbOriginalTitle": "Digger",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/rwMxkkfnFdNmCXwoOjCjf8PzZSR.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/uURPvPPuFwb2Rjy5NgTFQjHlwaP.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=job8V254NAE",
+        "score": 7.465,
+        "voteCount": 560,
+        "durationMinutes": 129,
+        "productionCountries": [
+          "US"
+        ]
+      }
+    },
+    "filme-velox-704c4d59f0d4c510aa9c533cbd00accc": {
+      "checkedAt": "2026-12-13T01:11:57.491Z",
+      "fingerprint": "filme-ea32d1e288f014c6a01df518bd97e26c",
+      "status": "matched",
+      "data": {
+        "tmdbId": 65482,
+        "imdbId": "tt0100784",
+        "synopsis": "Saga retorna à sua aldeia após uma ausência de dois anos. Muita coisa mudou. Sua noiva Nogma se tornou a segunda esposa de seu pai. Mesmo assim, Saga e Nogma ainda se amam, violam a lei comunitária tradicional e têm um caso. Para a aldeia isso é incesto e Saga deve morrer.",
+        "tmdbOriginalTitle": "Tilaï",
+        "originalReleaseYear": 1990,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/y9T1CHrNLzoSqhQwWqz0MktXbSj.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/lmprAWeFlaGGvljzhnbfBDiYOpJ.jpg",
+        "score": 6.543,
+        "voteCount": 23,
+        "durationMinutes": 81,
+        "productionCountries": [
+          "BF",
+          "FR",
+          "DE",
+          "CH",
+          "GB"
+        ]
+      }
+    },
+    "filme-velox-6fb2768cc0cb824917c412dd600bf77d": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-b51c7a053ef638a37cfc869b82421d4b",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1493089,
+        "imdbId": "tt7677738",
+        "synopsis": "Com o Brasil tomado por doenças transmitidas pelo Aedes Aegypti, a cidade de Picuí, no sertão da Paraíba, recebe um grupo de cientistas estrangeiros para um experimento que usa urânio visando erradicar o mosquito. Quando o teste fracassa, coisas estranhas começam a acontecer e uma pesquisadora brasileira entra em ação para conter o desastre.",
+        "tmdbOriginalTitle": "Yellow Cake",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1raRsCPsyezbDdKSnWlMiU0JHpV.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/7wQ6pdfH9pSC29zXGYEN4MIztRw.jpg",
+        "voteCount": 0,
+        "durationMinutes": 97,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-6c051b3f3eaab60ab19b74dbb0774b42": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-b2d6d6410c41731a22858e15bbd72907",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1476614,
+        "imdbId": "tt36834996",
+        "synopsis": "Diretora de uma instituição de cuidados para idosos, Marie-Lou se esforça para introduzir uma filosofia de atendimento baseada na escuta e no respeito à dignidade dos residentes, apesar da resistência de parte de sua equipe. Seu encontro com Mari, uma diretora de teatro japonesa que luta contra o câncer, altera profundamente seu caminho. Ao formarem uma amizade profunda e de apoio mútuo, as duas unem forças em uma luta para tornar o impossível possível.",
+        "tmdbOriginalTitle": "急に具合が悪くなる",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/fQ9Ihr6RYRYHpMq4ybA83URwAtN.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=2AxtdPvDojA",
+        "score": 7.792,
+        "voteCount": 101,
+        "durationMinutes": 196,
+        "productionCountries": [
+          "JP",
+          "FR",
+          "BE",
+          "DE"
+        ]
+      }
+    },
+    "filme-velox-858aaf0da213ac3071a9fe05272dbb9e": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-e8298ae293613746f5c075052ea086dd",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1472651,
+        "imdbId": "tt46023404",
+        "synopsis": "Depois que seu pai sofre um ataque cardíaco, Tereza se muda com a filha Pina, de 6 anos, do Rio de Janeiro para o Rio Grande do Sul. Dançarina talentosa, mas que nunca recebeu reconhecimento, ela entra em crise quando a menina entra numa competição de talentos e começa a fazer sucesso.",
+        "tmdbOriginalTitle": "Talismã",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/xyP8J60HDLL9XDIUYZveaaVELSo.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/kQVBAFzvQZm2WfXbFQK6DNgGhU6.jpg",
+        "voteCount": 0,
+        "durationMinutes": 80,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-82f7fb70c7a18e3ad1762ba6e1f3f490": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-d6027f5cf595c53794de0eddf4b13e50",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1251608,
+        "imdbId": "tt28151657",
+        "synopsis": "Décadas após seu misterioso desaparecimento, a Condessa Sangrenta ressurge na Viena dos dias atuais, onde reencontra sua fiel criada, Hermine, para procurar um livro perigoso, capaz de destruir todo o mal — inclusive todos os vampiros, assim como elas. As duas partem em uma caça ao tesouro pelos magníficos locais históricos da cidade e recrutam o melancólico sobrinho da condessa — um vampiro vegetariano chamado Bubi — e seu psicoterapeuta, enquanto ampliam as buscas até a região da Boêmia. Enquanto isso, uma dupla de vampirologistas e um inspetor de polícia seguem obstinadamente seus passos.",
+        "tmdbOriginalTitle": "Die Blutgräfin",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/9IdxfMvkZzO8wjnygz784OzaK03.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/umVTLVc7sjLqEMClbkvIA2SjOLg.jpg",
+        "score": 4,
+        "voteCount": 2,
+        "durationMinutes": 119,
+        "productionCountries": [
+          "AT",
+          "LU",
+          "DE"
+        ]
+      }
+    },
+    "filme-velox-74c80e2f2a72a2641219a6b4d05962ce": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-58d5eae020aee66bca07afa10f1f6db9",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1368337,
+        "imdbId": "tt33764258",
+        "synopsis": "Acompanhe o rei grego Odisseu em sua perigosa jornada de 20 anos para voltar a Ítaca após a Guerra de Troia, enfrentando monstros e deuses enquanto sua esposa Penélope resiste em seu reino.",
+        "tmdbOriginalTitle": "The Odyssey",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/rKg1iPC0xrmyd9cZYvcil8d9I6W.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/4zPrODz9yjmGiVpJEdSQztgReGm.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=bWS53kXnl5M",
+        "score": 8.045,
+        "voteCount": 5992,
+        "durationMinutes": 172,
+        "productionCountries": [
+          "GB",
+          "US"
+        ]
+      }
+    },
+    "filme-velox-94e0d72c282c1aba87fc2154f6ac012c": {
+      "checkedAt": "2026-12-13T01:28:39.431Z",
+      "fingerprint": "filme-b4fe31f707aa1b280cac2866f50838c8",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1291199,
+        "imdbId": "tt34954646",
+        "synopsis": "Cecília, uma jovem modelo de sucesso, retorna a Recife, sua cidade-natal, para passar o natal com a mãe. Certa noite, um vizinho que ela não vê há muito tempo, João, lhe mostra um misterioso frasco contendo uma substância verde tóxica. Cecília começa a se apaixonar por João, mas também descobre que ele está envolvido com uma estranha seita ao redor da figura de Salomé, a sanguinária princesa bíblica.",
+        "tmdbOriginalTitle": "Salomé",
+        "originalReleaseYear": 2024,
+        "tmdbOriginalReleaseDate": "2024-10-16",
+        "tmdbInternationalReleaseDate": "2024-10-16",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1NYOa4W7eYxclqXo6LlJ8DiWrKq.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/zRKOb9xkC1NZ3l3nGySJJoPeO0w.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=1zeFRmZU3VM",
+        "voteCount": 0,
+        "durationMinutes": 118,
+        "productionCountries": [
+          "BR"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 1291199,
+          "title": "Salomé",
+          "originalTitle": "Salomé",
+          "year": 2024,
+          "durationMinutes": 118,
+          "internationalReleaseDate": "2024-10-16",
+          "score": 10,
+          "decision": "accepted",
+          "reasons": [
+            "Título confirmado após normalização",
+            "Título original coincide com o principal do TMDB",
+            "Duração próxima",
+            "Associação explícita validada nos detalhes oficiais do TMDB"
+          ]
+        }
+      ],
+      "previousCandidates": [
+        1445920,
+        1447116,
+        503492,
+        1036317,
+        40165
+      ]
+    },
+    "filme-velox-8a304b07034758275c5fb9db9189196a": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-c713020946b26c85b8cd050f7de57c40",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1576547,
+        "synopsis": "Buenos Aires é uma pequena cidade brasileira que tem o mesmo nome da capital da Argentina. Seus moradores celebram essa coincidência nominal com a criação de vínculos afetivos manifestados no futebol e na cultura durante a última Copa do Mundo.",
+        "tmdbOriginalTitle": "BuenosAires",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/5l7pTXyFymTS8HtlRVcMySV54Mi.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/hCXdZXcNdgFwjmQ4iK75Mkt1UuJ.jpg",
+        "voteCount": 0,
+        "durationMinutes": 70,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-8f78d89d44695576c6c38c7a0e107e63": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-a48dc7f38d282ee700e9f03b77c764ae",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1299329,
+        "imdbId": "tt32321285",
+        "synopsis": "Depois que Josephine, de 8 anos, testemunha acidentalmente um crime no Golden Gate Park, ela age em busca de uma maneira de recuperar o controle de sua segurança, enquanto os adultos não conseguem consolá-la.",
+        "tmdbOriginalTitle": "Josephine",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/zmq4i0GZhy2KktKPhDB0REVSutM.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=d7NLG3IfowQ",
+        "score": 8.5,
+        "voteCount": 14,
+        "durationMinutes": 119,
+        "productionCountries": [
+          "US"
+        ]
+      }
+    },
+    "filme-velox-bf3622b9ff162b1859ef57b6977eab99": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-96000d31c367ff0b82a80029f2e3357e",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1539301,
+        "imdbId": "tt42254052",
+        "synopsis": "Entre memórias pessoais e pesquisas históricas, uma cineasta, filha de uma trabalhadora doméstica, percorre quatro estados brasileiros historicamente marcados pela escravidão. Ao investigar como a arquitetura foi projetada para segregar corpos e sustentar hierarquias, ela encontra mulheres que enfrentam esse legado e lutam para que suas filhas possam sonhar outros destinos.",
+        "tmdbOriginalTitle": "Aqui Não Entra Luz",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/dZwYDtm9a59oyrvCxZphXUsYyXr.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/lpFvUruByCj7PR6ABBJQ7k5lCCr.jpg",
+        "voteCount": 0,
+        "durationMinutes": 74,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-c008329595638243fe21df32b58d2aa3": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-e25b1667d87f8e59ae2518866fbf11a5",
+      "status": "matched",
+      "data": {
+        "tmdbId": 940009,
+        "imdbId": "tt18270542",
+        "synopsis": "Em Metropia, uma cidade gigantesca em um futuro alternativo imaginado a partir de 1939, o detetive particular Raymond Gunn envolve-se em um caso que reúne alienígenas, assassinatos e uma estrela multimídia chamada Venus Nova.",
+        "tmdbOriginalTitle": "Ray Gunn",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/qXexEAo999wlEp5rMsFnVSRaTSM.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=oAmCTknTA6I",
+        "score": 8.6,
+        "voteCount": 12,
+        "durationMinutes": 119,
+        "productionCountries": [
+          "US",
+          "ES"
+        ]
+      }
+    },
+    "filme-velox-b91ad701216c338c7fa90e670de4dcf3": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-3768616f46af4a13ff6cea5ca96023b9",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1755291,
+        "imdbId": "tt44766123",
+        "synopsis": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
+        "tmdbOriginalTitle": "NAZA",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=40KW6knYMo4",
+        "score": 8.107,
+        "voteCount": 192,
+        "durationMinutes": 77,
+        "productionCountries": [
+          "US",
+          "GB"
+        ]
+      }
+    },
+    "filme-velox-c71ac2f574e5dbb73177d1b08a098970": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-e7103409e72c062282c7e75faa4e6a71",
+      "status": "matched",
+      "data": {
+        "tmdbId": 975335,
+        "imdbId": "tt36456563",
+        "synopsis": "Século XVI. Fernão de Magalhães, um jovem e ambicioso navegador português, se rebela contra o poder do Rei, que não apoia seu sonho de descobrir o mundo. Ele convence a Coroa Espanhola a financiar sua ousada expedição às lendárias terras do Oriente. A viagem se revela exaustiva além do imaginável, com a fome e os motins levando a tripulação ao limite.",
+        "tmdbOriginalTitle": "Magalhães",
+        "originalReleaseYear": 2025,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/8nv5MUtEBMX4DDkrFkDhkppRxuD.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/iS6da0E4m3RyXRxNmQPzEGvofte.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=8h7rriQD1qc",
+        "score": 6.128,
+        "voteCount": 47,
+        "durationMinutes": 160,
+        "productionCountries": [
+          "PH",
+          "PT",
+          "ES",
+          "FR",
+          "TW"
+        ]
+      }
+    },
+    "filme-velox-c41558760f113acb5786eb5e72301c5c": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-85003be69d7cb8cefcf8982922153e55",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1426957,
+        "imdbId": "tt39382808",
+        "synopsis": "O músico de blues Al Cook vive em um apartamento repleto de memórias. Lá fora, o mundo segue em frente sem ele. Mas quando sua casa é destinada à demolição, das ruínas de sua existência, um sonho há muito esquecido ressurge repentinamente.",
+        "tmdbOriginalTitle": "The Loneliest Man in Town",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/t3ZwVqb0BFxZneoO6rXnav0QyZM.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/dm8HprLOd4uKCuik8gpXhpc8LwB.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=-M4x9qXC71k",
+        "score": 8.5,
+        "voteCount": 1,
+        "durationMinutes": 86,
+        "productionCountries": [
+          "AT"
+        ]
+      }
+    },
+    "filme-velox-c09392aa65215a8ca2b76c7dd1f2845e": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-cd024164942d1cc1c7f9aef315b52367",
+      "status": "matched",
+      "data": {
+        "tmdbId": 524635,
+        "imdbId": "tt8667404",
+        "synopsis": "Uma nadadora olímpica foge de um lar abusivo, conseguindo uma bolsa de estudos no Texas. Após perdê-la devido ao vício, ela se muda para Oregon, onde estuda com Kesey. É através da escrita, do apoio familiar e da autodescoberta que ela, finalmente, consegue superar seu passado traumático.",
+        "tmdbOriginalTitle": "The Chronology of Water",
+        "originalReleaseYear": 2025,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/vTiI8auKiV8KnewOqySCZkXB19t.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/9zRSriIJ7HwTFoVBCq8oMBDu2h2.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/pU3GZI6C9lxzxUnBccIQLThDLVY.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=Og1hVn5umZI",
+        "score": 6.7,
+        "voteCount": 108,
+        "durationMinutes": 128,
+        "productionCountries": [
+          "US",
+          "FR",
+          "LV",
+          "CH"
+        ]
+      }
+    },
+    "filme-velox-ca87d3fd0c19e2684500e439e9c907f8": {
+      "checkedAt": "2026-12-13T01:11:57.491Z",
+      "fingerprint": "filme-5128964c2d1ff8b61b057e5e31cbabbc",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1398369,
+        "imdbId": "tt33428316",
+        "synopsis": "Refletidas por um globo espelhado, seis ícones das noites pernambucanas revisitam seus passados e revivem suas mais íntimas memórias. Pioneiras de uma revolução ainda em curso, elas são e sempre serão Filhas da Noite.",
+        "tmdbOriginalTitle": "Filhas da Noite",
+        "originalReleaseYear": 2024,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/qISon0bpbgizDlwqkSGATTRWBxU.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/ig1MXAKSAOt45aqkXllH3CGIVwg.jpg",
+        "voteCount": 0,
+        "durationMinutes": 110,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-c82e3b32c9b9c801dac0276b08311e5d": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-946d20ff613de8cbe46f8b605e0c36bf",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1235304,
+        "imdbId": "tt31411349",
+        "synopsis": "Ao herdar uma antiga casa deixada intocada desde 1940, quatro primos distantes se reencontram e mergulham nos segredos há muito esquecidos de sua família. Ao explorarem o local, descobrem vestígios da vida de Adèle, uma jovem de 20 anos que viveu ali em 1895, antes de partir para Paris. À medida que percorrem os passos dessa ancestral enigmática, o passado ganha vida e começa a ecoar no presente, desafiando suas certezas e revelando paralelos inesperados entre 2025 e o fim do século XIX.",
+        "tmdbOriginalTitle": "La Venue de l'avenir",
+        "originalReleaseYear": 2025,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/b28RiKlALbdC2Dmnndt93MBt76h.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/67BhaYjKeMVZfzCQD22iweDcCov.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/rTCVxe0GjsCU9p4lhhv5fNzS9C3.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=_sTdOm2BID8",
+        "score": 7.325,
+        "voteCount": 306,
+        "durationMinutes": 126,
+        "productionCountries": [
+          "FR",
+          "BE"
+        ]
+      }
+    },
+    "filme-velox-cb441b1a1b2b59f5193b25da77bddf62": {
+      "checkedAt": "2026-12-13T01:28:39.431Z",
+      "fingerprint": "filme-78102c6bee6bc658b1d6254c65d4ca44",
+      "status": "matched",
+      "data": {
+        "tmdbId": 31767,
+        "imdbId": "tt0066993",
+        "synopsis": "Ambientado durante o violento regime católico que tomava conta da França nos idos de 1631, parte da suposta possessão de uma madre-superiora cujas fantasias sexuais com o mais proeminente padre do vilarejo de Loudon resulta num dos mais sangrentos episódios daquela era.",
+        "tmdbOriginalTitle": "The Devils",
+        "originalReleaseYear": 1971,
+        "tmdbOriginalReleaseDate": "1971-07-16",
+        "tmdbInternationalReleaseDate": "1971-07-16",
+        "tmdbBrazilianReleaseDate": "2026-12-03",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/8pL9MIyfqhQSwAATOz7U7tBF1Z1.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/iwXVHuKQP4kwGZTkl4uSWieTyb2.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=z_LVe_dUWKg",
+        "score": 7.536,
+        "voteCount": 528,
+        "durationMinutes": 111,
+        "productionCountries": [
+          "GB"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 31767,
+          "title": "Os Demônios",
+          "originalTitle": "The Devils",
+          "year": 1971,
+          "durationMinutes": 111,
+          "internationalReleaseDate": "1971-07-16",
+          "brazilianReleaseDate": "2026-12-03",
+          "score": 17,
+          "decision": "accepted",
+          "reasons": [
+            "Títulos local e original confirmados",
+            "Título original coincide com o principal do TMDB",
+            "Dois títulos distintos identificam a mesma obra",
+            "Ano da data local coincide com o de uma exibição brasileira",
+            "Duração idêntica",
+            "Associação explícita validada nos detalhes oficiais do TMDB"
+          ]
+        }
+      ],
+      "previousCandidates": [
+        31767,
+        1491681
+      ]
+    },
+    "filme-velox-e0042e830ec6a7b81fa45e11ec68821d": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-ae427247993eab86ca8817021fed78d6",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1393615,
+        "imdbId": "tt11826250",
+        "synopsis": "Gugu, um menino de quase 12 anos apaixonado por futebol, vive com a avó Dilma, uma professora aposentada que o criou de forma livre e amorosa, em uma vida com segurança e criatividade. Com a saúde da avó fragilizada, Gugu vive seu primeiro desafio quando precisa encarar a possibilidade de morar com seu pai, um homem duro.",
+        "tmdbOriginalTitle": "Feito Pipa",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/q3U4EThxyLPSN3YV6IBEXNVcKTD.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/r57aBaVsIzaMqUYlX6UwvX5duh2.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=Tq9dwToYGsY",
+        "score": 8.333,
+        "voteCount": 21,
+        "durationMinutes": 93,
+        "productionCountries": [
+          "BR"
+        ]
+      }
+    },
+    "filme-velox-d7518b03dd8aa76eb3f881b80d3a4ca3": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-96d92fa71e6ea2b05993984f43753663",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1791,
+        "imdbId": "tt0254686",
+        "synopsis": "Erika Kohut trabalha como professora de piano no Conservatório de Viena. Ela não bebe nem fuma, vivendo na casa de sua mãe aos 40 anos. Quando não está dando aulas Erika costuma frequentar cinemas pornôs e peep-shows, em busca de excitação. Logo ela inicia um relacionamento com Walter Klemmer, um de seus alunos, com quem realiza vários jogos perversos.",
+        "tmdbOriginalTitle": "La Pianiste",
+        "originalReleaseYear": 2001,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/4Dxv0qVcw5Z5ZFA66N2sF62CL4Z.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/qC4rVB4Ia6Cc9cwaS0OfNwAD28d.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/6hblCDTUNYUCOkXjLHaX5OzAhLv.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=Zic42oYqFoI",
+        "score": 7.256,
+        "voteCount": 1399,
+        "durationMinutes": 131,
+        "productionCountries": [
+          "AT",
+          "FR",
+          "DE"
+        ]
+      }
+    },
+    "filme-velox-d1c39637df55c9b91032e496e2124b81": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-793cc333550a5a46ff921616816c6c99",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1240889,
+        "imdbId": "tt35298123",
+        "synopsis": "Após anos de sequências desleixadas, a franquia Camp Miasma é entregue a uma jovem diretora entusiasmada para ser revitalizada. Mas ao visitar a estrela do filme original, hoje uma atriz reclusa e envolta em mistério, as duas mergulham em um mundo ensanguentado de desejo, medo e delírio.",
+        "tmdbOriginalTitle": "Teenage Sex and Death at Camp Miasma",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/mAwGTx2EOdiY6AiWauGICPUrELg.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=j9TsiTgYZGw",
+        "score": 6.157,
+        "voteCount": 449,
+        "durationMinutes": 106,
+        "productionCountries": [
+          "GB",
+          "US"
+        ]
+      }
+    },
+    "filme-velox-ff1b6297f6e1abf0d8c9cd86e53a655c": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-ff7a16898c3e3535eefffb57519b1a6f",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1405205,
+        "imdbId": "tt33037670",
+        "synopsis": "Ambientado no Recife, cidade entrecortada por rios e manguezais, o filme acompanha Izaquiel, um jovem auxiliar de serviços gerais cuja busca noturna por encontros secretos no mangue o leva até Jeremias, um pescador intrigante e magnético. À medida que uma ameaça externa invade o lugar trazendo violência, os dois embarcam em uma jornada pelas profundezas do manguezal, onde realidade e mito se entrelaçam.",
+        "tmdbOriginalTitle": "A Margem do Rio",
+        "originalReleaseYear": 2027,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/id5rKImunbsVa9CZNVt7zMmLKe3.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/rQrDcFyTUdiYdXtNYWpQeeJG4aa.jpg",
+        "voteCount": 0,
+        "durationMinutes": 117,
+        "productionCountries": [
+          "BR",
+          "DE"
+        ]
+      }
+    },
+    "filme-velox-e392670ccca1fb558e9bd09343ed1208": {
+      "checkedAt": "2026-12-13T01:07:40.738Z",
+      "fingerprint": "filme-96f4c7c29304491f72c5aecc8126f5d5",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1458095,
+        "imdbId": "tt42942391",
+        "synopsis": "Passeando pela cidade, Ana caminha até si mesma. Ao fim do labirinto, o que ela vai encontrar?",
+        "tmdbOriginalTitle": "Ana, en passant",
+        "originalReleaseYear": 2026,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/9p5xeSAUKOViiEudD8e6WnZUlMK.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/rlVGNhjTj8iqbMl02hsYOzoiZ60.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=mGwpgYX0Eao",
+        "voteCount": 0,
+        "durationMinutes": 90,
+        "productionCountries": [
+          "PT",
+          "BR",
+          "FR"
+        ]
+      }
+    }
+  }
+}

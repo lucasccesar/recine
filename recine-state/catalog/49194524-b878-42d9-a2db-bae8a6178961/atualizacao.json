@@ -1,0 +1,525 @@
+{
+  "updatedAt": "2026-12-13T00:09:31.241Z",
+  "coverage": {
+    "start": "2026-12-12",
+    "end": "2027-01-27"
+  },
+  "sources": {
+    "ingresso": {
+      "status": "ok",
+      "updatedAt": "2026-12-13T00:09:31.241Z"
+    },
+    "velox": {
+      "status": "ok",
+      "updatedAt": "2026-12-13T00:09:31.241Z"
+    }
+  },
+  "mock": false,
+  "dates": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27"
+  ],
+  "collection": {
+    "attemptedAt": "2026-12-13T00:09:31.241Z",
+    "requests": {
+      "ingresso": {
+        "programming": 6
+      },
+      "velox": {
+        "programming": 21
+      }
+    },
+    "scopes": {
+      "ingresso": [
+        {
+          "target": "cinemark-riomar",
+          "dates": [
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-25",
+            "2026-12-26",
+            "2026-12-27",
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2027-01-20",
+            "2027-01-21",
+            "2027-01-22",
+            "2027-01-23",
+            "2027-01-24",
+            "2027-01-25",
+            "2027-01-26",
+            "2027-01-27"
+          ],
+          "status": "ok",
+          "sessions": 449
+        },
+        {
+          "target": "uci-shopping-recife",
+          "dates": [
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-29",
+            "2027-01-20",
+            "2027-01-21",
+            "2027-01-22",
+            "2027-01-23",
+            "2027-01-24",
+            "2027-01-25",
+            "2027-01-26",
+            "2027-01-27"
+          ],
+          "status": "ok",
+          "sessions": 293
+        },
+        {
+          "target": "uci-recife-de-lux",
+          "dates": [
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-29"
+          ],
+          "status": "ok",
+          "sessions": 127
+        },
+        {
+          "target": "uci-tacaruna",
+          "dates": [
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-29",
+            "2027-01-20",
+            "2027-01-21",
+            "2027-01-22",
+            "2027-01-23",
+            "2027-01-24",
+            "2027-01-25",
+            "2027-01-26",
+            "2027-01-27"
+          ],
+          "status": "ok",
+          "sessions": 273
+        },
+        {
+          "target": "uci-plaza",
+          "dates": [
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-29",
+            "2027-01-20",
+            "2027-01-21",
+            "2027-01-22",
+            "2027-01-23",
+            "2027-01-24",
+            "2027-01-25",
+            "2027-01-26",
+            "2027-01-27"
+          ],
+          "status": "ok",
+          "sessions": 176
+        },
+        {
+          "target": "kinoplex-boa-vista",
+          "dates": [
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-25",
+            "2026-12-26",
+            "2026-12-27",
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2027-01-20",
+            "2027-01-21",
+            "2027-01-22",
+            "2027-01-23",
+            "2027-01-24",
+            "2027-01-25",
+            "2027-01-26",
+            "2027-01-27"
+          ],
+          "status": "ok",
+          "sessions": 317
+        }
+      ],
+      "velox": [
+        {
+          "target": "FJN",
+          "date": "2026-12-12",
+          "dates": [
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ],
+          "status": "ok",
+          "sessions": 10
+        },
+        {
+          "target": "FJN",
+          "date": "2026-12-13",
+          "dates": [
+            "2026-12-13"
+          ],
+          "status": "ok",
+          "sessions": 7
+        },
+        {
+          "target": "FJN",
+          "date": "2026-12-14",
+          "dates": [
+            "2026-12-14"
+          ],
+          "status": "ok",
+          "sessions": 8
+        },
+        {
+          "target": "FJN",
+          "date": "2026-12-15",
+          "dates": [
+            "2026-12-15"
+          ],
+          "status": "ok",
+          "sessions": 9
+        },
+        {
+          "target": "FJN",
+          "date": "2026-12-16",
+          "dates": [
+            "2026-12-16"
+          ],
+          "status": "ok",
+          "sessions": 12
+        },
+        {
+          "target": "FJN",
+          "date": "2026-12-17",
+          "dates": [
+            "2026-12-17"
+          ],
+          "status": "ok",
+          "sessions": 8
+        },
+        {
+          "target": "FJN",
+          "date": "2026-12-18",
+          "dates": [
+            "2026-12-18"
+          ],
+          "status": "ok",
+          "sessions": 10
+        },
+        {
+          "target": "FJN",
+          "date": "2026-12-19",
+          "dates": [
+            "2026-12-19"
+          ],
+          "status": "ok",
+          "sessions": 9
+        },
+        {
+          "target": "FJN",
+          "date": "2026-12-20",
+          "dates": [
+            "2026-12-20"
+          ],
+          "status": "ok",
+          "sessions": 7
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-12",
+          "dates": [
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23"
+          ],
+          "status": "ok",
+          "sessions": 16
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-13",
+          "dates": [
+            "2026-12-13"
+          ],
+          "status": "ok",
+          "sessions": 16
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-14",
+          "dates": [
+            "2026-12-14"
+          ],
+          "status": "ok",
+          "sessions": 16
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-15",
+          "dates": [
+            "2026-12-15"
+          ],
+          "status": "ok",
+          "sessions": 16
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-16",
+          "dates": [
+            "2026-12-16"
+          ],
+          "status": "ok",
+          "sessions": 14
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-17",
+          "dates": [
+            "2026-12-17"
+          ],
+          "status": "ok",
+          "sessions": 3
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-18",
+          "dates": [
+            "2026-12-18"
+          ],
+          "status": "ok",
+          "sessions": 3
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-19",
+          "dates": [
+            "2026-12-19"
+          ],
+          "status": "ok",
+          "sessions": 3
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-20",
+          "dates": [
+            "2026-12-20"
+          ],
+          "status": "ok",
+          "sessions": 3
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-21",
+          "dates": [
+            "2026-12-21"
+          ],
+          "status": "ok",
+          "sessions": 3
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-22",
+          "dates": [
+            "2026-12-22"
+          ],
+          "status": "ok",
+          "sessions": 3
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-23",
+          "dates": [
+            "2026-12-23"
+          ],
+          "status": "ok",
+          "sessions": 3
+        }
+      ]
+    },
+    "duplicateFilms": 5,
+    "duplicateSessions": 2,
+    "retainedSessions": 0
+  },
+  "catalog": {
+    "conflicts": [
+      {
+        "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078",
+        "title": "Duna - Parte 3",
+        "field": "durationMinutes",
+        "ingresso": 167,
+        "velox": 151
+      },
+      {
+        "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc",
+        "title": "Vingadores: Doutor Destino",
+        "field": "durationMinutes",
+        "ingresso": 165,
+        "velox": 151
+      },
+      {
+        "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc",
+        "title": "Vingadores: Doutor Destino",
+        "field": "releaseYear",
+        "ingresso": 2025,
+        "velox": 2026
+      }
+    ],
+    "excludedEvents": [
+      {
+        "title": "BTS World Tour 'Arirang' In Jakarta: Live Viewing",
+        "externalIds": {
+          "ingresso": "34380"
+        },
+        "reason": "Classificação do fornecedor: Show Musical",
+        "sessions": 8
+      },
+      {
+        "title": "Paris Opera Ballet Swan Lake",
+        "externalIds": {
+          "ingresso": "32896"
+        },
+        "reason": "Exibição de espetáculo de balé identificada pelo título e gênero do fornecedor",
+        "sessions": 3
+      }
+    ]
+  },
+  "tmdb": {
+    "status": "ok",
+    "requests": {
+      "search": 2,
+      "details": 13
+    },
+    "matched": 79,
+    "ambiguous": 0,
+    "unmatched": 0,
+    "unchecked": 0,
+    "special": 1,
+    "cached": 66,
+    "filled": {
+      "tmdbId": 13,
+      "imdbId": 12,
+      "synopsis": 13,
+      "tmdbOriginalTitle": 13,
+      "originalReleaseYear": 13,
+      "tmdbPosterUrl": 13,
+      "tmdbFallbackPosterUrl": 7,
+      "trailerUrl": 7,
+      "score": 11,
+      "voteCount": 13,
+      "productionCountries": 13,
+      "backdrop": 9
+    },
+    "errors": [],
+    "review": [
+      {
+        "movieId": "filme-ingresso-43ba264a331901437d9d3788cb4e3f17",
+        "title": "One Piece: Aventura Em Dobro",
+        "status": "special",
+        "candidates": [],
+        "evidence": [],
+        "reason": "Sessão especial com dois filmes e dois curtas. A identificação individual não se aplica ao pacote."
+      }
+    ]
+  }
+}
