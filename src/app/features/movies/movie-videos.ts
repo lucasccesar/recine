@@ -60,7 +60,7 @@ export class MovieVideos {
   protected readonly embed = computed(() => {
     const key = this.selected()?.key;
     return this.playing() && key && YOUTUBE_VIDEO_KEY.test(key)
-      ? this.sanitizer.bypassSecurityTrustResourceUrl('https://www.youtube-nocookie.com/embed/' + key + '?autoplay=1&rel=0')
+      ? this.sanitizer.bypassSecurityTrustResourceUrl('https://www.youtube-nocookie.com/embed/' + key + '?autoplay=1&playsinline=1&rel=0')
       : undefined;
   });
 

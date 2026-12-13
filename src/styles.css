@@ -349,6 +349,7 @@ body:has(.quick-dialog[open]) { overflow: hidden; }
   @apply relative grid place-items-center overflow-hidden rounded-lg border border-line bg-base;
   aspect-ratio: 16 / 9;
 }
+.movie-video-player:has(iframe) { min-height: 202px; }
 .movie-video-player > :is(img, iframe, video) { @apply absolute inset-0 h-full w-full; }
 .movie-video-player > img { object-fit: cover; }
 .movie-video-player .video-play { @apply relative z-10 rounded-full border-line bg-surface text-ink; width: 54px; height: 54px; }
