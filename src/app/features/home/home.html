@@ -1,0 +1,87 @@
+<section class="home-masthead">
+  <img class="masthead-image" src="images/auditorio.webp" width="1500" height="500" alt="" fetchpriority="high">
+  <div class="container-page masthead-content">
+    @if (store.schedule()?.update?.mock) {
+      <span class="mock-badge" title="Filmes e horários são fictícios"><svg lucideInfo [size]="14" aria-hidden="true"></svg> Programação simulada</span>
+    }
+    <h1>{{ heading }}</h1>
+    <p>{{ watchlistPage ? 'Filmes que você salvou neste navegador.' : allMovies ? 'Encontre filmes com sessões futuras nos cinemas do Recife.' : 'Confira os filmes, cinemas e horários das sessões no Recife.' }}</p>
+  </div>
+</section>
+<div class="container-page home-body">
+  @if (store.error()) {
+    <cine-load-error />
+  } @else if (watchlistPage && !savedMovies().length) {
+    <cine-empty title="Sua lista está vazia" description="Marque Quero assistir para salvar um filme aqui." actionLabel="Ver filmes" link="/" />
+  } @else {
+    <section class="schedule-controls" aria-label="Filtros da programação">
+      @if (!allMovies && days().length) {
+        <cine-date-picker [days]="days()" [selected]="day()" [today]="store.today()" (choose)="query.change({data: $event})" />
+      }
+      <div class="home-filters">
+        <cine-search [value]="query.search()" (searchChange)="query.change({q: $event || null}, true)" />
+        <div class="home-selects">
+          <cine-select-filter label="Cinema" placeholder="Todos" [options]="cinemas()" [value]="query.cinema()" (selectionChange)="query.change({cinema: $event || null})" />
+          <cine-select-filter label="Gênero" placeholder="Todos" [options]="genres()" [value]="genre()" (selectionChange)="query.change({genero: $event || null})" />
+          <cine-select-filter label="Idioma" placeholder="Todos" [options]="languages" [value]="query.language()" (selectionChange)="query.change({idioma: $event || null})" />
+          <cine-select-filter label="Formato" placeholder="Todos" [options]="formats" [value]="query.format()" (selectionChange)="query.change({formato: $event || null})" />
+        </div>
+      </div>
+      @if (chips().length) {
+        <div class="active-filters" aria-label="Filtros aplicados">
+          @for (chip of chips(); track chip.key) {
+            <button class="filter-chip" type="button" [attr.aria-label]="'Remover filtro ' + chip.label"
+              (click)="removeFilter(chip.key)">{{ chip.label }} <svg lucideX [size]="14" aria-hidden="true"></svg></button>
+          }
+          <button type="button" class="text-button" (click)="clear()">Limpar filtros</button>
+        </div>
+      }
+    </section>
+    <cine-update [noticesOnly]="true" [showMock]="false" />
+    <section class="results" aria-label="Filmes encontrados">
+      <div class="results-header">
+        <div>
+          <h2 aria-live="polite">
+            @if (store.schedule()) { {{ movies().length }} {{ movies().length === 1 ? 'filme' : 'filmes' }} {{ watchlistPage ? (movies().length === 1 ? 'salvo' : 'salvos') : allMovies ? 'com sessões futuras' : 'em cartaz' }} }
+            @else { Programação }
+          </h2>
+          <p>@if (!allMovies && days().length) { <time [attr.datetime]="day()">{{ dateLabel() }}</time><span class="update-divider"></span> }<cine-update [compact]="true" /></p>
+        </div>
+        <div class="results-tools">
+          <div class="sort-control">
+            <cine-select-filter label="Ordenar filmes" [showCaption]="false" [options]="sorts" [value]="query.sort()" defaultValue="lancamento"
+              (selectionChange)="query.change({ordem: $event === 'lancamento' ? null : $event})" />
+            <button class="icon-button sort-direction" type="button" aria-label="Ordem decrescente"
+              [attr.aria-pressed]="query.descending()" [title]="query.descending() ? 'Ordenar de forma crescente' : 'Ordenar de forma decrescente'"
+              (click)="query.change({direcao: query.descending() ? 'asc' : null})">
+              <svg lucideArrowUp [size]="17" aria-hidden="true" [class.descending]="query.descending()"></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      @if (!store.schedule()) {
+        <cine-loading [posters]="true" />
+      } @else if (movies().length) {
+        <div class="movie-grid">
+          @for (result of movies(); track result.movie.id; let index = $index) {
+            <cine-movie-card [result]="result" [cinemas]="store.cinemaById()" [params]="movieParams(result)" [eager]="index < 5"
+              [showTimesButton]="!allMovies" [showNextSession]="allMovies" (showTimes)="quickMovie.set(result.movie.id)" />
+          }
+        </div>
+      } @else if (!allMovies && !watchlistPage && future()) {
+        <cine-empty title="Programação ainda não publicada" description="Ainda não há horários divulgados para essa data. Consulte outro dia." />
+      } @else if (chips().length) {
+        <cine-empty title="Nenhum filme encontrado" description="Experimente buscar outro título ou ajustar os filtros selecionados." actionLabel="Limpar filtros" (action)="clear()" />
+      } @else if (watchlistPage) {
+        <cine-empty title="Nenhuma sessão para os filmes salvos" description="As datas aparecem aqui quando os cinemas divulgam sessões para os seus filmes." />
+      } @else if (allMovies) {
+        <cine-empty title="Nenhum filme com sessões futuras" description="Os filmes aparecem aqui assim que os cinemas publicam novas sessões." />
+      } @else {
+        <cine-empty title="Nenhum filme em cartaz nesta data" description="Confira a programação de outro dia para encontrar uma sessão." />
+      }
+    </section>
+    @if (!allMovies && quickResult(); as result) {
+      <cine-quick-times [result]="result" [params]="sessionParams()" (closed)="quickMovie.set('')" />
+    }
+  }
+</div>

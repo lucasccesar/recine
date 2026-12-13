@@ -1,0 +1,52 @@
+<div class="container-page interior">
+  <a class="back-link" routerLink="/cinemas" [queryParams]="{data: query.day()}"><svg lucideArrowLeft [size]="16" aria-hidden="true"></svg> Todos os cinemas</a>
+  @if (store.error()) { <cine-load-error /> }
+  @else if (!store.schedule()) { <cine-loading /> }
+  @else if (cinema(); as venue) {
+    <header class="venue-heading">
+      <span class="card-icon"><svg lucideBuilding2 [size]="27" aria-hidden="true"></svg></span>
+      <div>
+        <span class="category" [class.cultural]="venue.category === 'cultural'">{{ venue.category === 'cultural' ? 'Cultural' : 'Comercial' }}</span>
+        <h1>{{ venue.name }}</h1>
+        <p>{{ venue.chain }} · {{ venue.unit }}</p>
+        <p class="venue-address"><svg lucideMapPin [size]="17" aria-hidden="true"></svg> {{ venue.address }} · {{ venue.neighborhood }}</p>
+        <div class="detail-actions">
+          <a class="button-secondary" [href]="venue.website" target="_blank" rel="noopener noreferrer">Site oficial <svg lucideArrowUpRight [size]="16" aria-hidden="true"></svg></a>
+          <cine-share />
+        </div>
+      </div>
+    </header>
+    <section class="detail-schedule" aria-labelledby="cinema-sessions-title">
+      <div class="section-heading"><h2 id="cinema-sessions-title">Programação do cinema</h2><cine-update [compact]="true" /></div>
+      <cine-update [noticesOnly]="true" />
+      <div class="schedule-controls">
+        <cine-date-picker [days]="query.days()" [selected]="query.day()" [today]="store.today()" (choose)="query.change({data: $event})" />
+        <cine-session-filters [query]="query" />
+      </div>
+      @if (results().length) {
+        <div class="schedule-list">
+          @for (result of results(); track result.movie.id) {
+            <article class="movie-showings">
+              <div class="showings-title">
+                <a [routerLink]="['/filmes', result.movie.id]" [queryParams]="query.sessionParams()" tabindex="-1" aria-hidden="true"><cine-poster [movie]="result.movie" [decorative]="true" /></a>
+                <div>
+                  <h3><a [routerLink]="['/filmes', result.movie.id]" [queryParams]="query.sessionParams()">{{ result.movie.title }} <svg lucideArrowUpRight [size]="15" aria-hidden="true"></svg></a></h3>
+                  <div class="showings-meta"><cine-rating [value]="result.movie.classification" /> @if (result.movie.genres[0]) { {{ result.movie.genres[0] }} } @if (result.movie.durationMinutes) { · {{ result.movie.durationMinutes }} min }</div>
+                </div>
+              </div>
+              <cine-session-group [sessions]="result.sessions" [now]="store.now()" [duration]="result.movie.durationMinutes" [mock]="store.schedule()?.update?.mock ?? true" />
+            </article>
+          }
+        </div>
+      } @else if (unannounced()) {
+        <cine-empty title="Programação ainda não publicada" description="Consulte uma data dentro do período disponível." />
+      } @else if (query.language() || query.format()) {
+        <cine-empty title="Nenhuma sessão encontrada" description="Ajuste os filtros ou consulte outra data." actionLabel="Limpar filtros" (action)="query.clearSessionFilters()" />
+      } @else {
+        <cine-empty title="Cinema sem programação nesta data" description="Selecione outro dia para consultar as sessões nesta unidade." />
+      }
+    </section>
+  } @else {
+    <cine-empty [pageTitle]="true" title="Cinema não encontrado" description="Confira a lista de unidades que fazem parte da programação." actionLabel="Ver cinemas" link="/cinemas" />
+  }
+</div>

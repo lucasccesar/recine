@@ -1,0 +1,18 @@
+{
+  "updatedAt": "2026-12-12T20:49:43.412Z",
+  "mock": true,
+  "coverage": {
+    "start": "2026-12-12",
+    "end": "2026-12-25"
+  },
+  "sources": {
+    "ingresso": {
+      "status": "ok",
+      "updatedAt": "2026-12-12T20:49:43.412Z"
+    },
+    "velox": {
+      "status": "ok",
+      "updatedAt": "2026-12-12T20:49:43.412Z"
+    }
+  }
+}

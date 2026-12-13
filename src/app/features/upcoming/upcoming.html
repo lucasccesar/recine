@@ -1,0 +1,50 @@
+<div class="container-page interior">
+  <div class="page-heading"><h1>Próximas sessões</h1><p>Consulte os horários já divulgados para os próximos dias, incluindo pré-vendas.</p></div>
+  @if (store.error()) { <cine-load-error /> }
+  @else if (!store.schedule()) { <cine-loading /> }
+  @else {
+    <cine-update [noticesOnly]="true" />
+    <div class="results-header upcoming-tools">
+      <div class="segmented" aria-label="Tipo de sessão">
+        <button type="button" [attr.aria-pressed]="!presales()" (click)="query.change({tipo: null})">Todas as sessões</button>
+        <button type="button" [attr.aria-pressed]="presales()" (click)="query.change({tipo: 'pre-venda'})">Pré-vendas</button>
+      </div>
+      <cine-update [compact]="true" />
+    </div>
+    @for (day of days(); track day.date) {
+      <section class="upcoming-day" [attr.aria-labelledby]="'upcoming-' + day.date">
+        <div class="upcoming-day-heading">
+          <span class="card-icon"><svg lucideCalendarDays [size]="21" aria-hidden="true"></svg></span>
+          <div><h2 [id]="'upcoming-' + day.date">{{ day.label }} <span>·</span> <time [attr.datetime]="day.date">{{ day.fullDate }}</time></h2><p>{{ day.total }} {{ day.total === 1 ? 'sessão publicada' : 'sessões publicadas' }}</p></div>
+        </div>
+        @for (listing of day.movies; track listing.movieId) {
+          @if (listing.movie; as movie) {
+            @let key = day.date + ':' + listing.movieId;
+            <details class="upcoming-film" [open]="open().has(key)" (toggle)="toggleDetails($event, key)">
+              <summary>
+                <cine-poster [movie]="movie" [decorative]="true" />
+                <div>
+                  <h3>{{ movie.title }}</h3>
+                  <p>{{ listing.count }} {{ listing.count === 1 ? 'sessão' : 'sessões' }} em {{ listing.venues.length }} {{ listing.venues.length === 1 ? 'cinema' : 'cinemas' }}</p>
+                </div>
+                @if (listing.presale) { <span class="presale-badge">Pré-venda</span> }
+                <svg class="accordion-indicator" lucideChevronDown [size]="19" aria-hidden="true"></svg>
+              </summary>
+              @if (open().has(key)) { <div class="upcoming-venues">
+                @for (venue of listing.venues; track venue.cinemaId) {
+                  <cine-session-group [title]="venue.cinema?.name ?? ''" [subtitle]="venue.cinema?.neighborhood ?? ''"
+                    [link]="['/cinemas', venue.cinemaId]" [params]="{data: day.date}" [sessions]="venue.sessions"
+                    [now]="store.now()" [duration]="movie.durationMinutes" [mock]="store.schedule()?.update?.mock ?? true" />
+                }
+                <a class="text-button" [routerLink]="['/filmes', movie.id]" [queryParams]="{data: day.date}">Detalhes do filme <svg lucideArrowUpRight [size]="15" aria-hidden="true"></svg></a>
+              </div> }
+            </details>
+          }
+        }
+      </section>
+    } @empty {
+      <cine-empty [title]="presales() ? 'Nenhuma pré-venda publicada' : 'Programação futura ainda não publicada'"
+        description="Quando novas sessões forem cadastradas, os horários aparecerão aqui." actionLabel="Ver filmes em cartaz" link="/em-cartaz" />
+    }
+  }
+</div>

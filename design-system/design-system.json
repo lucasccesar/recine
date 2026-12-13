@@ -1,0 +1,15 @@
+{
+  "v": 3,
+  "layout": "files",
+  "title": "Recine",
+  "namespace": "Recine",
+  "libraries": [],
+  "sections": {},
+  "groups": [],
+  "assetGroups": {},
+  "blobs": {},
+  "docs": {
+    "readme": "README.md",
+    "sections": []
+  }
+}

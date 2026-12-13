@@ -1,0 +1,562 @@
+[
+  {
+    "id": "a-ultima-orbita",
+    "externalIds": {
+      "ingresso": "sim-a-ultima-orbita"
+    },
+    "title": "A Última Órbita",
+    "originalTitle": "The Last Orbit",
+    "synopsis": "Uma astronauta recebe um sinal impossível de uma estação abandonada. Com combustível para uma única manobra, ela precisa decidir se volta à Terra ou descobre quem ainda está do outro lado.",
+    "poster": "images/posters/01.webp",
+    "backdrop": "images/orbita.webp",
+    "durationMinutes": 142,
+    "genres": [
+      "Ficção científica",
+      "Aventura"
+    ],
+    "classification": "12",
+    "releaseDate": "2026-12-10",
+    "score": 8.1,
+    "trailerUrl": "images/orbita-teaser.mp4"
+  },
+  {
+    "id": "depois-da-mare",
+    "externalIds": {
+      "velox": "sim-depois-da-mare"
+    },
+    "title": "Depois da Maré",
+    "originalTitle": "Depois da Maré",
+    "synopsis": "Ao voltar ao Recife para vender a antiga casa da família, Lia descobre as fitas gravadas pela mãe e adia a partida para procurar as vozes que ficaram nelas.",
+    "poster": "images/posters/02.webp",
+    "durationMinutes": 108,
+    "genres": [
+      "Drama",
+      "Nacional"
+    ],
+    "classification": "12",
+    "releaseDate": "2026-12-10"
+  },
+  {
+    "id": "o-bosque-dos-vagalumes",
+    "externalIds": {
+      "ingresso": "sim-o-bosque-dos-vagalumes"
+    },
+    "title": "O Bosque dos Vagalumes",
+    "originalTitle": "The Firefly Woods",
+    "synopsis": "Uma raposa e seu pequeno guia luminoso cruzam uma floresta adormecida para devolver as estrelas que caíram na noite mais longa do ano.",
+    "poster": "images/posters/03.webp",
+    "durationMinutes": 96,
+    "genres": [
+      "Animação",
+      "Aventura"
+    ],
+    "classification": "L",
+    "releaseDate": "2026-12-10"
+  },
+  {
+    "id": "cidade-sem-rastro",
+    "externalIds": {
+      "ingresso": "sim-cidade-sem-rastro",
+      "velox": "sim-cidade-sem-rastro"
+    },
+    "title": "Cidade sem Rastro",
+    "originalTitle": "City Without a Trace",
+    "synopsis": "Um detetive segue o rastro de uma fotografia anônima pelas madrugadas de uma cidade que parece esquecer um quarteirão a cada noite.",
+    "poster": "images/posters/04.webp",
+    "durationMinutes": 119,
+    "genres": [
+      "Suspense",
+      "Policial"
+    ],
+    "classification": "16",
+    "releaseDate": "2026-12-10",
+    "score": 6.8
+  },
+  {
+    "id": "linha-de-fuga",
+    "externalIds": {
+      "ingresso": "sim-linha-de-fuga",
+      "velox": "sim-linha-de-fuga"
+    },
+    "title": "Linha de Fuga",
+    "originalTitle": "Escape Line",
+    "synopsis": "Em uma corrida clandestina pelo deserto, uma ex-pilota aceita transportar um mapa que pode mudar o destino das comunidades da região.",
+    "poster": "images/posters/05.webp",
+    "durationMinutes": 125,
+    "genres": [
+      "Ação",
+      "Aventura"
+    ],
+    "classification": "14",
+    "releaseDate": "2026-12-10"
+  },
+  {
+    "id": "quase-setembro",
+    "externalIds": {
+      "velox": "sim-quase-setembro"
+    },
+    "title": "Quase Setembro",
+    "originalTitle": "Quase Setembro",
+    "synopsis": "Dois vizinhos ensaiam uma despedida no terraço de um prédio do Recife enquanto a última semana de agosto se recusa a terminar.",
+    "poster": "images/posters/06.webp",
+    "durationMinutes": 104,
+    "genres": [
+      "Romance",
+      "Nacional"
+    ],
+    "classification": "12",
+    "releaseDate": "2026-12-04"
+  },
+  {
+    "id": "farol-de-inverno",
+    "externalIds": {
+      "ingresso": "sim-farol-de-inverno"
+    },
+    "title": "Farol de Inverno",
+    "originalTitle": "Winter Lightkeeper",
+    "synopsis": "Em uma ilha isolada, a nova guardiã do farol percebe que a luz acende sozinha sempre que alguém desaparece no mar.",
+    "poster": "images/posters/07.webp",
+    "durationMinutes": 103,
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "classification": "16",
+    "releaseDate": "2026-12-03",
+    "score": 7.9
+  },
+  {
+    "id": "tudo-o-que-nao-cantamos",
+    "externalIds": {
+      "ingresso": "sim-tudo-o-que-nao-cantamos"
+    },
+    "title": "Tudo o que Não Cantamos",
+    "originalTitle": "Songs We Never Sang",
+    "synopsis": "Uma vocalista volta aos palcos de um clube quase vazio e encontra as canções deixadas por quem se apresentou antes dela.",
+    "poster": "images/posters/08.webp",
+    "durationMinutes": 105,
+    "genres": [
+      "Drama",
+      "Música"
+    ],
+    "classification": "12",
+    "releaseDate": "2026-12-02"
+  },
+  {
+    "id": "o-mar-de-ninguem",
+    "externalIds": {
+      "ingresso": "sim-o-mar-de-ninguem",
+      "velox": "sim-o-mar-de-ninguem"
+    },
+    "title": "O Mar de Ninguém",
+    "originalTitle": "Nobody’s Sea",
+    "synopsis": "Um velejador sem cartas náuticas segue um pedido de socorro que o rádio repete todas as noites.",
+    "poster": "images/posters/09.webp",
+    "durationMinutes": 101,
+    "genres": [
+      "Aventura",
+      "Drama"
+    ],
+    "classification": "12",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "id": "distrito-vermelho",
+    "externalIds": {
+      "velox": "sim-distrito-vermelho",
+      "ingresso": "sim-distrito-vermelho"
+    },
+    "title": "Distrito Vermelho",
+    "originalTitle": "Red District",
+    "synopsis": "Uma lutadora volta ao bairro onde cresceu depois de receber as chaves de uma academia que acreditava ter sido demolida.",
+    "poster": "images/posters/10.webp",
+    "durationMinutes": 117,
+    "genres": [
+      "Ação",
+      "Policial"
+    ],
+    "classification": "16",
+    "releaseDate": "2026-11-30",
+    "score": 7.3
+  },
+  {
+    "id": "a-receita-de-domingo",
+    "externalIds": {
+      "ingresso": "sim-a-receita-de-domingo"
+    },
+    "title": "A Receita de Domingo",
+    "originalTitle": "The Sunday Recipe",
+    "synopsis": "Uma cozinheira tenta servir o almoço da infância num restaurante em que ninguém concorda sobre os ingredientes.",
+    "poster": "images/posters/11.webp",
+    "durationMinutes": 98,
+    "genres": [
+      "Comédia",
+      "Drama"
+    ],
+    "classification": "L",
+    "releaseDate": "2026-11-29"
+  },
+  {
+    "id": "alem-da-geada",
+    "externalIds": {
+      "ingresso": "sim-alem-da-geada",
+      "velox": "sim-alem-da-geada"
+    },
+    "title": "Além da Geada",
+    "originalTitle": "Beyond the Frost",
+    "synopsis": "Nas montanhas, uma guia em sua última expedição investiga as pegadas que surgem do outro lado de uma trilha interditada.",
+    "poster": "images/posters/12.webp",
+    "durationMinutes": 110,
+    "genres": [
+      "Aventura",
+      "Drama"
+    ],
+    "classification": "12",
+    "releaseDate": "2026-11-28"
+  },
+  {
+    "id": "janela-para-a-rua",
+    "externalIds": {
+      "ingresso": "sim-janela-para-a-rua",
+      "velox": "sim-janela-para-a-rua"
+    },
+    "title": "Janela para a Rua",
+    "originalTitle": "Janela para a Rua",
+    "synopsis": "De sua janela, uma costureira reúne fotografias do bairro e organiza uma exposição para os vizinhos.",
+    "poster": "images/posters/13.webp",
+    "durationMinutes": 87,
+    "genres": [
+      "Drama",
+      "Nacional"
+    ],
+    "classification": "10",
+    "releaseDate": "2026-11-27",
+    "score": 8.1
+  },
+  {
+    "id": "a-estacao-das-cerejeiras",
+    "externalIds": {
+      "ingresso": "sim-a-estacao-das-cerejeiras"
+    },
+    "title": "A Estação das Cerejeiras",
+    "originalTitle": "The Cherry Blossom Season",
+    "synopsis": "Uma paisagista retorna ao jardim onde passou a infância para localizar a árvore que o avô plantou por encomenda.",
+    "poster": "images/posters/14.webp",
+    "durationMinutes": 114,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "classification": "12",
+    "releaseDate": "2026-11-26"
+  },
+  {
+    "id": "jupiter-em-silencio",
+    "externalIds": {
+      "ingresso": "sim-jupiter-em-silencio",
+      "velox": "sim-jupiter-em-silencio"
+    },
+    "title": "Júpiter em Silêncio",
+    "originalTitle": "Jupiter in Silence",
+    "synopsis": "Depois que a Terra para de responder, a equipe de uma estação espacial decide transmitir uma mensagem que ninguém autorizou.",
+    "poster": "images/posters/15.webp",
+    "durationMinutes": 133,
+    "genres": [
+      "Ficção científica",
+      "Suspense"
+    ],
+    "classification": "14",
+    "releaseDate": "2026-11-25"
+  },
+  {
+    "id": "baleia-de-papel",
+    "externalIds": {
+      "velox": "sim-baleia-de-papel"
+    },
+    "title": "Baleia de Papel",
+    "originalTitle": "The Paper Whale",
+    "synopsis": "Um menino constrói uma baleia de papel que o leva pelas correntes de um oceano desenhado no seu caderno.",
+    "poster": "images/posters/16.webp",
+    "durationMinutes": 81,
+    "genres": [
+      "Animação",
+      "Aventura"
+    ],
+    "classification": "L",
+    "releaseDate": "2026-11-24",
+    "score": 6.8
+  },
+  {
+    "id": "rua-que-chove",
+    "externalIds": {
+      "velox": "sim-rua-que-chove"
+    },
+    "title": "Rua que Chove",
+    "originalTitle": "Rua que Chove",
+    "synopsis": "A chuva interrompe o último dia de uma feira livre, reunindo quatro feirantes sob o mesmo toldo.",
+    "poster": "images/posters/17.webp",
+    "durationMinutes": 90,
+    "genres": [
+      "Drama",
+      "Nacional"
+    ],
+    "classification": "12",
+    "releaseDate": "2026-11-23"
+  },
+  {
+    "id": "o-balao-e-o-moinho",
+    "externalIds": {
+      "ingresso": "sim-o-balao-e-o-moinho"
+    },
+    "title": "O Balão e o Moinho",
+    "originalTitle": "The Balloon and the Windmill",
+    "synopsis": "Uma menina e o avô atravessam os campos para recuperar um balão que guarda uma mensagem secreta.",
+    "poster": "images/posters/18.webp",
+    "durationMinutes": 89,
+    "genres": [
+      "Família",
+      "Aventura"
+    ],
+    "classification": "L",
+    "releaseDate": "2026-11-22"
+  },
+  {
+    "id": "o-onibus-das-seis",
+    "externalIds": {
+      "ingresso": "sim-o-onibus-das-seis"
+    },
+    "title": "O Ônibus das Seis",
+    "originalTitle": "O Ônibus das Seis",
+    "synopsis": "O último ônibus de uma linha do interior atrasa e os passageiros decidem terminar o trajeto juntos.",
+    "poster": "images/posters/19.webp",
+    "durationMinutes": 95,
+    "genres": [
+      "Comédia",
+      "Nacional"
+    ],
+    "classification": "10",
+    "releaseDate": "2026-11-21",
+    "score": 7.9
+  },
+  {
+    "id": "onde-a-luz-afunda",
+    "externalIds": {
+      "velox": "sim-onde-a-luz-afunda"
+    },
+    "title": "Onde a Luz Afunda",
+    "originalTitle": "Where the Light Sinks",
+    "synopsis": "Uma equipe de mergulho encontra uma caverna submersa que só pode ser atravessada no ponto mais baixo da maré.",
+    "poster": "images/posters/20.webp",
+    "durationMinutes": 106,
+    "genres": [
+      "Suspense",
+      "Aventura"
+    ],
+    "classification": "14",
+    "releaseDate": "2026-11-20"
+  },
+  {
+    "id": "o-ultimo-compasso",
+    "externalIds": {
+      "ingresso": "sim-o-ultimo-compasso"
+    },
+    "title": "O Último Compasso",
+    "originalTitle": "The Last Measure",
+    "synopsis": "Uma regente reúne uma orquestra dispersa para executar uma partitura que o compositor deixou pela metade.",
+    "poster": "images/posters/21.webp",
+    "durationMinutes": 109,
+    "genres": [
+      "Música",
+      "Drama"
+    ],
+    "classification": "12",
+    "releaseDate": "2026-11-19"
+  },
+  {
+    "id": "trilho-de-outono",
+    "externalIds": {
+      "ingresso": "sim-trilho-de-outono"
+    },
+    "title": "Trilho de Outono",
+    "originalTitle": "Autumn Tracks",
+    "synopsis": "Um ferroviário prestes a se aposentar aceita fazer mais uma viagem com alguém que conheceu no primeiro dia de trabalho.",
+    "poster": "images/posters/22.webp",
+    "durationMinutes": 112,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "classification": "L",
+    "releaseDate": "2026-11-18",
+    "score": 7.3
+  },
+  {
+    "id": "mesa-de-domingo",
+    "externalIds": {
+      "velox": "sim-mesa-de-domingo"
+    },
+    "title": "Mesa de Domingo",
+    "originalTitle": "Mesa de Domingo",
+    "synopsis": "A venda de uma casa de família só pode ser decidida depois do almoço, desde que todos os convidados apareçam.",
+    "poster": "images/posters/23.webp",
+    "durationMinutes": 99,
+    "genres": [
+      "Comédia",
+      "Nacional"
+    ],
+    "classification": "10",
+    "releaseDate": "2026-11-17"
+  },
+  {
+    "id": "o-sal-das-pedras",
+    "externalIds": {
+      "ingresso": "sim-o-sal-das-pedras"
+    },
+    "title": "O Sal das Pedras",
+    "originalTitle": "Salt on the Rocks",
+    "genres": [
+      "Documentário",
+      "Nacional"
+    ],
+    "releaseDate": "2026-11-16"
+  },
+  {
+    "id": "chuva-de-concreto",
+    "externalIds": {
+      "ingresso": "sim-chuva-de-concreto"
+    },
+    "title": "Chuva de Concreto",
+    "originalTitle": "Concrete Rain",
+    "synopsis": "Numa cidade parcialmente submersa, uma entregadora atravessa áreas interditadas para devolver cartas perdidas durante a cheia.",
+    "poster": "images/posters/25.webp",
+    "durationMinutes": 127,
+    "genres": [
+      "Ficção científica",
+      "Suspense"
+    ],
+    "classification": "16",
+    "releaseDate": "2026-11-15",
+    "score": 8.1
+  },
+  {
+    "id": "o-porto-branco",
+    "externalIds": {
+      "velox": "sim-o-porto-branco"
+    },
+    "title": "O Porto Branco",
+    "originalTitle": "The White Harbor",
+    "synopsis": "Uma pesquisadora passa o inverno em um porto à procura dos relatos de uma embarcação que ninguém se lembra de ter visto partir.",
+    "poster": "images/posters/26.webp",
+    "durationMinutes": 102,
+    "genres": [
+      "Drama",
+      "Mistério"
+    ],
+    "classification": "14",
+    "releaseDate": "2026-12-16"
+  },
+  {
+    "id": "capivara-voadora",
+    "externalIds": {
+      "velox": "sim-capivara-voadora"
+    },
+    "title": "Capivara Voadora",
+    "originalTitle": "The Flying Capybara",
+    "synopsis": "Uma capivara aprende a planar com ajuda dos pássaros para levar sementes até o outro lado do vale.",
+    "poster": "images/posters/27.webp",
+    "durationMinutes": 93,
+    "genres": [
+      "Animação",
+      "Família"
+    ],
+    "classification": "L",
+    "releaseDate": "2026-12-18"
+  },
+  {
+    "id": "a-casa-dos-angulos",
+    "externalIds": {
+      "ingresso": "sim-a-casa-dos-angulos"
+    },
+    "title": "A Casa dos Ângulos",
+    "originalTitle": "House of Angles",
+    "synopsis": "Uma arquiteta visita o primeiro prédio que desenhou, agora ocupado por moradores que reinventaram cada cômodo.",
+    "poster": "images/posters/28.webp",
+    "durationMinutes": 100,
+    "genres": [
+      "Drama",
+      "Nacional"
+    ],
+    "classification": "12",
+    "releaseDate": "2026-12-20",
+    "score": 6.8
+  },
+  {
+    "id": "cacadores-de-trovao",
+    "externalIds": {
+      "ingresso": "sim-cacadores-de-trovao"
+    },
+    "title": "Caçadores de Trovão",
+    "originalTitle": "Thunder Chasers",
+    "synopsis": "Dois irmãos seguem tempestades por estradas secundárias, levando um velho carro até o limite para concluir a pesquisa do pai.",
+    "poster": "images/posters/29.webp",
+    "durationMinutes": 122,
+    "genres": [
+      "Ação",
+      "Aventura"
+    ],
+    "classification": "12",
+    "releaseDate": "2026-12-22"
+  },
+  {
+    "id": "movimento-azul",
+    "externalIds": {
+      "velox": "sim-movimento-azul"
+    },
+    "title": "Movimento Azul",
+    "originalTitle": "Blue Movement",
+    "synopsis": "Uma dançarina recupera os ensaios de sua companhia em fitas antigas e organiza uma nova montagem com o elenco de hoje.",
+    "poster": "images/posters/30.webp",
+    "durationMinutes": 92,
+    "genres": [
+      "Música",
+      "Drama"
+    ],
+    "classification": "10",
+    "releaseDate": "2026-12-23"
+  },
+  {
+    "id": "antes-do-apito",
+    "externalIds": {
+      "ingresso": "sim-antes-do-apito"
+    },
+    "title": "Antes do Apito",
+    "originalTitle": "Antes do Apito",
+    "synopsis": "Um time de adolescentes tenta jogar seu último torneio no campo de terra que o bairro está prestes a perder.",
+    "poster": "images/posters/31.webp",
+    "durationMinutes": 97,
+    "genres": [
+      "Família",
+      "Nacional"
+    ],
+    "classification": "L",
+    "releaseDate": "2026-12-24",
+    "score": 7.9
+  },
+  {
+    "id": "a-sala-vermelha",
+    "externalIds": {
+      "ingresso": "sim-a-sala-vermelha"
+    },
+    "title": "A Sala Vermelha",
+    "originalTitle": "The Red Auditorium",
+    "synopsis": "Durante a reforma de um cinema fechado, um pianista encontra as indicações sonoras de um filme que nunca foi projetado.",
+    "poster": "images/posters/32.webp",
+    "durationMinutes": 91,
+    "genres": [
+      "Mistério",
+      "Nacional"
+    ],
+    "classification": "14",
+    "releaseDate": "2026-12-25"
+  }
+]

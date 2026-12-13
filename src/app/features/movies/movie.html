@@ -1,0 +1,102 @@
+@if (store.error()) {
+  <div class="container-page interior"><cine-load-error /></div>
+} @else if (!store.schedule()) {
+  <div class="container-page interior"><cine-loading /></div>
+} @else if (movie(); as film) {
+  <section class="detail-masthead">
+    @if (backdrop(); as image) {
+      <img class="detail-backdrop" [src]="image" alt="" width="1440" height="480" decoding="async" (error)="markImageFailed(image)">
+    }
+    <div class="container-page detail-content">
+      <a class="back-link" routerLink="/em-cartaz" [queryParams]="{data: selectedDay()}"><svg lucideArrowLeft [size]="16" aria-hidden="true"></svg> Em cartaz</a>
+      <div class="movie-detail-grid">
+        <cine-poster [movie]="film" [eager]="true" />
+        <div class="movie-detail-info">
+          @if (presale() || film.isRerelease || film.specialScreening) {
+            <div class="detail-badges">
+              @if (presale()) { <span class="presale-badge">Pré-venda</span> }
+              @if (film.isRerelease) { <span class="rerelease-badge">Relançamento</span> }
+              @if (film.specialScreening === 'compilation') { <span class="rerelease-badge">Sessão especial</span> }
+            </div>
+          }
+          <h1>{{ film.title }}</h1>
+          @let originalTitle = film.tmdbOriginalTitle ?? film.originalTitle;
+          @if (originalTitle && originalTitle !== film.title) { <p class="original-title">{{ originalTitle }}</p> }
+          <div class="detail-meta">
+            <cine-rating [value]="film.classification" />
+            @if (film.durationMinutes) { <span><svg lucideClock3 [size]="16" aria-hidden="true"></svg> {{ film.durationMinutes }} min</span> }
+            @if (release()) { <span><svg lucideCalendarDays [size]="16" aria-hidden="true"></svg> {{ release() }}</span> }
+            @if (film.originalReleaseYear && (!film.releaseDate || film.isRerelease)) {
+              <span><svg lucideCalendarDays [size]="16" aria-hidden="true"></svg> {{ film.originalReleaseYear }}</span>
+            }
+            @if (score(); as value) {
+              <span class="movie-score"><svg lucideStar [size]="16" aria-hidden="true"></svg> {{ value }}/10
+                @if (voteCount(); as votes) { <span>({{ votes }} {{ film.voteCount === 1 ? 'voto' : 'votos' }})</span> }
+              </span>
+            }
+          </div>
+          @if (film.genres.length) {
+            <ul class="genre-list" aria-label="Gêneros">@for (genre of film.genres; track genre) { <li>{{ genre }}</li> }</ul>
+          }
+          <h2>Sinopse</h2>
+          <p class="synopsis">{{ film.synopsis || 'Sinopse ainda não disponível.' }}</p>
+          <div class="detail-actions">
+            <a class="button-primary" [routerLink]="[]" queryParamsHandling="preserve" fragment="sessoes"><svg lucideArrowDown [size]="16" aria-hidden="true"></svg> Ir para sessões</a>
+            @if (film.trailerUrl; as trailer) {
+              @if (trailer.startsWith('https://')) {
+                <a class="button-secondary" [href]="trailer" target="_blank" rel="noopener noreferrer"><svg lucidePlay [size]="16" aria-hidden="true"></svg> Trailer <svg lucideArrowUpRight [size]="13" aria-hidden="true"></svg></a>
+              } @else {
+                <a class="button-secondary" [routerLink]="[]" queryParamsHandling="preserve" fragment="trailer"><svg lucidePlay [size]="16" aria-hidden="true"></svg> Trailer</a>
+              }
+            }
+            <div class="movie-detail-links">
+              @if (links().imdb; as url) {
+                <a class="button-secondary" [href]="url" target="_blank" rel="noopener noreferrer"
+                  aria-label="Ver filme no IMDb (nova aba)"><span class="imdb-mark">IMDb</span> <svg lucideArrowUpRight [size]="13" aria-hidden="true"></svg></a>
+              }
+              @if (links().letterboxd; as url) {
+                <a class="button-secondary" [href]="url" target="_blank" rel="noopener noreferrer"
+                  aria-label="Ver filme no Letterboxd (nova aba)"><span class="letterboxd-mark" aria-hidden="true"></span> Letterboxd <svg lucideArrowUpRight [size]="13" aria-hidden="true"></svg></a>
+              }
+              <cine-watchlist-button [movie]="film" />
+            </div>
+            <cine-share />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="container-page detail-schedule" id="sessoes" tabindex="-1" aria-labelledby="movie-sessions-title">
+    <div class="section-heading"><h2 id="movie-sessions-title">Sessões por cinema</h2><cine-update [compact]="true" /></div>
+    <cine-update [noticesOnly]="true" />
+    @if (days().length) {
+      <div class="schedule-controls">
+        <cine-date-picker [days]="days()" [selected]="selectedDay()" [today]="store.today()" (choose)="query.change({data: $event})" />
+        <cine-session-filters [query]="query" />
+      </div>
+    }
+    @if (groups().length) {
+      <div class="schedule-list">
+        @for (group of groups(); track group.id) {
+          <cine-session-group [title]="group.cinema?.name ?? ''" [subtitle]="group.cinema?.neighborhood ?? ''"
+            [link]="['/cinemas', group.id]" [params]="sessionParams()" [sessions]="group.sessions" [now]="store.now()"
+            [duration]="film.durationMinutes" [mock]="store.schedule()?.update?.mock ?? true" />
+        }
+      </div>
+    } @else if (!days().length) {
+      <cine-empty title="Nenhuma sessão para este filme" description="As datas aparecem aqui quando os cinemas divulgam novos horários." />
+    } @else if (query.language() || query.format()) {
+      <cine-empty title="Nenhuma sessão encontrada" description="Ajuste os filtros ou consulte outra data." actionLabel="Limpar filtros" (action)="query.clearSessionFilters()" />
+    } @else {
+      <cine-empty title="Nenhuma sessão para este filme" description="Escolha outra data para consultar os horários." />
+    }
+  </section>
+  @if (film.trailerUrl && !film.trailerUrl.startsWith('https://')) {
+    <section class="container-page trailer-block" id="trailer" tabindex="-1" aria-labelledby="trailer-title">
+      <div class="section-heading"><h2 id="trailer-title">Trailer</h2></div>
+      <video [src]="film.trailerUrl" [attr.poster]="film.backdrop ?? null" width="768" height="432" controls preload="none" [attr.aria-label]="'Trailer visual de ' + film.title"></video>
+    </section>
+  }
+} @else {
+  <div class="container-page interior"><cine-empty [pageTitle]="true" title="Filme não encontrado" description="Este título pode ter saído do catálogo. Confira os filmes com programação disponível." actionLabel="Voltar para a programação" link="/" /></div>
+}

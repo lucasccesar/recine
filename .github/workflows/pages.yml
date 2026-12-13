@@ -1,0 +1,226 @@
+name: Atualizar e publicar Recine
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    # UTC = America/Recife + 3 horas. Quinta tem uma programação própria.
+    - cron: '0 13 * * 0-3,5-6' # 10h de dom a qua, sex e sáb
+    - cron: '0 21 * * 2-4'     # 18h de ter a qui
+    - cron: '0 17 * * 3'       # 14h na quarta
+    - cron: '0 11,15 * * 4'    # 8h e 12h na quinta
+  workflow_dispatch:
+    inputs:
+      coletar:
+        description: Consultar as fontes antes de publicar
+        required: true
+        type: boolean
+        default: true
+
+permissions: {}
+
+concurrency:
+  group: recine-pages
+  queue: max
+
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: read
+    outputs:
+      code_ref: ${{ steps.code.outputs.sha }}
+      state_ref: ${{ steps.state.outputs.sha }}
+      snapshot: ${{ steps.data.outputs.snapshot }}
+      collect: ${{ steps.data.outputs.collect }}
+    steps:
+      - name: Ler código da branch main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Registrar a revisão do código
+        id: code
+        run: printf 'sha=%s\n' "$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Identificar a revisão do estado
+        id: state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha="$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/recine-data" --jq .object.sha)" || {
+            echo "::error::Estado recine-data indisponível. Confira a inicialização e o acesso descritos no README."
+            exit 1
+          }
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
+      - name: Ler estado versionado
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ steps.state.outputs.sha }}
+          path: state-branch
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: npm ci
+
+      - name: Restaurar catálogo, identidades e cache
+        run: npm run --silent pages:state -- restore state-branch/recine-state
+
+      - run: npm run typecheck
+      - run: npm run test:coleta
+      - run: npm test
+
+      - name: Selecionar dados da publicação
+        id: data
+        env:
+          COLLECT: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.coletar) }}
+          TMDB_READ_ACCESS_TOKEN: ${{ (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.coletar)) && secrets.TMDB_READ_ACCESS_TOKEN || '' }}
+        run: |
+          mode=deploy
+          if [[ "$COLLECT" == "true" ]]; then mode=collect; fi
+          snapshot="$(npm run --silent pages:state -- prepare "$mode")"
+          echo "snapshot=$snapshot" >> "$GITHUB_OUTPUT"
+          echo "collect=$COLLECT" >> "$GITHUB_OUTPUT"
+
+      - run: npm run build
+
+      - name: Preparar arquivos estáticos
+        env:
+          SNAPSHOT: ${{ steps.data.outputs.snapshot }}
+        run: |
+          snapshot="$(npm run --silent pages:state -- stage dist/cloudflare-pages)"
+          [[ "$snapshot" == "$SNAPSHOT" ]]
+
+      - name: Empacotar edição para publicação
+        uses: actions/upload-artifact@v7
+        with:
+          name: recine-site
+          path: dist/cloudflare-pages
+          retention-days: 1
+          if-no-files-found: error
+
+      - name: Preparar estado recuperável
+        if: steps.data.outputs.collect == 'true'
+        env:
+          SNAPSHOT: ${{ steps.data.outputs.snapshot }}
+        run: |
+          snapshot="$(npm run --silent pages:state -- export "$RUNNER_TEMP/pending-state")"
+          [[ "$snapshot" == "$SNAPSHOT" ]]
+
+      - name: Transferir estado ao job de persistência
+        if: steps.data.outputs.collect == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: recine-state
+          path: ${{ runner.temp }}/pending-state
+          retention-days: 1
+          include-hidden-files: true # Inclui o .gitattributes que protege os checksums do estado.
+          if-no-files-found: error
+
+  persist:
+    needs: prepare
+    if: needs.prepare.outputs.collect == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Abrir a branch de estado
+        uses: actions/checkout@v7
+        with:
+          ref: recine-data
+          path: state-branch
+
+      - name: Receber apenas os arquivos de estado
+        uses: actions/download-artifact@v8
+        with:
+          name: recine-state
+          path: pending-state
+
+      - name: Versionar a edição verificada
+        working-directory: state-branch
+        env:
+          BASE_STATE: ${{ needs.prepare.outputs.state_ref }}
+          SNAPSHOT: ${{ needs.prepare.outputs.snapshot }}
+        run: |
+          if [[ "$(git rev-parse HEAD)" != "$BASE_STATE" ]]; then
+            echo "::error::O estado mudou após a restauração. Reexecute a atualização com o estado mais recente."
+            exit 1
+          fi
+          [[ "$(jq -r .snapshot ../pending-state/manifest.json)" == "$SNAPSHOT" ]]
+          (
+            cd ../pending-state
+            jq -r '.checksums | to_entries[] | "\(.value)  \(.key)"' manifest.json | sha256sum --check --status
+          )
+          git rm -rq -- recine-state
+          mkdir recine-state
+          cp -a ../pending-state/. recine-state/
+          git add -- recine-state
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m "Atualiza programação $SNAPSHOT"
+          git push origin HEAD:refs/heads/recine-data
+
+  deploy:
+    needs: [prepare, persist]
+    if: >-
+      !cancelled() && needs.prepare.result == 'success' &&
+      (needs.persist.result == 'success' || needs.prepare.outputs.collect == 'false')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.prepare.outputs.code_ref }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: npm ci
+      - name: Receber o site validado
+        uses: actions/download-artifact@v8
+        with:
+          name: recine-site
+          path: dist/cloudflare-pages
+      - name: Publicar a edição com Wrangler Direct Upload
+        env:
+          SNAPSHOT: ${{ needs.prepare.outputs.snapshot }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          [[ "$(jq -r .snapshot dist/cloudflare-pages/data/real/current.json)" == "$SNAPSHOT" ]]
+          : "${CLOUDFLARE_API_TOKEN:?Configure o segredo CLOUDFLARE_API_TOKEN}"
+          : "${CLOUDFLARE_ACCOUNT_ID:?Configure o segredo CLOUDFLARE_ACCOUNT_ID}"
+          npm exec -- wrangler pages deploy dist/cloudflare-pages --project-name=recine --branch=main
+
+  summary:
+    if: always() && github.ref == 'refs/heads/main'
+    needs: [prepare, persist, deploy]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Resumir resultado do Pages
+        env:
+          PREPARATION: ${{ needs.prepare.result }}
+          PERSISTENCE: ${{ needs.persist.result }}
+          PUBLICATION: ${{ needs.deploy.result }}
+          SNAPSHOT: ${{ needs.prepare.outputs.snapshot }}
+        run: |
+          {
+            echo '## Publicação no Cloudflare Pages'
+            printf '\n- Execução em %s (America/Recife)\n' "$(TZ=America/Recife date '+%d/%m/%Y %H:%M')"
+            printf -- '- Preparação: %s\n- Estado: %s\n- Publicação: %s\n' "$PREPARATION" "$PERSISTENCE" "$PUBLICATION"
+            if [[ -n "$SNAPSHOT" ]]; then printf -- '- Edição: `%s`\n' "$SNAPSHOT"; fi
+          } >> "$GITHUB_STEP_SUMMARY"

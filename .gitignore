@@ -1,0 +1,14 @@
+/node_modules
+/dist
+/.angular
+/.wrangler
+/coverage
+*.local
+*.log
+/public/data/real/.coleta.lock
+/public/data/real/.*.tmp
+/public/data/real/*/
+.env
+.env.*
+.dev.vars*
+/.cache/

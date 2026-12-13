@@ -1,0 +1,112 @@
+[
+  {
+    "date": "2026-12-12",
+    "movies": [
+      {
+        "id": "100",
+        "title": "Depois da Ponte",
+        "originalTitle": "After the Bridge",
+        "duration": "99",
+        "contentRating": "12 anos",
+        "inPreSale": false,
+        "releaseYear": 2026,
+        "images": [
+          {
+            "type": "PosterPortrait",
+            "url": "https://example.com/filme.webp"
+          }
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "rooms": [
+          {
+            "name": "Sala 1",
+            "type": null,
+            "sessions": [
+              {
+                "id": "abc",
+                "price": 0,
+                "enabled": true,
+                "type": [
+                  "Normal",
+                  "Legendado",
+                  "IMAX"
+                ],
+                "types": [
+                  {
+                    "name": "Normal",
+                    "alias": "2D"
+                  },
+                  {
+                    "name": "Legendado",
+                    "alias": "LEG"
+                  }
+                ],
+                "date": {
+                  "localDate": "2026-12-12T00:05:00-03:00"
+                },
+                "realDate": {
+                  "localDate": "2026-12-13T00:05:00-03:00"
+                },
+                "siteURL": "https://example.com/compra/abc"
+              }
+            ]
+          },
+          {
+            "name": "Sala 2",
+            "type": null,
+            "sessions": [
+              {
+                "id": "abd",
+                "price": null,
+                "enabled": false,
+                "type": [
+                  "Normal",
+                  "Legendado"
+                ],
+                "date": {
+                  "localDate": "2026-12-13T00:05:00-03:00"
+                },
+                "realDate": {
+                  "localDate": "2026-12-13T00:05:00-03:00"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "movies": []
+  },
+  {
+    "date": "2027-06-25",
+    "movies": [
+      {
+        "id": "200",
+        "title": "Em Frente",
+        "inPreSale": true,
+        "rooms": [
+          {
+            "name": "Sala 7",
+            "sessions": [
+              {
+                "id": "xyz",
+                "time": "22:15",
+                "enabled": true,
+                "type": [
+                  "Dublado",
+                  "3D",
+                  "XPLUS"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
