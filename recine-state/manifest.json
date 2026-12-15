@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "snapshot": "a8d1a3b3-f7e5-4d61-87e5-6d023c4df41f",
+  "snapshot": "7b3f8f65-f786-4d09-a16e-f75b02956ac1",
   "checksums": {
-    "catalog/current.json": "d78e7c8fbe00d1a3ce66b02934e38cc2c9c4e9ba52e8870df1f2da958d8470ac",
-    "catalog/a8d1a3b3-f7e5-4d61-87e5-6d023c4df41f/filmes.json": "66399e8fa5de1ee865824b142173c2c0b55aaa4e46d90bd1dec0ecc78170c3de",
-    "catalog/a8d1a3b3-f7e5-4d61-87e5-6d023c4df41f/cinemas.json": "70affc7999496ce3152af092e25600ca868ac59eb540ac3a0d48a8f1d98d8c36",
-    "catalog/a8d1a3b3-f7e5-4d61-87e5-6d023c4df41f/sessoes.json": "7bc4d5cce6bc0e5d9000c9eea8c975d9e2f048446af968262c76cdb4eb8e19d1",
-    "catalog/a8d1a3b3-f7e5-4d61-87e5-6d023c4df41f/atualizacao.json": "f906acdb42b73bcb97b4145ef37ac1cc673b89ab70cc01917efccfe3315d6466",
-    "tmdb.json": "62b4dfe25cae141367833c1bddef5040f198e284b6368d8330c0f541c70a9905",
-    "identities.json": "d8ad337944197e3b5f596d26fb083f0028d7bba03f2a3e515ed251b339579915",
+    "catalog/current.json": "f7cc4bb47739fc42583278a24aee4b571f59de01bb131f4b5ca805b5f551451a",
+    "catalog/7b3f8f65-f786-4d09-a16e-f75b02956ac1/filmes.json": "525ae9576414cd12b8c460d15fa9ca51cf0cf5924b13303e5573927649b7f444",
+    "catalog/7b3f8f65-f786-4d09-a16e-f75b02956ac1/cinemas.json": "70affc7999496ce3152af092e25600ca868ac59eb540ac3a0d48a8f1d98d8c36",
+    "catalog/7b3f8f65-f786-4d09-a16e-f75b02956ac1/sessoes.json": "bd5cc3af6b5f51bd6b09e06a5088af56cf2fb840680d8d38d08bc4ea0dfbe0c6",
+    "catalog/7b3f8f65-f786-4d09-a16e-f75b02956ac1/atualizacao.json": "63fb4260fb30b8ba063dabd5e36a5007d9f0120d70f15c8b10052caaa48fd897",
+    "tmdb.json": "043e23d6598547e9cdd142333e635d9a1da46bddaefc258fb7a7060f26578d68",
+    "identities.json": "0de253dc9d9d83f9f0254af66641787b61911fdae70c34e4bdaf8b5c26903199",
     "rules.json": "ffa5dc03d0f9d28061cf69670b4d35bf97b8fc1ff78f47d3255aebb4f420a80e",
     ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
   }

@@ -45,6 +45,16 @@
     "tmdbId": 1702037
   },
   {
+    "id": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27",
+    "title": "Jogos Vorazes - Em chamas (Relançamento)",
+    "originalTitle": "The Hunger Games - Catching Fire",
+    "externalIds": {
+      "ingresso": "33513"
+    },
+    "tmdbId": 101299,
+    "isRerelease": true
+  },
+  {
     "id": "filme-ingresso-3fa62c3bf860c5db4b73d8839f0debf8",
     "title": "Era Uma Vez Minha 1ª Vez",
     "originalTitle": "Era Uma Vez Minha 1ª Vez",

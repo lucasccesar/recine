@@ -1,437 +1,5 @@
 [
   {
-    "id": "velox-7194c1cdf6e38c2ecced921715dccca5",
-    "externalRoomId": "RSVS01",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 01",
-    "startsAt": "2026-12-14T16:00:00.000Z",
-    "language": "nacional",
-    "attributes": [
-      "Nacional",
-      "NAC",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-e0042e830ec6a7b81fa45e11ec68821d"
-  },
-  {
-    "id": "velox-0d7e3ad56d8a85efeaff2ad836b464d5",
-    "externalRoomId": "RSVS04",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 04",
-    "startsAt": "2026-12-14T16:50:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-55948c6096be1b350671c53490b1a8a6"
-  },
-  {
-    "id": "velox-56f4fdc2e97495ba63ee94c5b24e7e0b",
-    "externalRoomId": "FJNS03",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "fundacao-derby",
-    "source": "velox",
-    "auditorium": "Cinema da Fundação/Derby",
-    "startsAt": "2026-12-14T17:00:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-704c4d59f0d4c510aa9c533cbd00accc"
-  },
-  {
-    "id": "velox-af9fcf88baeea46fc78102d0c7a06854",
-    "externalRoomId": "RSVS02",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 02",
-    "startsAt": "2026-12-14T17:00:00.000Z",
-    "language": "dublado",
-    "attributes": [
-      "Dublado",
-      "DUB",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
-  },
-  {
-    "id": "velox-17ff34a8fe810fc8fd0420649fa3b1eb",
-    "externalRoomId": "FJNS01",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "fundacao-porto",
-    "source": "velox",
-    "auditorium": "Cinema da Fundação/Porto",
-    "startsAt": "2026-12-14T17:20:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-c09392aa65215a8ca2b76c7dd1f2845e"
-  },
-  {
-    "id": "velox-934e5b6aa2bb6afc9b7ff7cc60355c1f",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2026-12-14T17:30:00.000Z",
-    "language": "nacional",
-    "attributes": [
-      "Nacional",
-      "NAC",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-e0042e830ec6a7b81fa45e11ec68821d"
-  },
-  {
-    "id": "velox-6b3a8f36f24770be55608c101107e2db",
-    "externalRoomId": "RSVS01",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 01",
-    "startsAt": "2026-12-14T17:50:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-2c184b3f5e00bf583c8ff61327618867"
-  },
-  {
-    "id": "velox-5df6111ad8e961805b8bdb187ff5cb11",
-    "externalRoomId": "FJNS03",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "fundacao-derby",
-    "source": "velox",
-    "auditorium": "Cinema da Fundação/Derby",
-    "startsAt": "2026-12-14T18:35:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-4c3ab753d755cf9c54c7f5372d5a86eb"
-  },
-  {
-    "id": "velox-7bf7d7fb879ba9da915a66d11cddf800",
-    "externalRoomId": "RSVS02",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 02",
-    "startsAt": "2026-12-14T19:10:00.000Z",
-    "language": "dublado",
-    "attributes": [
-      "Dublado",
-      "DUB",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
-  },
-  {
-    "id": "velox-cd57951a1e9063ffb33e875456f8ce0b",
-    "externalRoomId": "RSVS04",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 04",
-    "startsAt": "2026-12-14T19:15:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-55948c6096be1b350671c53490b1a8a6"
-  },
-  {
-    "id": "velox-dd3f8c0d84d2126c2e6912d5bc72f8a7",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2026-12-14T19:30:00.000Z",
-    "language": "nacional",
-    "attributes": [
-      "Nacional",
-      "NAC",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-e0042e830ec6a7b81fa45e11ec68821d"
-  },
-  {
-    "id": "velox-3eccd5399a760481f1dc3228eb292abd",
-    "externalRoomId": "FJNS01",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "fundacao-porto",
-    "source": "velox",
-    "auditorium": "Cinema da Fundação/Porto",
-    "startsAt": "2026-12-14T19:50:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-d1c39637df55c9b91032e496e2124b81"
-  },
-  {
-    "id": "velox-d4b678d018a1e6c75811c395ae499069",
-    "externalRoomId": "FJNS02",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "fundacao-museu",
-    "source": "velox",
-    "auditorium": "Cinema da Fundação/Museu",
-    "startsAt": "2026-12-14T20:20:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-30401e7c96c91fbacdc29822a3d96802"
-  },
-  {
-    "id": "velox-dae58f39dc8d4a9e9741351834da4f49",
-    "externalRoomId": "FJNS03",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "fundacao-derby",
-    "source": "velox",
-    "auditorium": "Cinema da Fundação/Derby",
-    "startsAt": "2026-12-14T20:25:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-c82e3b32c9b9c801dac0276b08311e5d"
-  },
-  {
-    "id": "velox-f6286d45e1c6ca27bc5338fc537a99eb",
-    "externalRoomId": "RSVS01",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 01",
-    "startsAt": "2026-12-14T21:00:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-2c184b3f5e00bf583c8ff61327618867"
-  },
-  {
-    "id": "velox-85a08b35e828fcb33c47d3716350db5f",
-    "externalRoomId": "RSVS02",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 02",
-    "startsAt": "2026-12-14T21:20:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-02928a17e96e11399549b95c72edc180"
-  },
-  {
-    "id": "velox-8c5e73e148f74c384346594dcefd0469",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2026-12-14T21:30:00.000Z",
-    "language": "nacional",
-    "attributes": [
-      "Nacional",
-      "NAC",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-e0042e830ec6a7b81fa45e11ec68821d"
-  },
-  {
-    "id": "velox-0c3c6fe28f6cebb660a7bf5d83ee413b",
-    "externalRoomId": "RSVS04",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 04",
-    "startsAt": "2026-12-14T21:40:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-55948c6096be1b350671c53490b1a8a6"
-  },
-  {
-    "id": "velox-24acdde29ca6c6970e2d8a7773de91f6",
-    "externalRoomId": "FJNS02",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "fundacao-museu",
-    "source": "velox",
-    "auditorium": "Cinema da Fundação/Museu",
-    "startsAt": "2026-12-14T22:00:00.000Z",
-    "language": "nacional",
-    "attributes": [
-      "Nacional",
-      "NAC",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-54307bc756048b4db4e1414c8f4efd7d"
-  },
-  {
-    "id": "velox-cea9c970fb11665eb36df4ebdc310087",
-    "externalRoomId": "FJNS03",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "fundacao-derby",
-    "source": "velox",
-    "auditorium": "Cinema da Fundação/Derby",
-    "startsAt": "2026-12-14T22:45:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-6a65a31c3b3101009b4cf5b583d8449b"
-  },
-  {
-    "id": "velox-4a7dbced67de1de6c486a2a107ab8f10",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2026-12-14T23:20:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-2c184b3f5e00bf583c8ff61327618867"
-  },
-  {
-    "id": "velox-73a154a33e79afdaaf538e670155eed5",
-    "externalRoomId": "RSVS02",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 02",
-    "startsAt": "2026-12-15T00:00:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-02928a17e96e11399549b95c72edc180"
-  },
-  {
-    "id": "velox-e94f16763628022e74e90398c8c88764",
-    "externalRoomId": "RSVS04",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 04",
-    "startsAt": "2026-12-15T00:05:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-55948c6096be1b350671c53490b1a8a6"
-  },
-  {
-    "id": "velox-0d205b8ec9561dabc9f2372cba68cf5d",
-    "externalRoomId": "RSVS01",
-    "programmingDate": "2026-12-14",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 01",
-    "startsAt": "2026-12-15T00:10:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-2c184b3f5e00bf583c8ff61327618867"
-  },
-  {
     "id": "ingresso-8ebe41081d0d62aeb5356d9d438331f4",
     "externalId": "86901306",
     "source": "ingresso",
@@ -450,8 +18,8 @@
     ],
     "price": 104.87,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86901306&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -494,8 +62,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87873115&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -711,8 +279,8 @@
     ],
     "price": 37.62,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86922578&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -733,8 +301,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86892014&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -969,8 +537,8 @@
     ],
     "price": 87.77,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909844&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -1035,8 +603,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87890088&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -1100,8 +668,8 @@
     ],
     "price": 57,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86919445&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -1144,8 +712,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87889944&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -1336,8 +904,8 @@
     ],
     "price": 52.44,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86918945&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -1358,8 +926,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86919165&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -1468,8 +1036,8 @@
     ],
     "price": 104.87,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909867&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -1792,8 +1360,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87873097&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -1925,8 +1493,8 @@
     ],
     "price": 104.87,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86901256&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -1947,8 +1515,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87873114&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -2121,8 +1689,8 @@
     ],
     "price": 104.87,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87910863&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -2184,8 +1752,8 @@
     ],
     "price": 37.62,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86922610&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -2206,8 +1774,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86892015&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -2228,8 +1796,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87889987&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -2294,8 +1862,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87889858&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -2335,8 +1903,8 @@
     ],
     "price": 57,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86919301&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -2398,8 +1966,8 @@
     ],
     "price": 87.77,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909861&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -2528,8 +2096,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86919660&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -2550,8 +2118,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86922617&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -2572,8 +2140,8 @@
     ],
     "price": 52.44,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86919013&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -2658,8 +2226,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909879&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -2788,8 +2356,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909858&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -2962,8 +2530,8 @@
     ],
     "price": 104.87,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909894&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -3028,8 +2596,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87873090&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -3114,8 +2682,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909882&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -3158,8 +2726,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909856&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -3202,8 +2770,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87873076&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -3269,8 +2837,8 @@
     ],
     "price": 104.87,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86901232&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -3313,8 +2881,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87889968&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -3400,8 +2968,8 @@
     ],
     "price": 37.62,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87920905&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -3422,8 +2990,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86892037&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -3444,8 +3012,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87890029&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -3657,8 +3225,8 @@
     ],
     "price": 57,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86919023&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -3853,8 +3421,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87921029&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -3875,8 +3443,8 @@
     ],
     "price": 52.44,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86918935&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -4162,7 +3730,7 @@
     "price": 88.91,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87245068&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
-    "status": "pre-venda",
+    "status": "indisponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
@@ -4184,7 +3752,7 @@
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87244998&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
-    "status": "pre-venda",
+    "status": "indisponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
@@ -4250,7 +3818,7 @@
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87245585&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
-    "status": "pre-venda",
+    "status": "indisponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
@@ -4427,7 +3995,7 @@
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87245000&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
-    "status": "pre-venda",
+    "status": "indisponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
@@ -4740,8 +4308,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909849&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -4873,8 +4441,8 @@
     ],
     "price": 104.87,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909872&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -5139,8 +4707,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909892&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -5357,8 +4925,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87882726&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -5449,8 +5017,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909875&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -5639,8 +5207,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87889970&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -5682,8 +5250,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86919435&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -5811,8 +5379,8 @@
     ],
     "price": 104.87,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909855&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -5897,8 +5465,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86919676&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -5941,8 +5509,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86919277&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -5985,8 +5553,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86922563&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -6377,8 +5945,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909881&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -6569,8 +6137,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87882727&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -6703,8 +6271,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909873&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -6745,8 +6313,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87890037&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -6832,8 +6400,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86919439&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -7069,8 +6637,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86922581&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -7113,8 +6681,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86919152&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -7135,8 +6703,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86918962&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -7179,8 +6747,8 @@
     ],
     "price": 104.87,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86901287&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -7615,8 +7183,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909866&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -7723,8 +7291,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87882728&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -7745,8 +7313,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87890043&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -7944,8 +7512,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86919442&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -8114,8 +7682,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909871&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -8181,8 +7749,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86922575&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -8225,8 +7793,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86919018&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -8247,8 +7815,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=86919414&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -8357,8 +7925,8 @@
     ],
     "price": 104.87,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87909891&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -8789,6 +8357,28 @@
     "movieId": "filme-ingresso-a483f59657dba798e43c98b112287756"
   },
   {
+    "id": "ingresso-ac903cd4e10aa4412020e09f68ccbf70",
+    "externalId": "87954227",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-17",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-17T15:20:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954227&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-em-chamas-relancamento",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27"
+  },
+  {
     "id": "ingresso-408c0b8a5e70570ef45734a75fdb3b2b",
     "externalId": "87879102",
     "source": "ingresso",
@@ -8828,6 +8418,28 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950542&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
+    "id": "ingresso-c2e3ea3ca745aae7bbe8ae54588cf6ba",
+    "externalId": "87954259",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-17",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-17T15:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954259&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
@@ -8919,8 +8531,8 @@
     ],
     "price": 87.77,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416625&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -9198,8 +8810,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950748&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -9220,8 +8832,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87414004&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -9285,8 +8897,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487767&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -9372,6 +8984,28 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Duna-Parte-3/PMC-Moviemax-Rosa-e-Silva/2026-12-17/11f1f7e849530c3b80e69ae9bbbc5a12",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-f4071e2218464098faf970d0994b73e0",
+    "externalId": "87954229",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-17",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-17T17:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954229&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-4b94c502addea48ad891b4194d1c4cb4",
@@ -9527,8 +9161,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486719&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -9549,8 +9183,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487820&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -9598,8 +9232,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486326&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -9686,6 +9320,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-fff7405f59c334ae8a3263c9d980f5d7",
+    "externalId": "87954217",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-17",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-17T18:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954217&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "velox-37729f586822b370ac9e332cb1c55926",
@@ -9950,8 +9606,8 @@
     ],
     "price": 87.77,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416626&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -10079,8 +9735,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413926&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -10187,8 +9843,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950840&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -10292,8 +9948,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487774&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -10376,8 +10032,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950609&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -10556,8 +10212,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487831&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -10578,8 +10234,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486320&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -10600,8 +10256,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486725&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -10627,6 +10283,28 @@
     ],
     "price": 116.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242540&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-0e41f69cd78401d2f60ffa43e54f5439",
+    "externalId": "87954282",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-17",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-17T21:35:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954282&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -10736,8 +10414,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950464&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -11067,8 +10745,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87414003&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -11088,8 +10766,8 @@
     ],
     "price": 87.77,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416624&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -11216,8 +10894,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950749&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -11345,8 +11023,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487768&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -11517,8 +11195,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487786&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -11539,8 +11217,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486321&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -11583,8 +11261,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486720&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -11614,6 +11292,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-18013bc8b85f21bc4f7541a2e619bb79",
+    "externalId": "87954309",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-17",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-18T00:50:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954309&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-em-chamas-relancamento",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27"
   },
   {
     "id": "ingresso-8e00fa1a786de5f3bce91c4eab0efffc",
@@ -11983,6 +11683,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-da3059df71d4d742ebf059c91a339ef2",
+    "externalId": "87954633",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-18",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-18T15:20:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954633&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-em-chamas-relancamento",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27"
+  },
+  {
     "id": "ingresso-e54bff886c129fb68c370c7443f204ef",
     "externalId": "87950556",
     "source": "ingresso",
@@ -12044,6 +11766,28 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950631&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
+    "id": "ingresso-b5649f4d1a9dc57869e197663382142e",
+    "externalId": "87954639",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-18",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-18T15:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954639&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
@@ -12135,8 +11879,8 @@
     ],
     "price": 87.77,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416621&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -12434,8 +12178,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950843&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -12478,8 +12222,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413836&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -12521,8 +12265,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487770&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -12628,6 +12372,28 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Duna-Parte-3/PMC-Moviemax-Rosa-e-Silva/2026-12-18/11f1f7e849530cdb80e69ae9bbbc5a12",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-4f4d21de1b1b4172a175f8f388cc7c76",
+    "externalId": "87954641",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-18",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-18T17:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954641&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-35bfb6d876c105703fa0dfd347445e10",
@@ -12741,8 +12507,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486322&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -12790,8 +12556,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486768&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -12812,8 +12578,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487783&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -12902,6 +12668,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-fac224d7e884b4ee9d157d81946947e8",
+    "externalId": "87954544",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-18",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-18T18:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954544&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "velox-ab15d3303490af7cb9c324b5d8c23ed8",
@@ -13208,8 +12996,8 @@
     ],
     "price": 87.77,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416627&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -13315,8 +13103,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413907&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -13423,8 +13211,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950807&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -13528,8 +13316,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487771&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -13614,8 +13402,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950534&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -13784,8 +13572,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486765&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -13806,8 +13594,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486324&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -13828,8 +13616,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487807&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -13910,6 +13698,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-4002aba937cefc8c3d7b110fa7a8a20e",
+    "externalId": "87954546",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-18",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-18T21:35:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954546&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-1be671738ed57f575cfcf5c43993e311",
     "externalId": "87950867",
     "source": "ingresso",
@@ -13971,8 +13781,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950448&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -14257,8 +14067,8 @@
     ],
     "price": 87.77,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416629&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -14322,8 +14132,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87414009&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -14428,8 +14238,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950805&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -14579,8 +14389,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487754&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -14773,8 +14583,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486727&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -14817,8 +14627,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487798&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -14839,8 +14649,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486323&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -14870,6 +14680,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-b45066249a4e247e46cb552818f4abab",
+    "externalId": "87954576",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-18",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-19T00:50:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954576&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-em-chamas-relancamento",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27"
   },
   {
     "id": "ingresso-bea8dea1797a6af9561b44eafe7f0209",
@@ -15259,6 +15091,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-1e8fc5ee178ee6ca501b3adf58a8079d",
+    "externalId": "87954586",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-19",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-19T15:20:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954586&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-em-chamas-relancamento",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27"
+  },
+  {
     "id": "ingresso-f3ba8cb32a29c3593a2002b398c60058",
     "externalId": "87950596",
     "source": "ingresso",
@@ -15279,6 +15133,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-a483f59657dba798e43c98b112287756"
+  },
+  {
+    "id": "ingresso-002a1a6f5de2e65357795e96b2a53e5b",
+    "externalId": "87954527",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-19",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-19T15:25:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954527&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-nascimento-de-cristo-zero-d-c",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-040f8fd788388734a6af4671b55bfff2"
   },
   {
     "id": "ingresso-577ef64c7ead0e89002e80a40cbcd710",
@@ -15320,6 +15196,28 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950634&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
+    "id": "ingresso-5f04e94869e0937125fff2a6093d5add",
+    "externalId": "87954584",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-19",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-19T15:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954584&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
@@ -15384,8 +15282,8 @@
     ],
     "price": 87.77,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416628&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -15730,8 +15628,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950758&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -15752,8 +15650,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413849&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -15839,8 +15737,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487764&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -15924,6 +15822,28 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Duna-Parte-3/PMC-Moviemax-Rosa-e-Silva/2026-12-19/11f1f7e849530d7b80e69ae9bbbc5a12",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-e905add765fe29a74127f8844cf3573d",
+    "externalId": "87954508",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-19",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-19T17:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954508&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-49413bc997d322169328cbea364f5e84",
@@ -16086,8 +16006,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486333&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -16108,8 +16028,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487822&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -16130,8 +16050,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486732&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -16177,6 +16097,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-a288d1a0407803f8ace98fba8a989d4b",
+    "externalId": "87954510",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-19",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-19T18:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954510&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-f426447922ddecb2df44ec3dc3555bc8",
@@ -16464,8 +16406,8 @@
     ],
     "price": 87.77,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416630&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -16592,8 +16534,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413852&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -16679,8 +16621,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950709&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -16784,8 +16726,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487773&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -16848,8 +16790,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950641&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -17000,8 +16942,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487801&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -17022,8 +16964,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486730&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -17044,8 +16986,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486359&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -17166,6 +17108,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-c462931683ab8a68bdba11c92e39187b",
+    "externalId": "87954525",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-19",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-19T21:35:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954525&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-2644f4786fd86097ac60fe6bb9c640bc",
     "externalId": "87950701",
     "source": "ingresso",
@@ -17227,8 +17191,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950586&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -17494,8 +17458,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87414030&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -17580,8 +17544,8 @@
     ],
     "price": 87.77,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416633&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -17704,8 +17668,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950723&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -17811,8 +17775,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487756&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -18049,8 +18013,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487823&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -18071,8 +18035,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486356&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -18093,8 +18057,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486756&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -18124,6 +18088,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-28a2fd94c2c8e5f0451915c1b8a0ebb1",
+    "externalId": "87954620",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-19",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-20T00:50:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954620&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-em-chamas-relancamento",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27"
   },
   {
     "id": "ingresso-0167635fc27183f28bcc1e75718859d6",
@@ -18493,6 +18479,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-1645b7d02109f97ceffde92f3799c802",
+    "externalId": "87954545",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-20",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-20T15:20:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954545&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-em-chamas-relancamento",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27"
+  },
+  {
     "id": "ingresso-7210489980c19fd36b67f6a2b9f39bc5",
     "externalId": "87950518",
     "source": "ingresso",
@@ -18513,6 +18521,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-a483f59657dba798e43c98b112287756"
+  },
+  {
+    "id": "ingresso-365943e1e8ea95649163920103bba7b2",
+    "externalId": "87954518",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-20",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-20T15:25:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954518&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-nascimento-de-cristo-zero-d-c",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-040f8fd788388734a6af4671b55bfff2"
   },
   {
     "id": "ingresso-74a57a808d09b6289f053666c9b835d9",
@@ -18557,6 +18587,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-5fc8ec192519fbe98e8f235ad86afb00",
+    "externalId": "87954522",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-20",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-20T15:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954522&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
     "id": "ingresso-2481b0787b026aa16625c3a49368464f",
@@ -18618,8 +18670,8 @@
     ],
     "price": 87.77,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416631&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -18944,8 +18996,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950689&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -19010,8 +19062,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413918&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -19031,8 +19083,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487757&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -19138,6 +19190,28 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Duna-Parte-3/PMC-Moviemax-Rosa-e-Silva/2026-12-20/11f1f7e849530e1b80e69ae9bbbc5a12",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-1e3d27ebdcebdc55ce58b64ff408af50",
+    "externalId": "87954523",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-20",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-20T17:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954523&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-679bb3dc8b0a42138ac31fc46cce1c46",
@@ -19273,8 +19347,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486360&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -19295,8 +19369,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486767&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -19317,8 +19391,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487797&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -19391,6 +19465,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-9d75d21b408e6a9bfd43d84c22678e7d",
+    "externalId": "87954528",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-20",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-20T18:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954528&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-d5f1ffe44a761fd252ce4c128c8e4d3b",
@@ -19696,8 +19792,8 @@
     ],
     "price": 87.77,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416642&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -19826,8 +19922,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413995&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -19913,8 +20009,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950829&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -20038,8 +20134,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487762&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -20124,8 +20220,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950592&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -20294,8 +20390,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486340&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -20316,8 +20412,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487799&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -20366,8 +20462,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486724&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -20393,6 +20489,28 @@
     ],
     "price": 116.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242161&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-37df194f5a3077d5c8b76b94a06601db",
+    "externalId": "87954638",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-20",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-20T21:35:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954638&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -20502,8 +20620,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950502&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -20773,8 +20891,8 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413850&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -20794,8 +20912,8 @@
     ],
     "price": 87.77,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416639&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -20922,8 +21040,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950750&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -21029,8 +21147,8 @@
     ],
     "price": 59.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487781&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -21245,8 +21363,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486358&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -21267,8 +21385,8 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486715&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -21289,8 +21407,8 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487825&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -21320,6 +21438,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-4c352b66b4c1b769872f81075b1c7411",
+    "externalId": "87954509",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-20",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-21T00:50:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954509&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-em-chamas-relancamento",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27"
   },
   {
     "id": "ingresso-777245fb9b0fdb693f34d74dfa64472a",
@@ -21711,6 +21851,28 @@
     "movieId": "filme-ingresso-a483f59657dba798e43c98b112287756"
   },
   {
+    "id": "ingresso-cc228ccb07b16c629c7e1d7a034e491c",
+    "externalId": "87954575",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-21",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-21T15:20:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954575&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-em-chamas-relancamento",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27"
+  },
+  {
     "id": "ingresso-83845be3d40ba5b6ff26455185d90723",
     "externalId": "87950639",
     "source": "ingresso",
@@ -21753,6 +21915,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-a985c4683025bbc977a3054b68417229",
+    "externalId": "87954521",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-21",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-21T15:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954521&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
     "id": "ingresso-3cee7f73af90ddf9f6183ef49b9e0b42",
@@ -21841,8 +22025,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416632&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -22120,8 +22304,8 @@
     ],
     "price": 29.64,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950828&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -22142,8 +22326,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413997&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -22229,8 +22413,8 @@
     ],
     "price": 33.06,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487780&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -22294,6 +22478,28 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Duna-Parte-3/PMC-Moviemax-Rosa-e-Silva/2026-12-21/11f1f7e849530ea380e69ae9bbbc5a12",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-8624f6170d58539e9fd9266b16bb689a",
+    "externalId": "87954532",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-21",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-21T17:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954532&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-a3e9d37e977b30584a2a8c7d3ef05f9b",
@@ -22401,8 +22607,8 @@
     ],
     "price": 29.64,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486342&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -22423,8 +22629,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487793&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -22445,8 +22651,8 @@
     ],
     "price": 29.64,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486734&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -22541,6 +22747,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-77f8f1eb05d4c91d9926850f60408534",
+    "externalId": "87954516",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-21",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-21T18:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954516&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-dd84bb26f5ca0a9ffc1900f8894b3ed9",
@@ -22828,8 +23056,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416634&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -22936,8 +23164,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413848&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -23023,8 +23251,8 @@
     ],
     "price": 29.64,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950747&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -23128,8 +23356,8 @@
     ],
     "price": 33.06,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487777&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -23192,8 +23420,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950600&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -23366,8 +23594,8 @@
     ],
     "price": 29.64,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486764&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -23388,8 +23616,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487813&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -23410,8 +23638,8 @@
     ],
     "price": 29.64,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486361&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -23437,6 +23665,28 @@
     ],
     "price": 79.79,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242459&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-6d14340ebb79bb6486df6fd153b70a08",
+    "externalId": "87954514",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-21",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-21T21:35:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954514&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -23525,8 +23775,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950640&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -23773,8 +24023,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416636&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -23795,8 +24045,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413939&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -23922,8 +24172,8 @@
     ],
     "price": 29.64,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950743&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -24073,8 +24323,8 @@
     ],
     "price": 33.06,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487775&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -24289,8 +24539,8 @@
     ],
     "price": 29.64,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486735&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -24311,8 +24561,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487815&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -24333,8 +24583,8 @@
     ],
     "price": 29.64,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486332&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -24358,6 +24608,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-bb85aa584dbd0af0f9a1fb81aba555ac",
+    "externalId": "87954573",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-21",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-22T00:50:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954573&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-em-chamas-relancamento",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27"
   },
   {
     "id": "ingresso-6bcfdd6d44c21e194775f051f75a47e2",
@@ -24727,6 +24999,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-0ee8a575b22c2ec18cd011277a7be3e8",
+    "externalId": "87954613",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-22",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-22T15:20:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954613&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-em-chamas-relancamento",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27"
+  },
+  {
     "id": "ingresso-108e1f3d6e1c7818dfd643785c365ad1",
     "externalId": "87950460",
     "source": "ingresso",
@@ -24793,6 +25087,28 @@
     "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
+    "id": "ingresso-2dc5b75c2890fa3d5d1bea2b2e9bf99f",
+    "externalId": "87954599",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-22",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-22T15:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954599&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
     "id": "ingresso-b5d2c70a759a68794d0ae23c75be9a3f",
     "externalId": "87242939",
     "source": "ingresso",
@@ -24852,8 +25168,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416643&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -25180,8 +25496,8 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950716&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -25202,8 +25518,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413888&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -25267,8 +25583,8 @@
     ],
     "price": 50.16,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487759&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -25332,6 +25648,28 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Duna-Parte-3/PMC-Moviemax-Rosa-e-Silva/2026-12-22/11f1f7e849530ecb80e69ae9bbbc5a12",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-b8638a6caa7ee86d5d86c19163872121",
+    "externalId": "87954625",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-22",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-22T17:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954625&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-dd7ab4e0e2c72203e79d3691f83302c9",
@@ -25439,8 +25777,8 @@
     ],
     "price": 37.62,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486722&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -25488,8 +25826,8 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486341&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -25510,8 +25848,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487784&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -25600,6 +25938,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-468a75c1a40fdae8dc34e7cc1ec35477",
+    "externalId": "87954603",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-22",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-22T18:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954603&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "velox-f4b215bb4e60e9b3f4928304d56eec1d",
@@ -25866,8 +26226,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416637&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -25953,8 +26313,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413938&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -26061,8 +26421,8 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950827&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -26166,8 +26526,8 @@
     ],
     "price": 50.16,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487761&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -26252,8 +26612,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950521&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -26382,8 +26742,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487817&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -26426,8 +26786,8 @@
     ],
     "price": 37.62,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486723&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -26448,8 +26808,8 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486328&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -26475,6 +26835,28 @@
     ],
     "price": 79.79,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242504&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-1dbef0213e32f23ada2e31b673dd960b",
+    "externalId": "87954632",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-22",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-22T21:35:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954632&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -26563,8 +26945,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950528&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -26790,8 +27172,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413859&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -26876,8 +27258,8 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416638&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -26961,8 +27343,8 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950852&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -27111,8 +27493,8 @@
     ],
     "price": 50.16,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487763&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -27305,8 +27687,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487790&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -27349,8 +27731,8 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486339&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -27371,8 +27753,8 @@
     ],
     "price": 37.62,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486766&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -27396,6 +27778,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-503b4d15b1eb0d7be4db27b9adebafe6",
+    "externalId": "87954520",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-22",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-23T00:50:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954520&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-em-chamas-relancamento",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27"
   },
   {
     "id": "ingresso-484a5e433e04ff9729ac2eba9db3560e",
@@ -27765,6 +28169,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-413ccc0fc524dc3a8d2f44c85925c1a7",
+    "externalId": "87954526",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-23",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-23T15:20:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954526&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-em-chamas-relancamento",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27"
+  },
+  {
     "id": "ingresso-59bb653b681cfd127424fe45602f1419",
     "externalId": "87950573",
     "source": "ingresso",
@@ -27829,6 +28255,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-a8e20fe1e9792a0751623550a87b737c",
+    "externalId": "87954606",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-23",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-23T15:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954606&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
     "id": "ingresso-3925ff6d6c1b7d604192b20743c2694b",
@@ -27917,8 +28365,8 @@
     ],
     "price": 64.97,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416635&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -28196,8 +28644,8 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950686&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -28240,8 +28688,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413855&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -28305,8 +28753,8 @@
     ],
     "price": 50.16,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487769&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -28370,6 +28818,28 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Duna-Parte-3/PMC-Moviemax-Rosa-e-Silva/2026-12-23/11f1f7e849530ef380e69ae9bbbc5a12",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-9feea64bbcb14121313f05a2a3cbf004",
+    "externalId": "87954617",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-23",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-23T17:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954617&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-67fbfc94d420e198906f431fd52e63fa",
@@ -28477,8 +28947,8 @@
     ],
     "price": 37.62,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486726&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -28499,8 +28969,8 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486325&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -28570,8 +29040,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487800&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -28617,6 +29087,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-25d22c02cafe786213f23f6729735ff3",
+    "externalId": "87954605",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-23",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-23T18:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954605&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-f072e49c9e45cfa19bd69fbfef908eee",
@@ -28904,8 +29396,8 @@
     ],
     "price": 64.97,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416641&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -29012,8 +29504,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413887&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -29099,8 +29591,8 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950690&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -29204,8 +29696,8 @@
     ],
     "price": 50.16,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487766&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -29268,8 +29760,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950522&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -29420,8 +29912,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487814&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -29464,8 +29956,8 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486351&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -29486,8 +29978,8 @@
     ],
     "price": 37.62,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486752&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -29535,6 +30027,28 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87245192&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-a5c7654f06af29980e76e10fa7eb2e42",
+    "externalId": "87954541",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-23",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-23T21:35:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954541&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -29601,8 +30115,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950633&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -29871,8 +30385,8 @@
     ],
     "price": 41.04,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413931&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -29892,8 +30406,8 @@
     ],
     "price": 64.97,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416640&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -29999,8 +30513,8 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950865&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -30149,8 +30663,8 @@
     ],
     "price": 50.16,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487760&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -30343,8 +30857,8 @@
     ],
     "price": 37.62,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486731&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -30387,8 +30901,8 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486319&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -30409,8 +30923,8 @@
     ],
     "price": 34.2,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487819&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
@@ -30434,6 +30948,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-62a4be8e9d2e1c546874b1ca937690bf",
+    "externalId": "87954594",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-23",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-24T00:50:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954594&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-em-chamas-relancamento",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-272b3af4e18b9fcc82548c3582f70e27"
   },
   {
     "id": "ingresso-8d06e6f6d199025fc16a082cd631ad3c",
@@ -30663,6 +31199,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-8f67ba9508f7afc076798251eacfa39c",
+    "externalId": "87954658",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-24",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-24T17:00:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954658&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-5533cfedf2a2f910267e277f80874aed",
     "externalId": "87949527",
     "source": "ingresso",
@@ -30689,6 +31247,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-641cdb402ecbc51197663d9c7ef0540d",
+    "externalId": "87954679",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-24",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-24T17:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954679&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-747e074f7d089a49b2acaba2dd29f516",
     "externalId": "87334019",
     "source": "ingresso",
@@ -30706,6 +31286,28 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334019&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-a2cb25891156ccea444f20373ee96439",
+    "externalId": "87954668",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-25T17:30:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954668&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -30776,6 +31378,28 @@
     ],
     "price": 57,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87949674&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-7e9a5bfaf6e2f711bca1a0b29aea9569",
+    "externalId": "87954669",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-25T18:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954669&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -30976,6 +31600,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-c9bca2df172f591f0a19353146f1cef0",
+    "externalId": "87954666",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-25T20:35:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954666&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-7d7216b7e5bc01b0f5e0cab8889b2a6e",
     "externalId": "87333914",
     "source": "ingresso",
@@ -31015,6 +31661,28 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87883922&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-527d237f9f4f3dfb56a645534e76ae67",
+    "externalId": "87954664",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-25T21:05:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954664&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -31246,6 +31914,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-264cddbfb6cda9d7e5af8e77edf413a0",
+    "externalId": "87954674",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-25T23:40:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954674&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-f3a389903f4bedb8ffd07ab77f122669",
     "externalId": "87949622",
     "source": "ingresso",
@@ -31285,6 +31975,28 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87883954&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-979eab370f27d8f9204549b29496179a",
+    "externalId": "87954644",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-26T00:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954644&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -31382,6 +32094,28 @@
     ],
     "price": 116.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87333916&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-9109352efc7825fde2e9d444c04440ab",
+    "externalId": "87954667",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-26T15:50:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954667&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -31542,6 +32276,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-425a0b9b1d936cc3ed37b92bbd12c84c",
+    "externalId": "87954675",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-26T17:30:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954675&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-f7466a467a78e3932c8c53c7a4068784",
     "externalId": "87949604",
     "source": "ingresso",
@@ -31651,6 +32407,28 @@
     ],
     "price": 57,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87949640&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-59ec4010418dd58e7e79e4a1f8638819",
+    "externalId": "87954673",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-26T18:55:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954673&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -31807,6 +32585,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-5927b166074bc39fc55c5aead0102d0a",
+    "externalId": "87954651",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-26T20:35:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954651&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-854b44e546d8774dc3bd3be662a61014",
     "externalId": "87334004",
     "source": "ingresso",
@@ -31899,6 +32699,28 @@
     ],
     "price": 57,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87949601&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-2ba0db79a6bbf4f915422dda48085f3f",
+    "externalId": "87954671",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-26T22:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954671&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -32078,6 +32900,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-48adff2253b9604c21361af72e3000a1",
+    "externalId": "87954670",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-26T23:40:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954670&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-4ae678d6470c88b553e5937f60dd53a5",
     "externalId": "87883973",
     "source": "ingresso",
@@ -32160,6 +33004,28 @@
     ],
     "price": 104.87,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87333953&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-db6c3ea49050a04b2615dfd964128782",
+    "externalId": "87954649",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-27T01:05:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954649&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -32257,6 +33123,28 @@
     ],
     "price": 116.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87333961&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-3f77f5f35a341720b7e28e5f50d3cf6c",
+    "externalId": "87954647",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-27T15:50:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954647&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -32439,6 +33327,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-93224e0f3dedb2d8a074cd6502692b9f",
+    "externalId": "87954653",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-27T17:30:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954653&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-79c83ca874645755464e783ec724bb4f",
     "externalId": "87334001",
     "source": "ingresso",
@@ -32500,6 +33410,28 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334059&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-471690edaae8d25760f5d4edf2ae7994",
+    "externalId": "87954665",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-27T18:55:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954665&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -32682,6 +33614,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-ab4f21249f53f631c9f30f517a5aba56",
+    "externalId": "87954648",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-27T20:35:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954648&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-3222a5253d219b076dcf7ef085057761",
     "externalId": "87334018",
     "source": "ingresso",
@@ -32774,6 +33728,28 @@
     ],
     "price": 57,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87949685&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-c5156541b21ab84b8ea05fb44bbc3a67",
+    "externalId": "87954677",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-27T22:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954677&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -32931,6 +33907,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-2847fe87db22277fe4c6ad954c42ddd6",
+    "externalId": "87954660",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-27T23:40:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954660&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-8293c8a549d5126172c5ec43580d6f53",
     "externalId": "87949693",
     "source": "ingresso",
@@ -33066,6 +34064,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-ed312715894daf4cfbc915c12f859c2a",
+    "externalId": "87954646",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-28T01:05:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954646&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-3b44932949c7be8d27af5d300c58be33",
     "externalId": "87334047",
     "source": "ingresso",
@@ -33153,6 +34173,28 @@
     ],
     "price": 47.88,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334068&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-694b82cbffdb1d053208663ac741329b",
+    "externalId": "87954662",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-28T15:50:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954662&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -33314,6 +34356,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-f07a7703e088bb50e6c1a41278740b48",
+    "externalId": "87954661",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-28T17:30:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954661&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-6ec82d8c281f0cb82a8662dedff2fdb9",
     "externalId": "87883993",
     "source": "ingresso",
@@ -33401,6 +34465,28 @@
     ],
     "price": 44.46,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87949664&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-d48b058ab870b999ce05fc80864ab539",
+    "externalId": "87954678",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-28T18:55:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954678&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -33535,6 +34621,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-c9e6ddbc209bcba7cf5b5b3b7f076fe4",
+    "externalId": "87954645",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-28T20:35:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954645&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-dbe574f024d668e77cd659c4999311ba",
     "externalId": "87949643",
     "source": "ingresso",
@@ -33623,6 +34731,28 @@
     ],
     "price": 79.79,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334069&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-1e5544bc10e3212f4d420a2652fd6b8c",
+    "externalId": "87954654",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-28T22:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954654&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -33849,6 +34979,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-8d688b91e0e706c9b8614d87d1135d11",
+    "externalId": "87954652",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-28T23:40:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954652&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-91f6ae40d8daa8591c192ee66e48a062",
     "externalId": "87883933",
     "source": "ingresso",
@@ -33936,6 +35088,28 @@
     ],
     "price": 44.46,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87949631&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-5994f70b1e12cbc8c7db00169577752b",
+    "externalId": "87954655",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-29T01:05:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954655&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -34054,6 +35228,28 @@
     ],
     "price": 47.88,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334088&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-e556ba6ec7ab3e008f3c5f031c09ab98",
+    "externalId": "87954840",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-29T15:50:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954840&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -34228,6 +35424,28 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334105&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-54de3e61e8f49a577ad98f014e9e8a53",
+    "externalId": "87954787",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-29T18:55:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954787&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -34410,6 +35628,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-84699f02b6fdda8d06ab0d55fa689081",
+    "externalId": "87954822",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-29T20:35:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954822&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-76cd199ffa817cd800b1093d495d3831",
     "externalId": "87883906",
     "source": "ingresso",
@@ -34454,6 +35694,28 @@
     ],
     "price": 79.79,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334031&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-b5577060674f11f81d000779cd387863",
+    "externalId": "87954795",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-29T22:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954795&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -34680,6 +35942,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-c4ee4c5c35ee513f983f2268d16dc7d0",
+    "externalId": "87954744",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-29T23:40:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954744&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-ca6ba7fa86f9e01919dad4911705ccf8",
     "externalId": "87883830",
     "source": "ingresso",
@@ -34719,6 +36003,28 @@
     ],
     "price": 71.81,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334073&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-6fe5381386b1895a4beba24bad3ade56",
+    "externalId": "87954743",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-30T01:05:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954743&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -34842,6 +36148,28 @@
     ],
     "price": 44.46,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87949625&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-d5e28054041d58bf1cfc545e11827b2b",
+    "externalId": "87954656",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-30T15:50:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954656&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -34976,6 +36304,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-4f9d65a78e4633f645f0c31bd603546c",
+    "externalId": "87954657",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-30T17:30:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954657&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-a8def30aac94fd1323c6789fdafd3e78",
     "externalId": "87949700",
     "source": "ingresso",
@@ -35085,6 +36435,28 @@
     ],
     "price": 44.46,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87949630&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-92b68fb8445965f4aebdf11746fb68cd",
+    "externalId": "87954663",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-30T18:55:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954663&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -35219,6 +36591,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-09aa2c95986202d15b0620b63850347e",
+    "externalId": "87954676",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-30T20:35:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954676&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-f5a11e8b8b36aa9357a7d0ccfbc4f8f8",
     "externalId": "87949689",
     "source": "ingresso",
@@ -35307,6 +36701,28 @@
     ],
     "price": 88.91,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334052&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-07bc70b2a21d799bcd815071f0ccca9d",
+    "externalId": "87954672",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-30T22:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954672&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -35533,6 +36949,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-c0891d3e49ee4377551415c3d4c0ecaa",
+    "externalId": "87954659",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-30T23:40:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954659&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-7bf5d4255b871639805aa731edc355cb",
     "externalId": "87883998",
     "source": "ingresso",
@@ -35620,6 +37058,28 @@
     ],
     "price": 44.46,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87949677&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-61bc8bb060ed94caac605bb41147d956",
+    "externalId": "87954650",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 5",
+    "startsAt": "2026-12-31T01:05:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954650&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
