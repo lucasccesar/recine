@@ -1,3 +1,4 @@
+import { readJson, request, RequestFailure, type ReportRequest } from './http.ts';
 import { latestSlot, type Slot } from './schedule.ts';
 
 const origin = 'https://recine.pages.dev';
@@ -31,22 +32,32 @@ export function collected(data: Programming | undefined, slot: Slot, now: number
     .every(timestamp => timestamp >= slot.time && timestamp <= now);
 }
 
-export async function readPublished(fetcher = fetch): Promise<Programming> {
-  const request = (path: string) => fetcher(origin + path, {
-    cache: 'no-store', redirect: 'error', signal: AbortSignal.timeout(3_000),
-  });
-  for (let attempt = 0; attempt < 2; attempt++) {
-    const pointer = await request('/data/real/current.json');
-    if (!pointer.ok) throw new Error('Ponteiro do Pages: HTTP ' + pointer.status);
-    const body: unknown = await pointer.json();
-    if (!object(body) || typeof body['snapshot'] !== 'string' || !uuid.test(body['snapshot'])) {
-      throw new Error('Ponteiro publicado inválido');
-    }
-    const update = await request('/data/real/' + body['snapshot'] + '/atualizacao.json');
-    if (update.ok) return programming(await update.json());
-    if (update.status !== 404 || attempt === 1) throw new Error('Metadados do Pages: HTTP ' + update.status);
+export async function readPublished(fetcher = fetch, report?: ReportRequest): Promise<Programming> {
+  const options = { service: 'pages' as const, timeout: 15_000, fetcher, report, init: { cache: 'no-store' as const } };
+  const readEdition = async () => {
+    const snapshot = await request(origin + '/data/real/current.json', options, async response => {
+      const body = await readJson(response);
+      if (!object(body) || typeof body['snapshot'] !== 'string' || !uuid.test(body['snapshot'])) {
+        throw new RequestFailure('invalid_response', response.status);
+      }
+      return body['snapshot'];
+    });
+    return request(origin + '/data/real/' + snapshot + '/atualizacao.json', options, async response => {
+      const body = await readJson(response);
+      try {
+        return programming(body);
+      } catch {
+        throw new RequestFailure('invalid_response', response.status);
+      }
+    });
+  };
+  try {
+    return await readEdition();
+  } catch (error) {
+    // Uma publicação simultânea pode trocar o ponteiro antes da leitura do snapshot.
+    if (!(error instanceof RequestFailure) || error.status !== 404) throw error;
+    return readEdition();
   }
-  throw new Error('Edição publicada indisponível');
 }
 
 export function chooseWorkflowMode(slot: Slot, now: number, stored: Programming, published?: Programming) {

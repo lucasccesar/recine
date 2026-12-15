@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
 import { github } from './github.ts';
+import { RequestFailure, type RequestReport } from './http.ts';
 import { checkSlot, decideRecovery, runTitle, type Ledger, type Run } from './monitor.ts';
 import { chooseWorkflowMode, programming, readPublished } from './programming.ts';
 import { latestSlot, schedules, slotById } from './schedule.ts';
@@ -85,6 +86,22 @@ test('o dispatch oficial pede coleta com o horário e o índice da tentativa', a
   assert.equal(await client.dispatch(slot.id, 1), 11);
 });
 
+test('o histórico recupera de um timeout e de uma resposta temporária', async () => {
+  let calls = 0;
+  const events: RequestReport[] = [];
+  const client = github('ficticio', async (_input, init) => {
+    assert.equal(init?.method, 'GET');
+    calls++;
+    if (calls === 1) throw new DOMException('timeout', 'TimeoutError');
+    if (calls === 2) return new Response(null, { status: 503 });
+    return Response.json({ workflow_runs: [], total_count: 0 });
+  }, event => events.push(event));
+  assert.deepEqual(await client.history(slot.time), { runs: [], needsActiveCheck: false });
+  assert.equal(calls, 3);
+  assert.deepEqual(events.map(({ attempt, error, status }) => [attempt, error, status]),
+    [[1, 'timeout', undefined], [2, 'unavailable', 503], [3, undefined, 200]]);
+});
+
 test('execução antiga na fila é detectada mesmo quando não está no histórico recente', async () => {
   const client = github('ficticio', async input => {
     const status = new URL(String(input)).searchParams.get('status');
@@ -93,7 +110,7 @@ test('execução antiga na fila é detectada mesmo quando não está no históri
       created_at: '2026-12-13T13:17:00Z', updated_at: '2026-12-13T13:17:00Z',
     }] : [] });
   });
-  assert.deepEqual(await client.runs(), []);
+  assert.deepEqual((await client.history(slot.time)).runs, []);
   assert.equal(await client.hasActiveRun(), true);
 });
 
@@ -119,25 +136,21 @@ test('a leitura do Pages refaz o ponteiro se uma publicação trocar a edição'
 test('o Worker serializa dois disparos, reserva antes do POST e consulta apenas Pages e GitHub', async t => {
   t.mock.method(Date, 'now', () => tick);
   let saved: Ledger | undefined;
-  let lock = Promise.resolve();
   const state = {
     storage: {
       get: async <T>() => structuredClone(saved) as T | undefined,
       put: async <T>(_key: string, value: T) => { saved = structuredClone(value) as Ledger; },
     },
-    blockConcurrencyWhile: <T>(callback: () => Promise<T>) => {
-      const result = lock.then(callback);
-      lock = result.then(() => {}, () => {});
-      return result;
-    },
+    blockConcurrencyWhile: () => { throw new Error('As consultas de rede não devem bloquear o Durable Object'); },
   };
   let dispatches = 0;
   t.mock.method(globalThis, 'fetch', async (input: RequestInfo | URL, init?: RequestInit) => {
     const url = new URL(String(input));
-    if (url.hostname === 'recine.pages.dev') return new Response(null, { status: 503 });
+    if (url.hostname === 'recine.pages.dev') return publishedResponse(url);
     assert.equal(url.hostname, 'api.github.com');
     if (init?.method === 'POST') {
       assert.equal(saved?.attempts.length, 1);
+      assert.equal(saved?.attempts[0].state, 'uncertain');
       dispatches++;
       return Response.json({ workflow_run_id: 12 });
     }
@@ -151,5 +164,95 @@ test('o Worker serializa dois disparos, reserva antes do POST e consulta apenas 
   assert.deepEqual(results.map(response => response.status), [204, 204]);
   assert.equal(worker.fetch().status, 404);
   assert.equal(dispatches, 1);
-  assert.deepEqual(saved?.attempts, [{ time: tick, runId: 12 }]);
+  assert.deepEqual(saved?.attempts, [{ time: tick, runId: 12, state: 'accepted' }]);
+});
+
+function publishedResponse(url: URL) {
+  if (url.pathname.endsWith('/current.json')) {
+    return Response.json({ snapshot: 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa' });
+  }
+  const at = new Date(stale.attemptedAt).toISOString();
+  return Response.json({ mock: false, collection: { attemptedAt: at }, sources: {
+    ingresso: { status: 'ok', updatedAt: at }, velox: { status: 'ok', updatedAt: at },
+  } });
+}
+
+test('um POST incerto é consultado no histórico antes de qualquer novo disparo, mesmo após reinício', async t => {
+  let now = tick;
+  t.mock.method(Date, 'now', () => now);
+  let saved: Ledger | undefined;
+  const state = { storage: {
+    get: async <T>() => structuredClone(saved) as T | undefined,
+    put: async <T>(_key: string, value: T) => { saved = structuredClone(value) as Ledger; },
+  } };
+  let dispatches = 0;
+  t.mock.method(globalThis, 'fetch', async (input: RequestInfo | URL, init?: RequestInit) => {
+    const url = new URL(String(input));
+    if (url.hostname === 'recine.pages.dev') return publishedResponse(url);
+    if (init?.method === 'POST') {
+      dispatches++;
+      throw new DOMException('timeout', 'TimeoutError');
+    }
+    return Response.json({ workflow_runs: now === tick ? [] : [{
+      id: 78, event: 'workflow_dispatch', status: 'in_progress', conclusion: null,
+      display_title: runTitle(slot.id, 1), created_at: new Date(tick).toISOString(),
+      updated_at: new Date(now).toISOString(),
+    }] });
+  });
+  const env = { GITHUB_ACTIONS_TOKEN: 'ficticio', WATCHDOG: {
+    idFromName: () => ({}), get: () => ({ fetch: async () => new Response(null, { status: 204 }) }),
+  } };
+  const request = () => new Request('https://watchdog.internal/?time=' + now, { method: 'POST' });
+  await new Watchdog(state, env).fetch(request());
+  assert.deepEqual(saved?.attempts, [{ time: tick, state: 'uncertain' }]);
+  now = date('14:45');
+  await new Watchdog(state, env).fetch(request());
+  assert.equal(dispatches, 1);
+  assert.deepEqual(saved?.attempts, [{ time: tick, state: 'accepted', runId: 78 }]);
+});
+
+test('o GitHub distingue credencial, permissão, limite e resposta inválida sem registrar o token', async () => {
+  for (const [status, headers, body, error] of [
+    [401, {}, null, 'authentication'],
+    [403, {}, null, 'permission'],
+    [403, { 'Retry-After': '120' }, null, 'rate_limit'],
+    [200, {}, 'malformado', 'invalid_response'],
+  ] as const) {
+    const events: RequestReport[] = [];
+    const client = github('credencial-ficticia', async () => new Response(body, { status, headers }),
+      event => events.push(event));
+    await assert.rejects(client.history(slot.time), (failure: unknown) => failure instanceof RequestFailure
+      && failure.kind === error && failure.status === status
+      && (error !== 'rate_limit' || (failure.retryAt ?? 0) > Date.now() + 100_000));
+    assert.equal(events.length, 1);
+    assert.equal(events[0].status, status);
+    assert.ok(!JSON.stringify(events).includes('credencial-ficticia'));
+  }
+});
+
+test('Retry-After longo é persistido e impede consultas antes do prazo após reiniciar', async t => {
+  let now = tick;
+  t.mock.method(Date, 'now', () => now);
+  let saved: Ledger | undefined;
+  const state = { storage: {
+    get: async <T>() => structuredClone(saved) as T | undefined,
+    put: async <T>(_key: string, value: T) => { saved = structuredClone(value) as Ledger; },
+  } };
+  let calls = 0;
+  t.mock.method(globalThis, 'fetch', async (input: RequestInfo | URL) => {
+    const url = new URL(String(input));
+    if (url.hostname === 'recine.pages.dev') return publishedResponse(url);
+    calls++;
+    return new Response(null, { status: 429, headers: { 'Retry-After': '1800' } });
+  });
+  const env = { GITHUB_ACTIONS_TOKEN: 'ficticio', WATCHDOG: {
+    idFromName: () => ({}), get: () => ({ fetch: async () => new Response(null, { status: 204 }) }),
+  } };
+  const request = () => new Request('https://watchdog.internal/?time=' + now, { method: 'POST' });
+  await new Watchdog(state, env).fetch(request());
+  assert.equal(saved?.retryAt, date('14:15'));
+  now = date('14:00');
+  await new Watchdog(state, env).fetch(request());
+  assert.equal(calls, 1);
+  assert.equal(saved?.attempts.length, 0);
 });

@@ -14,6 +14,7 @@ export interface Run {
 export interface Attempt {
   time: number;
   runId?: number;
+  state?: 'uncertain' | 'accepted' | 'rejected' | 'not_found';
 }
 
 export interface Ledger {
@@ -22,6 +23,7 @@ export interface Ledger {
   lastTick?: number;
   notified?: boolean;
   errors?: number;
+  retryAt?: number;
 }
 
 export const runTitle = (slot: string, attempt: number) => 'Recine watchdog ' + slot + ' / ' + attempt;
