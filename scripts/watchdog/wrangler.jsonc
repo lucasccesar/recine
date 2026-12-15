@@ -1,0 +1,15 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "recine-watchdog",
+  "main": "worker.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "send_metrics": false,
+  "triggers": { "crons": ["*/15 * * * *"] },
+  "observability": { "enabled": true },
+  "durable_objects": {
+    "bindings": [{ "name": "WATCHDOG", "class_name": "Watchdog" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Watchdog"] }]
+}

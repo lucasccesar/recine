@@ -73,15 +73,44 @@ As sessões estão em `placeEventsDetailData`, em `event → rooms → schedules
 
 | Dia | Horários no Recife |
 | --- | --- |
-| Segunda | 10h |
-| Terça | 10h, 18h |
-| Quarta | 10h, 14h, 18h |
-| Quinta | 8h, 12h, 18h |
-| Sexta, sábado e domingo | 10h |
+| Segunda | 10:17 |
+| Terça | 10:17 e 18:17 |
+| Quarta | 10:17, 14:17 e 18:17 |
+| Quinta | 08:17, 12:17 e 18:17 |
+| Sexta, sábado e domingo | 10:17 |
 
-As 12 coletas semanais usam cron em UTC, três horas à frente de `America/Recife`. Altere os quatro grupos de `schedule` em [.github/workflows/pages.yml](.github/workflows/pages.yml) para mudar os horários. O GitHub pode atrasar a execução de um horário programado. A opção manual **coletar** executa `npm run coleta`. Um push em `main` valida, compila e publica a edição já persistida. Pull requests executam testes e build com acesso de leitura.
+As 12 coletas semanais usam cron em UTC, três horas à frente de `America/Recife`. Para mudar os horários, atualize os grupos em [.github/workflows/pages.yml](.github/workflows/pages.yml), a tabela em [scripts/watchdog/schedule.ts](scripts/watchdog/schedule.ts) e o teste de agendamento. A opção manual **coletar** executa `npm run coleta`. Um push em `main` valida, compila e publica a edição já persistida. Pull requests executam testes e build com acesso de leitura.
 
-A fila serializa a leitura, a coleta, a gravação e a publicação. O job de persistência recebe apenas os arquivos do estado e faz um commit sem forçar a atualização da branch. O job de deploy recebe o artefato estático da edição validada e usa `wrangler pages deploy` para o projeto `recine`, na branch de produção `main`. O resumo informa as contagens, o status de cada fonte, os erros e o resultado da publicação.
+A fila serializa a leitura, a coleta, a gravação e a publicação. O job de persistência recebe o estado validado e faz um commit antes do build e do upload. O job de deploy restaura o commit exato do estado, compila e usa `wrangler pages deploy` para o projeto `recine`, na branch de produção `main`. O resumo informa as contagens, o status de cada fonte, o modo adotado, os erros e o resultado da publicação.
+
+### Monitor e recuperação automática
+
+O Worker `recine-watchdog` tem um Cron Trigger a cada 15 minutos. Com os horários em `:17`, a primeira verificação é em `:45`. Ele consulta o ponteiro e os metadados do Pages, além do histórico do workflow em `main`. A coleta é considerada concluída quando o catálogo publicado registra uma tentativa do horário e as duas fontes estão `ok` com atualizações a partir desse horário. O Worker usa apenas o Pages, a API do GitHub e o webhook opcional de alertas.
+
+O horário tem um ID UTC em ISO 8601. A recuperação usa `workflow_dispatch` com **coletar** habilitado, o horário e um índice de tentativa. O Durable Object do Worker mantém um único registro com as tentativas do horário mais recente e reserva uma tentativa antes de enviá-la ao GitHub. Isso permite serializar verificações simultâneas e manter o limite de três tentativas mesmo se a resposta do GitHub se perder. O histórico dos disparos permanece nos títulos das execuções do Actions. Execuções em andamento ou na fila adiam o disparo. Após uma tentativa ou uma execução recente, o monitor espera pelo menos 45 minutos antes de tentar novamente. A janela de recuperação anterior termina quando chega o próximo horário programado.
+
+Dentro da fila do Actions, o agendamento e a recuperação verificam novamente o Pages e a edição restaurada de `recine-data`. Se as duas fontes já estiverem atualizadas no site, a execução termina no modo `skip`. Se o estado persistido tiver a coleta completa e o site ainda estiver atrasado, o modo `deploy` recompila e republica a mesma edição. O modo `collect` executa os coletores existentes quando a atualização está incompleta. Os controles de taxa e as regras de recuperação por fornecedor continuam no coletor. A execução manual continua disponível com as opções de coletar ou apenas publicar, deixando **horário** e **tentativa** vazios.
+
+Os eventos `watchdog_alert` ficam nos Workers Logs quando as tentativas se esgotam, uma execução antiga continua bloqueando a recuperação depois de duas horas, ou o monitor falha consecutivamente ao consultar o GitHub ou disparar o workflow. Para receber esses alertas em outro canal, configure o secret opcional `ALERT_WEBHOOK_URL` com um destino HTTPS que aceite `POST` JSON com a propriedade `text`. Falhas de entrega aparecem como `notification_failed` e são tentadas novamente enquanto o horário ainda está em acompanhamento.
+
+#### Ativação
+
+1. Publique o workflow atualizado em `main` e confira que **Atualizar e publicar Recine** está ativo em GitHub Actions.
+2. No GitHub, crie um **fine-grained personal access token** limitado ao repositório `lucasccesar/recine` e conceda **Actions: Read and write**. Defina uma validade e renove o token antes do vencimento. [Permissões para o dispatch](https://docs.github.com/en/rest/actions/workflows#create-a-workflow-dispatch-event)
+3. Entre na conta Cloudflare com o Wrangler. Implante o Worker separado e grave o token somente no secret do Worker. Até o secret estar configurado, o monitor registra a falta da credencial e não dispara coletas. O Cron Trigger pode levar alguns minutos para se propagar. [Cron Triggers](https://developers.cloudflare.com/workers/configuration/cron-triggers/)
+
+```sh
+npx wrangler deploy --config scripts/watchdog/wrangler.jsonc
+npx wrangler secret put GITHUB_ACTIONS_TOKEN --config scripts/watchdog/wrangler.jsonc
+# Opcional
+npx wrangler secret put ALERT_WEBHOOK_URL --config scripts/watchdog/wrangler.jsonc
+```
+
+4. Confira o Cron Trigger e os logs no painel do Worker ou com `npx wrangler tail --config scripts/watchdog/wrangler.jsonc`. Procure `collection_verified` após uma execução normal ou `recovery_dispatched` quando houver recuperação. Para suspender a recuperação, retire o Cron Trigger da configuração e publique a configuração atualizada do Worker.
+
+O monitor requer um Cron Trigger e faz 96 verificações diárias. Usa um Durable Object com armazenamento SQLite incluído no Workers Free, com um registro pequeno e sem serviço de banco de dados separado. O plano inclui 5 GB de armazenamento SQLite na conta e limites diários de operações. Workers Logs tem retenção de três dias no plano gratuito. Dispatches de recuperação consomem a mesma franquia do GitHub Actions que a coleta normal. [Limites do Workers](https://developers.cloudflare.com/workers/platform/limits/) · [Preços e franquias](https://developers.cloudflare.com/workers/platform/pricing/)
+
+Para validar localmente, execute `npm run test:coleta` e `npx wrangler deploy --dry-run --config scripts/watchdog/wrangler.jsonc --outdir dist/recine-watchdog`. Os testes simulam as chamadas externas e o armazenamento do Worker.
 
 ### Estado e recuperação
 

@@ -2,6 +2,8 @@
 /dist
 /.angular
 /.wrangler
+/scripts/watchdog/.wrangler/
+/scripts/watchdog/dist/
 /coverage
 *.local
 *.log

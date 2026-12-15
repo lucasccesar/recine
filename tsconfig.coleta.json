@@ -7,5 +7,5 @@
     "types": ["node"],
     "target": "ES2024"
   },
-  "include": ["scripts/coleta/**/*.ts", "scripts/pages/**/*.ts"]
+  "include": ["scripts/coleta/**/*.ts", "scripts/pages/**/*.ts", "scripts/watchdog/**/*.ts"]
 }
