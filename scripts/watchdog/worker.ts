@@ -166,7 +166,7 @@ export class Watchdog {
         const url = new URL(this.env.ALERT_WEBHOOK_URL);
         if (url.protocol !== 'https:' || url.username || url.password) throw new Error('Webhook inválido');
         const response = await fetch(url, {
-          method: 'POST', headers: { 'Content-Type': 'application/json' }, redirect: 'error',
+          method: 'POST', headers: { 'Content-Type': 'application/json' }, redirect: 'manual',
           body: JSON.stringify({ text: 'Recine: falha no horário ' + ledger.slot + ' (' + reason + '). '
             + attempts + ' tentativa(s). https://github.com/lucasccesar/recine/actions/workflows/pages.yml' }),
           signal: AbortSignal.timeout(4_000),

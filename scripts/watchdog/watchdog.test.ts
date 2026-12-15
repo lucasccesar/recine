@@ -230,6 +230,15 @@ test('o GitHub distingue credencial, permissão, limite e resposta inválida sem
   }
 });
 
+test('as consultas autenticadas não seguem redirecionamentos no runtime dos Workers', async () => {
+  const client = github('ficticio', async (_input, init) => {
+    assert.equal(init?.redirect, 'manual');
+    return new Response(null, { status: 302, headers: { Location: 'https://example.invalid/' } });
+  });
+  await assert.rejects(client.history(slot.time), (failure: unknown) => failure instanceof RequestFailure
+    && failure.kind === 'http' && failure.status === 302);
+});
+
 test('Retry-After longo é persistido e impede consultas antes do prazo após reiniciar', async t => {
   let now = tick;
   t.mock.method(Date, 'now', () => now);

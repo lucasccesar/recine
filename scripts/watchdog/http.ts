@@ -82,7 +82,8 @@ export async function request<T>(url: string, options: RequestOptions, decode: (
     let status: number | undefined;
     let failure: RequestFailure | undefined;
     try {
-      const response = await fetcher(url, { ...init, method, redirect: 'error', signal });
+      // O modo manual funciona no runtime do Worker e nunca encaminha o token a outro destino.
+      const response = await fetcher(url, { ...init, method, redirect: 'manual', signal });
       status = response.status;
       if (!response.ok) throw await httpFailure(response, service);
       return await decode(response);
