@@ -59,26 +59,6 @@
     ]
   },
   {
-    "id": "filme-ingresso-43ba264a331901437d9d3788cb4e3f17",
-    "title": "One Piece: Aventura Em Dobro",
-    "originalTitle": "One Piece: Double Adventure",
-    "durationMinutes": 125,
-    "classification": "14",
-    "releaseYear": 2001,
-    "genres": [
-      "Animação",
-      "Aventura"
-    ],
-    "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/one-piece-aventura-em-dobro/9590dad9-00eb-4fa9-bfe9-ac4e09f8b15e.webp",
-    "backdrop": "https://ingresso-a.akamaihd.net/prd/img/movie/one-piece-aventura-em-dobro/6d7d208a-0924-4eb4-8439-29c948704154.webp",
-    "trailerUrl": "https://www.youtube.com/watch?v=dIiWNUgijXU",
-    "externalIds": {
-      "ingresso": "34531"
-    },
-    "providerPosterUrl": "https://ingresso-a.akamaihd.net/prd/img/movie/one-piece-aventura-em-dobro/9590dad9-00eb-4fa9-bfe9-ac4e09f8b15e.webp",
-    "specialScreening": "compilation"
-  },
-  {
     "id": "filme-ingresso-55948c6096be1b350671c53490b1a8a6",
     "title": "Behemoth! Uma Vida Composta Em Peças",
     "originalTitle": "Behemoth!",
@@ -3660,13 +3640,14 @@
     "synopsis": "Zenóbia, líder de uma casa espiritual nas zonas umbralinas, enfrenta os abismos mais sombrios para resgatar espíritos arrependidos e salvar Domênico, sua alma gêmea perdida nas trevas. Entre batalhas espirituais e perdão extremo, ela arrisca tudo por um amor que acredita ser eterno.",
     "originalReleaseYear": 2027,
     "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/hTFSwqzsLRM0NQemJKShVZX6oFU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/afDsFDpS9ApGQICId5DN5TGMZn3.jpg",
+    "backdrop": "https://ingresso-a.akamaihd.net/prd/img/movie/nosso-lar-3-vida-eterna/ab2735f9-de2a-4b95-84ce-dfff9b912c28.webp",
     "voteCount": 0,
     "productionCountries": [
       "BR"
     ],
     "isNational": true,
-    "tmdbVideos": []
+    "tmdbVideos": [],
+    "durationMinutes": 94
   },
   {
     "id": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e",
@@ -4843,7 +4824,7 @@
     "genres": [
       "Documentario"
     ],
-    "releaseDate": "2026-10-29",
+    "releaseDate": "2027-01-07",
     "externalIds": {
       "velox": "94214"
     },
@@ -4858,7 +4839,8 @@
       "BR"
     ],
     "isNational": true,
-    "tmdbVideos": []
+    "tmdbVideos": [],
+    "trailerUrl": "https://www.youtube.com/embed/ERL4_2INFas?enablejsapi=1"
   },
   {
     "id": "filme-velox-176150e6a9fcfa2088598d068ee775ea",
@@ -4991,9 +4973,9 @@
   },
   {
     "id": "filme-velox-28a2218d5c7a348eed15469243659376",
-    "title": "A bola preta",
+    "title": "A Bola Preta",
     "originalTitle": "La bola negra",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/a-bola-preta_100108_evento.webp?26124227",
+    "poster": "https://img.veloxtickets.com/content/titulos/evento/a-bola-preta_100108_evento.webp?26125428",
     "durationMinutes": 155,
     "classification": "18",
     "genres": [
@@ -5003,7 +4985,7 @@
     "externalIds": {
       "velox": "100108"
     },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/a-bola-preta_100108_evento.webp?26124227",
+    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/a-bola-preta_100108_evento.webp?26125428",
     "tmdbId": 1422041,
     "imdbId": "tt35511966",
     "tmdbOriginalTitle": "La bola negra",
@@ -5012,7 +4994,7 @@
     "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/kTI5tOaiirNjusWIagVhIeiXuw3.jpg",
     "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
-    "trailerUrl": "https://www.youtube.com/watch?v=lBVxKt0gKDY",
+    "trailerUrl": "https://www.youtube.com/embed/BntnkIlNXSk?enablejsapi=1",
     "score": 7.8,
     "voteCount": 332,
     "productionCountries": [
@@ -5441,7 +5423,7 @@
     "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
     "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-    "trailerUrl": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
+    "trailerUrl": "https://www.youtube.com/embed/TjLcJfUpCQQ?enablejsapi=1",
     "score": 6.976,
     "voteCount": 84,
     "productionCountries": [
@@ -5810,17 +5792,18 @@
     "id": "filme-velox-6c051b3f3eaab60ab19b74dbb0774b42",
     "title": "O Sentido da Vida",
     "originalTitle": "Soudain",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/o-sentido-da-vida_97108_evento.webp?26102445",
+    "poster": "https://img.veloxtickets.com/content/titulos/evento/o-sentido-da-vida_97108_evento.webp?26122032",
     "durationMinutes": 195,
-    "classification": "10",
+    "classification": "14",
     "genres": [
-      "Genérico"
+      "Genérico",
+      "Drama"
     ],
-    "releaseDate": "2026-10-30",
+    "releaseDate": "2027-01-21",
     "externalIds": {
       "velox": "97108"
     },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/o-sentido-da-vida_97108_evento.webp?26102445",
+    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/o-sentido-da-vida_97108_evento.webp?26122032",
     "tmdbId": 1476614,
     "imdbId": "tt36834996",
     "tmdbOriginalTitle": "急に具合が悪くなる",
@@ -5828,7 +5811,7 @@
     "originalReleaseYear": 2026,
     "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/fQ9Ihr6RYRYHpMq4ybA83URwAtN.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
-    "trailerUrl": "https://www.youtube.com/watch?v=2AxtdPvDojA",
+    "trailerUrl": "https://www.youtube.com/embed/uZLQCUUSBKY?enablejsapi=1",
     "score": 7.792,
     "voteCount": 101,
     "productionCountries": [
@@ -6329,6 +6312,7 @@
         "language": "en",
         "publishedAt": "2026-09-29T10:36:10.000Z"
       }
-    ]
+    ],
+    "trailerUrl": "https://www.youtube.com/embed/rxIVGLrbYl8?enablejsapi=1"
   }
 ]

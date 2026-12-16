@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:46:14.150Z",
+  "updatedAt": "2026-12-16T21:46:42.448Z",
   "coverage": {
     "start": "2026-12-16",
     "end": "2027-01-27"
@@ -7,11 +7,11 @@
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-16T17:46:14.150Z"
+      "updatedAt": "2026-12-16T21:46:42.448Z"
     },
     "velox": {
       "status": "ok",
-      "updatedAt": "2026-12-16T17:46:14.150Z"
+      "updatedAt": "2026-12-16T21:46:42.448Z"
     }
   },
   "mock": false,
@@ -41,7 +41,7 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-16T17:46:14.150Z",
+    "attemptedAt": "2026-12-16T21:46:42.448Z",
     "requests": {
       "ingresso": {
         "programming": 6
@@ -79,7 +79,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 299
+          "sessions": 499
         },
         {
           "target": "uci-shopping-recife",
@@ -92,7 +92,13 @@
             "2026-12-21",
             "2026-12-22",
             "2026-12-23",
+            "2026-12-24",
+            "2026-12-25",
+            "2026-12-26",
+            "2026-12-27",
+            "2026-12-28",
             "2026-12-29",
+            "2026-12-30",
             "2027-01-20",
             "2027-01-21",
             "2027-01-22",
@@ -103,7 +109,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 267
+          "sessions": 292
         },
         {
           "target": "uci-recife-de-lux",
@@ -116,10 +122,12 @@
             "2026-12-21",
             "2026-12-22",
             "2026-12-23",
+            "2026-12-24",
+            "2026-12-25",
             "2026-12-29"
           ],
           "status": "ok",
-          "sessions": 102
+          "sessions": 104
         },
         {
           "target": "uci-tacaruna",
@@ -149,7 +157,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 276
+          "sessions": 266
         },
         {
           "target": "uci-plaza",
@@ -179,7 +187,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 179
+          "sessions": 173
         },
         {
           "target": "kinoplex-boa-vista",
@@ -208,7 +216,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 252
+          "sessions": 245
         }
       ],
       "velox": [
@@ -398,19 +406,10 @@
     "ambiguous": 0,
     "unmatched": 0,
     "unchecked": 0,
-    "special": 1,
-    "cached": 43,
+    "special": 0,
+    "cached": 42,
     "filled": {},
     "errors": [],
-    "review": [
-      {
-        "movieId": "filme-ingresso-43ba264a331901437d9d3788cb4e3f17",
-        "title": "One Piece: Aventura Em Dobro",
-        "status": "special",
-        "candidates": [],
-        "evidence": [],
-        "reason": "Sessão especial com dois filmes e dois curtas. A identificação individual não se aplica ao pacote."
-      }
-    ]
+    "review": []
   }
 }
