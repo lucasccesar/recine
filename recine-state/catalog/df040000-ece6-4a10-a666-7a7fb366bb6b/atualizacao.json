@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:46:12.230Z",
+  "updatedAt": "2026-12-17T21:46:30.422Z",
   "coverage": {
     "start": "2026-12-17",
     "end": "2027-01-27"
@@ -7,11 +7,11 @@
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-17T15:46:12.230Z"
+      "updatedAt": "2026-12-17T21:46:30.422Z"
     },
     "velox": {
       "status": "ok",
-      "updatedAt": "2026-12-17T15:46:12.230Z"
+      "updatedAt": "2026-12-17T21:46:30.422Z"
     }
   },
   "mock": false,
@@ -40,13 +40,13 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-17T15:46:12.230Z",
+    "attemptedAt": "2026-12-17T21:46:30.422Z",
     "requests": {
       "ingresso": {
         "programming": 6
       },
       "velox": {
-        "programming": 11
+        "programming": 18
       }
     },
     "scopes": {
@@ -77,7 +77,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 467
+          "sessions": 444
         },
         {
           "target": "uci-shopping-recife",
@@ -106,7 +106,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 276
+          "sessions": 222
         },
         {
           "target": "uci-recife-de-lux",
@@ -123,7 +123,7 @@
             "2026-12-29"
           ],
           "status": "ok",
-          "sessions": 99
+          "sessions": 91
         },
         {
           "target": "uci-tacaruna",
@@ -152,7 +152,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 254
+          "sessions": 241
         },
         {
           "target": "uci-plaza",
@@ -181,7 +181,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 169
+          "sessions": 168
         },
         {
           "target": "kinoplex-boa-vista",
@@ -209,7 +209,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 237
+          "sessions": 226
         }
       ],
       "velox": [
@@ -262,7 +262,14 @@
             "2026-12-20",
             "2026-12-21",
             "2026-12-22",
-            "2026-12-23"
+            "2026-12-23",
+            "2026-12-24",
+            "2026-12-25",
+            "2026-12-26",
+            "2026-12-27",
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30"
           ],
           "status": "ok",
           "sessions": 13
@@ -320,6 +327,69 @@
           ],
           "status": "ok",
           "sessions": 13
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-24",
+          "dates": [
+            "2026-12-24"
+          ],
+          "status": "ok",
+          "sessions": 2
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-25",
+          "dates": [
+            "2026-12-25"
+          ],
+          "status": "ok",
+          "sessions": 3
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-26",
+          "dates": [
+            "2026-12-26"
+          ],
+          "status": "ok",
+          "sessions": 3
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-27",
+          "dates": [
+            "2026-12-27"
+          ],
+          "status": "ok",
+          "sessions": 3
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-28",
+          "dates": [
+            "2026-12-28"
+          ],
+          "status": "ok",
+          "sessions": 3
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-29",
+          "dates": [
+            "2026-12-29"
+          ],
+          "status": "ok",
+          "sessions": 3
+        },
+        {
+          "target": "RSV",
+          "date": "2026-12-30",
+          "dates": [
+            "2026-12-30"
+          ],
+          "status": "ok",
+          "sessions": 3
         }
       ]
     },
