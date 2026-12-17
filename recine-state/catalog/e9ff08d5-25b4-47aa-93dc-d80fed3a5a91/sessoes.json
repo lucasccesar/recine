@@ -1,484 +1,5 @@
 [
   {
-    "id": "ingresso-72eadee4f53d14115d7ba5db7cedb9df",
-    "externalId": "87168780",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 12",
-    "startsAt": "2026-12-17T13:15:00.000Z",
-    "language": "dublado",
-    "format": "XD",
-    "formats": [
-      "3D",
-      "XD",
-      "Infinity Vision"
-    ],
-    "attributes": [
-      "3D",
-      "XD",
-      "D-Box",
-      "Infinity Vision",
-      "Dublado",
-      "D-BOX",
-      "INFINITY VISION",
-      "DUB"
-    ],
-    "price": 124.25,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87168780&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-8cf05219127087d35e341604896bd083",
-    "externalId": "87970476",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 4",
-    "startsAt": "2026-12-17T13:15:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 57,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970476&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
-  },
-  {
-    "id": "ingresso-44f3938f0f22bd87aa68ce2e39c343af",
-    "externalId": "87970565",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 9",
-    "startsAt": "2026-12-17T13:20:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 43.32,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970565&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=shrek-25-aniversario",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-770f10f8445a5eb8819b498aa9e37246"
-  },
-  {
-    "id": "ingresso-e8dee49529c7503f52c2a291205f6f7d",
-    "externalId": "87970552",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-17T13:25:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 57,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970552&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
-  },
-  {
-    "id": "ingresso-40d326b2cdf4dcf6d6e9a1ce452c61a1",
-    "externalId": "87970530",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-17T13:30:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 58.13,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970530&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-d7f5fd37b72d74116e4fb9e85e650ef6",
-    "externalId": "87879190",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 8",
-    "startsAt": "2026-12-17T13:40:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 58.13,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87879190&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-0f7ad092ce496072384937720e597cc9",
-    "externalId": "87970528",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 6",
-    "startsAt": "2026-12-17T14:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 58.13,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970528&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-617ba518fec36b32313b86e72e9485e9",
-    "externalId": "87970429",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 10",
-    "startsAt": "2026-12-17T14:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 57,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970429&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
-  },
-  {
-    "id": "ingresso-23ae28f768227e5e8e3f2ee36fd7cbc5",
-    "externalId": "87970529",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 5",
-    "startsAt": "2026-12-17T14:15:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 58.13,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970529&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-ef92bf0173ec2c14059b9294897b8e52",
-    "externalId": "87242541",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Bradesco Prime 2",
-    "startsAt": "2026-12-17T14:30:00.000Z",
-    "language": "legendado",
-    "format": "VIP",
-    "formats": [
-      "VIP",
-      "3D"
-    ],
-    "attributes": [
-      "Vip",
-      "3D",
-      "Legendado",
-      "VIP",
-      "LEG"
-    ],
-    "price": 116.27,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242541&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-20419f5105d1b15a2a597daf312d49c5",
-    "externalId": "87970582",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Bradesco Prime 1",
-    "startsAt": "2026-12-17T14:50:00.000Z",
-    "language": "legendado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Legendado",
-      "VIP",
-      "LEG"
-    ],
-    "price": 104.87,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970582&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-34023aa0a8fc072f936d9b0f4aaef8f0",
-    "externalId": "87879394",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 11",
-    "startsAt": "2026-12-17T15:00:00.000Z",
-    "language": "legendado",
-    "format": "3D",
-    "attributes": [
-      "3D",
-      "Legendado",
-      "LEG"
-    ],
-    "price": 69.53,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87879394&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-fc0f294c87423c905574b759f52873b4",
-    "externalId": "87883397",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 1",
-    "startsAt": "2026-12-17T15:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 36.48,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87883397&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-09a4d1ee714ca4e3938a462aec238040",
-    "externalId": "87169908",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 10",
-    "startsAt": "2026-12-17T15:15:00.000Z",
-    "language": "dublado",
-    "format": "XPLUS",
-    "formats": [
-      "3D",
-      "XPLUS"
-    ],
-    "attributes": [
-      "3D",
-      "XPLUS",
-      "Dublado",
-      "DUB"
-    ],
-    "price": 59.27,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87169908&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-51f6af596528808d4bb7e2be46a570f1",
-    "externalId": "87245772",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 5",
-    "startsAt": "2026-12-17T15:15:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87245772&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-9cfa439c8456421960fdabcf497fbf33",
-    "externalId": "87336586",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 8",
-    "startsAt": "2026-12-17T15:15:00.000Z",
-    "language": "dublado",
-    "format": "Infinity Vision",
-    "attributes": [
-      "Infinity Vision",
-      "Dublado",
-      "INFINITY VISION",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87336586&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-851cd36b6316a4109f13714b117f508f",
-    "externalId": "87950474",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 6",
-    "startsAt": "2026-12-17T15:20:00.000Z",
-    "language": "nacional",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Nacional",
-      "2D",
-      "NAC"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950474&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=verao-da-lata",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-a483f59657dba798e43c98b112287756"
-  },
-  {
-    "id": "ingresso-ce727c8363c0020d2ffc429a2390b607",
-    "externalId": "87960614",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 1",
-    "startsAt": "2026-12-17T15:20:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87960614&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
-  },
-  {
-    "id": "ingresso-408c0b8a5e70570ef45734a75fdb3b2b",
-    "externalId": "87879102",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 9",
-    "startsAt": "2026-12-17T15:30:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 58.13,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87879102&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-6cc2ccc2d1b5b25657297f0e337c5b1b",
-    "externalId": "87950542",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-17T15:30:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950542&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
-  },
-  {
-    "id": "ingresso-b92e9edaf523cbeb59591d925734459d",
-    "externalId": "87961253",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-17T15:40:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 36.48,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87961253&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
     "id": "ingresso-c2e3ea3ca745aae7bbe8ae54588cf6ba",
     "externalId": "87954259",
     "source": "ingresso",
@@ -795,6 +316,27 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-4256c305a59e7af028401b60f5f32f54",
+    "externalId": "87245764",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-17",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-17T17:00:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 57,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87245764&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-5c7bba3314d5a435da84fb4353f4a6af",
     "externalId": "87238948",
     "source": "ingresso",
@@ -878,28 +420,6 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Vingadores-Doutor-Destino/PMC-Moviemax-Rosa-e-Silva/2026-12-17/11f1f7e849530c2b80e69ae9bbbc5a12",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-5db391a2ea94479fe38d7ad4fcae88a9",
-    "externalId": "87950748",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 5",
-    "startsAt": "2026-12-17T17:15:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950748&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-3e4916ed134d3376d90533e1a606042f",
@@ -1653,6 +1173,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-4b4329f9618d6919c58354909ebdfbe3",
+    "externalId": "87974038",
+    "source": "ingresso",
+    "cinemaId": "uci-recife-de-lux",
+    "programmingDate": "2026-12-17",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-17T19:10:00.000Z",
+    "language": "dublado",
+    "format": "VIP",
+    "attributes": [
+      "Vip",
+      "Dublado",
+      "VIP",
+      "DUB"
+    ],
+    "price": 88.91,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87974038&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-95c32da277af8a2353878c15ce29e97a"
+  },
+  {
     "id": "ingresso-d591b26b10a80d7a8bc8b2a1666ae715",
     "externalId": "87245082",
     "source": "ingresso",
@@ -1678,28 +1220,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-ee18908fef49826fb0feef78599ffe51",
-    "externalId": "87950702",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-17T19:10:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 88.91,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950702&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-95c32da277af8a2353878c15ce29e97a"
   },
   {
     "id": "ingresso-2da7de05af5a69dc5e094d7457fa335a",
@@ -1784,28 +1304,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-f5e44a84748f3edb1dbf88bddc79cd91",
-    "externalId": "87950803",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 9",
-    "startsAt": "2026-12-17T19:40:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950803&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-87c22e7b3d9659050b8e0ceb07e2a54f"
   },
   {
     "id": "ingresso-3b2b6a500adb0c597008bbf10a14b269",
@@ -1986,6 +1484,27 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-4c90102b276da58a800bbdeed8628a4a",
+    "externalId": "87246984",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-17",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-17T20:25:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 57,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87246984&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-73b58666bd24cbe92d1bad9361dfc14c",
     "externalId": "87336578",
     "source": "ingresso",
@@ -2028,28 +1547,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-eec495538dd3f67f1eb9c9838c6116c2",
-    "externalId": "87950840",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 5",
-    "startsAt": "2026-12-17T20:30:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950840&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "velox-30d536ce8cd75c15903e99052311101a",
@@ -2261,28 +1758,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-56dc5dd567f2fb9d54f35fe2b1713c9f",
-    "externalId": "87950609",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-17T21:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950609&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-97ed4b665348979757a9cb5d11367c04",
@@ -2529,6 +2004,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-338167f8e99d66b86c4ff5c27b3cdb53",
+    "externalId": "87973967",
+    "source": "ingresso",
+    "cinemaId": "uci-tacaruna",
+    "programmingDate": "2026-12-17",
+    "auditorium": "Sala 7",
+    "startsAt": "2026-12-17T21:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973967&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-fea0f5f0ba3e67109b396498d3877d01",
@@ -3200,26 +2697,25 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
-    "id": "ingresso-c72bd85708c937d0fab6c99bdfdaee15",
-    "externalId": "87950749",
+    "id": "ingresso-92e486a965fca0d942c448bb7849554d",
+    "externalId": "87245758",
     "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
+    "cinemaId": "uci-plaza",
     "programmingDate": "2026-12-17",
-    "auditorium": "Sala 5",
+    "auditorium": "Sala 3",
     "startsAt": "2026-12-17T23:50:00.000Z",
     "language": "dublado",
-    "format": "2D",
+    "format": "3D",
     "attributes": [
-      "Normal",
+      "3D",
       "Dublado",
-      "2D",
       "DUB"
     ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950749&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "price": 57,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87245758&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "velox-6ba43a1bdd4ac69acb2b8aa276e75f53",
@@ -3262,28 +2758,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-8fa82a64ff7a1f23a2280995e7849f0d",
-    "externalId": "87950435",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-17",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-18T00:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950435&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
   },
   {
     "id": "ingresso-0b72c4b0cebb824c816bc5f680725986",
@@ -3796,6 +3270,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-f7e59ff767ecd1bd19c80858dd50c9d1",
+    "externalId": "87973982",
+    "source": "ingresso",
+    "cinemaId": "uci-tacaruna",
+    "programmingDate": "2026-12-17",
+    "auditorium": "Sala 7",
+    "startsAt": "2026-12-18T01:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973982&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
   },
   {
     "id": "ingresso-243188213c582f24ea2ac910af1ff6be",
@@ -4655,6 +4151,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-e6ff496fdc181d0ee7732eac7d655f21",
+    "externalId": "87974025",
+    "source": "ingresso",
+    "cinemaId": "uci-recife-de-lux",
+    "programmingDate": "2026-12-18",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-18T16:25:00.000Z",
+    "language": "dublado",
+    "format": "VIP",
+    "attributes": [
+      "Vip",
+      "Dublado",
+      "VIP",
+      "DUB"
+    ],
+    "price": 88.91,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87974025&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
     "id": "ingresso-01b242bc7beff31933fe17c4d2ef07db",
     "externalId": "87245870",
     "source": "ingresso",
@@ -4768,28 +4286,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-0aab77c9dd3bf06004a78aa6fb1555a2",
-    "externalId": "87950683",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-18",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-18T16:50:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 88.91,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950683&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
     "id": "ingresso-18a563fe6cbe38822ecefb6d2bd8db2f",
@@ -5580,6 +5076,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-be7de3117149a1d5b49978f7384b1fe9",
+    "externalId": "87974001",
+    "source": "ingresso",
+    "cinemaId": "uci-recife-de-lux",
+    "programmingDate": "2026-12-18",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-18T18:40:00.000Z",
+    "language": "dublado",
+    "format": "VIP",
+    "attributes": [
+      "Vip",
+      "Dublado",
+      "VIP",
+      "DUB"
+    ],
+    "price": 88.91,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87974001&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
+  },
+  {
     "id": "ingresso-fed2ddbb116531b91f91ee60cde141bb",
     "externalId": "87970496",
     "source": "ingresso",
@@ -5648,28 +5166,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-1d7417405b57af27c739558106ce6936",
-    "externalId": "87950818",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-18",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-18T19:10:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 88.91,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950818&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-95c32da277af8a2353878c15ce29e97a"
   },
   {
     "id": "ingresso-6ed5b915a5736cd917ed3bd8f034214d",
@@ -6304,28 +5800,6 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
-    "id": "ingresso-c998ddf4f9a4eeba96d8527092f6a9b0",
-    "externalId": "87950534",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-18",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-18T21:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950534&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
     "id": "velox-f768c72106d0cb05d0b413732a5ed8ba",
     "externalId": "11f1f7e849530d1b80e69ae9bbbc5a12",
     "externalRoomId": "RSVS03",
@@ -6612,6 +6086,28 @@
     ],
     "price": 116.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242464&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-e4e1562502cfd5246bdfe68fed0eff1f",
+    "externalId": "87973969",
+    "source": "ingresso",
+    "cinemaId": "uci-tacaruna",
+    "programmingDate": "2026-12-18",
+    "auditorium": "Sala 7",
+    "startsAt": "2026-12-18T21:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973969&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -7323,28 +6819,6 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
-    "id": "ingresso-fafa883f51648f062c56cb5b5a7d9932",
-    "externalId": "87950627",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-18",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-19T00:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950627&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
-  },
-  {
     "id": "ingresso-d8d37682aff0433e72672f8b56d20943",
     "externalId": "87242136",
     "source": "ingresso",
@@ -7759,6 +7233,28 @@
     ],
     "price": 88.91,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950773&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
+  },
+  {
+    "id": "ingresso-0015456084113ea86074df55dbca8c0c",
+    "externalId": "87973979",
+    "source": "ingresso",
+    "cinemaId": "uci-tacaruna",
+    "programmingDate": "2026-12-18",
+    "auditorium": "Sala 7",
+    "startsAt": "2026-12-19T01:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973979&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
@@ -8756,6 +8252,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-a19faa20db6fe7b2881a92fb2288fbd9",
+    "externalId": "87974013",
+    "source": "ingresso",
+    "cinemaId": "uci-recife-de-lux",
+    "programmingDate": "2026-12-19",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-19T16:25:00.000Z",
+    "language": "dublado",
+    "format": "VIP",
+    "attributes": [
+      "Vip",
+      "Dublado",
+      "VIP",
+      "DUB"
+    ],
+    "price": 88.91,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87974013&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
     "id": "ingresso-090b27d4e2ad2b85838edc606853d9b5",
     "externalId": "87246978",
     "source": "ingresso",
@@ -8869,28 +8387,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-3fca2cccb0d954436d0882cad108102c",
-    "externalId": "87950842",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-19",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-19T16:50:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 88.91,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950842&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
     "id": "ingresso-631f4a830a9aad58c690f9d025a0894c",
@@ -9749,6 +9245,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-efac9e65628472164d91531f693b13e5",
+    "externalId": "87974029",
+    "source": "ingresso",
+    "cinemaId": "uci-recife-de-lux",
+    "programmingDate": "2026-12-19",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-19T18:40:00.000Z",
+    "language": "dublado",
+    "format": "VIP",
+    "attributes": [
+      "Vip",
+      "Dublado",
+      "VIP",
+      "DUB"
+    ],
+    "price": 88.91,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87974029&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
+  },
+  {
     "id": "ingresso-bd3ec5ce71b7b2305c0b6badd330c82d",
     "externalId": "87879037",
     "source": "ingresso",
@@ -9791,28 +9309,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-546692ae0c1d8c7b21cc5a13c182413b",
-    "externalId": "87950770",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-19",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-19T19:10:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 88.91,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950770&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-95c32da277af8a2353878c15ce29e97a"
   },
   {
     "id": "ingresso-a661c7dbbcb2547c841ff526722d79c5",
@@ -10363,28 +9859,6 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
-    "id": "ingresso-796314bfb4249122adc5970db7af8700",
-    "externalId": "87950641",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-19",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-19T21:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950641&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
     "id": "ingresso-ec6c2c6356dcf581c598ac7174775ab5",
     "externalId": "87883308",
     "source": "ingresso",
@@ -10627,7 +10101,7 @@
     "price": 88.91,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87410542&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
-    "status": "disponivel",
+    "status": "indisponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
@@ -10693,6 +10167,28 @@
     ],
     "price": 116.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242728&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-bc219d184f973716e8526c434c669349",
+    "externalId": "87973976",
+    "source": "ingresso",
+    "cinemaId": "uci-tacaruna",
+    "programmingDate": "2026-12-19",
+    "auditorium": "Sala 7",
+    "startsAt": "2026-12-19T21:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973976&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -11402,28 +10898,6 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
-    "id": "ingresso-b6754b3122406e0571f2a98bb3a0a075",
-    "externalId": "87950546",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-19",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-20T00:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950546&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
-  },
-  {
     "id": "ingresso-9a152dd4d7037127ffe552805ff46e5a",
     "externalId": "87487756",
     "source": "ingresso",
@@ -11912,6 +11386,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-cb36106be779c97e9e7fe4e128531a20",
+    "externalId": "87973977",
+    "source": "ingresso",
+    "cinemaId": "uci-tacaruna",
+    "programmingDate": "2026-12-19",
+    "auditorium": "Sala 7",
+    "startsAt": "2026-12-20T01:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973977&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
   },
   {
     "id": "ingresso-e238d432c6264ff4f2fa0130905aadff",
@@ -12815,6 +12311,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-ac085cc4c5c7280893f71dfc8444367d",
+    "externalId": "87974027",
+    "source": "ingresso",
+    "cinemaId": "uci-recife-de-lux",
+    "programmingDate": "2026-12-20",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-20T16:25:00.000Z",
+    "language": "dublado",
+    "format": "VIP",
+    "attributes": [
+      "Vip",
+      "Dublado",
+      "VIP",
+      "DUB"
+    ],
+    "price": 88.91,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87974027&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
     "id": "ingresso-02576c929f3f3883bc76d61e02712d1c",
     "externalId": "87242937",
     "source": "ingresso",
@@ -12928,28 +12446,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-40173abbc248a31c28d2fd89c53142c9",
-    "externalId": "87950870",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-20",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-20T16:50:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 88.91,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950870&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
     "id": "ingresso-c07733cdb661f218182b34518533b0e7",
@@ -13696,6 +13192,28 @@
     "movieId": "filme-ingresso-55948c6096be1b350671c53490b1a8a6"
   },
   {
+    "id": "ingresso-038eccf45411dd5cb4f25baa2179b155",
+    "externalId": "87974011",
+    "source": "ingresso",
+    "cinemaId": "uci-recife-de-lux",
+    "programmingDate": "2026-12-20",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-20T18:40:00.000Z",
+    "language": "dublado",
+    "format": "VIP",
+    "attributes": [
+      "Vip",
+      "Dublado",
+      "VIP",
+      "DUB"
+    ],
+    "price": 88.91,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87974011&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
+  },
+  {
     "id": "ingresso-ab0545edf5630699694007f9e437928a",
     "externalId": "87336575",
     "source": "ingresso",
@@ -13877,28 +13395,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-dcb241c074dba8c7bf46a42d9c8e667f",
-    "externalId": "87950866",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-20",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-20T19:10:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 88.91,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950866&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-95c32da277af8a2353878c15ce29e97a"
   },
   {
     "id": "velox-debfd783c92f5cc82b5bef8c19e24aa5",
@@ -14462,28 +13958,6 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
-    "id": "ingresso-51bb05d04f085ab4b87ff05d512f27a5",
-    "externalId": "87950592",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-20",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-20T21:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950592&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
     "id": "velox-54190f96e1fcc91cf0cff311ab9992c5",
     "externalId": "11f1f349851366ce80e69ae9bbbc5a12",
     "externalRoomId": "FJNS02",
@@ -14770,6 +14244,28 @@
     ],
     "price": 116.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242161&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-fef9b3960f774da293a18d6761084516",
+    "externalId": "87973968",
+    "source": "ingresso",
+    "cinemaId": "uci-tacaruna",
+    "programmingDate": "2026-12-20",
+    "auditorium": "Sala 7",
+    "startsAt": "2026-12-20T21:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973968&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -15399,28 +14895,6 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
-    "id": "ingresso-84a12486c3720767a3cdc66883ec066e",
-    "externalId": "87950617",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-20",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-21T00:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950617&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
-  },
-  {
     "id": "ingresso-8dfe53a409002358f11366c47a4d0cc3",
     "externalId": "87883327",
     "source": "ingresso",
@@ -15857,6 +15331,28 @@
     ],
     "price": 88.91,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950820&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
+  },
+  {
+    "id": "ingresso-4049028968c98a6c35d171d250bfb33c",
+    "externalId": "87973972",
+    "source": "ingresso",
+    "cinemaId": "uci-tacaruna",
+    "programmingDate": "2026-12-20",
+    "auditorium": "Sala 7",
+    "startsAt": "2026-12-21T01:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973972&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
@@ -16812,6 +16308,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-d9ffb080a3c919fdd9488c74d28311c0",
+    "externalId": "87974023",
+    "source": "ingresso",
+    "cinemaId": "uci-recife-de-lux",
+    "programmingDate": "2026-12-21",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-21T16:25:00.000Z",
+    "language": "dublado",
+    "format": "VIP",
+    "attributes": [
+      "Vip",
+      "Dublado",
+      "VIP",
+      "DUB"
+    ],
+    "price": 66.11,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87974023&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
     "id": "ingresso-192a1fe3ada6704542610658b2b4b903",
     "externalId": "87242310",
     "source": "ingresso",
@@ -16925,28 +16443,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-8e44fe33af368a41e7ce7c69aa8b6b84",
-    "externalId": "87950705",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-21",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-21T16:50:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 66.11,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950705&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
     "id": "ingresso-32ae5df2be4fa93648f26f36a72a9814",
@@ -17738,6 +17234,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-cebde8ce0b9f665df87103198610daa6",
+    "externalId": "87974028",
+    "source": "ingresso",
+    "cinemaId": "uci-recife-de-lux",
+    "programmingDate": "2026-12-21",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-21T18:40:00.000Z",
+    "language": "dublado",
+    "format": "VIP",
+    "attributes": [
+      "Vip",
+      "Dublado",
+      "VIP",
+      "DUB"
+    ],
+    "price": 66.11,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87974028&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
+  },
+  {
     "id": "ingresso-d76c0397921bf81b46afba3e5b1e3528",
     "externalId": "87970622",
     "source": "ingresso",
@@ -17829,28 +17347,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-e90c98ad9aae7d2f4dafb612e64c2fd8",
-    "externalId": "87950675",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-21",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-21T19:10:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 66.11,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950675&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-95c32da277af8a2353878c15ce29e97a"
   },
   {
     "id": "ingresso-198710736661ee86693e50f448558a4a",
@@ -18353,28 +17849,6 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
-    "id": "ingresso-0f3923799caef0b9e1c7ed353a389e6b",
-    "externalId": "87950600",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-21",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-21T21:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950600&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
     "id": "ingresso-9454721ea4f8b0d3db5342ca302123de",
     "externalId": "87970608",
     "source": "ingresso",
@@ -18635,6 +18109,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-052215f6039eac7cd4a731c22e316c62",
+    "externalId": "87973983",
+    "source": "ingresso",
+    "cinemaId": "uci-tacaruna",
+    "programmingDate": "2026-12-21",
+    "auditorium": "Sala 7",
+    "startsAt": "2026-12-21T21:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973983&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-6e4e905c727e671f38ea7ca1ec6d0550",
@@ -19309,28 +18805,6 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
-    "id": "ingresso-1b49c2851685f3a3fd25d1ce689ae298",
-    "externalId": "87950614",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-21",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-22T00:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950614&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
-  },
-  {
     "id": "ingresso-2f5326fc0ca48882b30a9b164e15401a",
     "externalId": "87883290",
     "source": "ingresso",
@@ -19786,6 +19260,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-b188e9c84195810e72d99e95e8908634",
+    "externalId": "87973970",
+    "source": "ingresso",
+    "cinemaId": "uci-tacaruna",
+    "programmingDate": "2026-12-21",
+    "auditorium": "Sala 7",
+    "startsAt": "2026-12-22T01:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973970&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
   },
   {
     "id": "ingresso-bb4cdd22571580536e1e43db73aea448",
@@ -20716,6 +20212,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-fdf993750330064472750fd15d515374",
+    "externalId": "87974014",
+    "source": "ingresso",
+    "cinemaId": "uci-recife-de-lux",
+    "programmingDate": "2026-12-22",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-22T16:25:00.000Z",
+    "language": "dublado",
+    "format": "VIP",
+    "attributes": [
+      "Vip",
+      "Dublado",
+      "VIP",
+      "DUB"
+    ],
+    "price": 66.11,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87974014&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
     "id": "ingresso-4d6a1e895f8677166d945c2c62695c5e",
     "externalId": "87245957",
     "source": "ingresso",
@@ -20829,28 +20347,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-4e98f9a46aecc8292b4c0429127888d6",
-    "externalId": "87950678",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-22T16:50:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 66.11,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950678&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
     "id": "ingresso-4247b1edd2a98027113d38bb4aabbe09",
@@ -21572,6 +21068,28 @@
     "movieId": "filme-ingresso-55948c6096be1b350671c53490b1a8a6"
   },
   {
+    "id": "ingresso-2e50ad4b3a90088bb8fc05b89342994d",
+    "externalId": "87974015",
+    "source": "ingresso",
+    "cinemaId": "uci-recife-de-lux",
+    "programmingDate": "2026-12-22",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-22T18:40:00.000Z",
+    "language": "dublado",
+    "format": "VIP",
+    "attributes": [
+      "Vip",
+      "Dublado",
+      "VIP",
+      "DUB"
+    ],
+    "price": 66.11,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87974015&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
+  },
+  {
     "id": "ingresso-481b4cad872b6d54cbc7cfb5d7804e10",
     "externalId": "87970503",
     "source": "ingresso",
@@ -21711,28 +21229,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-c511d7a6707d1941884fec212c69fbeb",
-    "externalId": "87950868",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-22T19:10:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 66.11,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950868&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-95c32da277af8a2353878c15ce29e97a"
   },
   {
     "id": "ingresso-e21c28d3afd8ed3919a649d7f4b9aca3",
@@ -22301,28 +21797,6 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
-    "id": "ingresso-fa45c427766654de72384e3ef2504456",
-    "externalId": "87950521",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-22T21:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950521&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
     "id": "velox-780bc0bad5224ead0e2902cb35b8215f",
     "externalId": "11f1f7e849530edb80e69ae9bbbc5a12",
     "externalRoomId": "RSVS03",
@@ -22563,6 +22037,28 @@
     ],
     "price": 79.79,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242504&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-a89e4e1200d89a0350cdfe69afe84eab",
+    "externalId": "87973975",
+    "source": "ingresso",
+    "cinemaId": "uci-tacaruna",
+    "programmingDate": "2026-12-22",
+    "auditorium": "Sala 7",
+    "startsAt": "2026-12-22T21:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973975&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -23235,28 +22731,6 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
-    "id": "ingresso-e592f1bbe61f2bf38ba2914e855f50f3",
-    "externalId": "87950604",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-23T00:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950604&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
-  },
-  {
     "id": "ingresso-85d8ef73fda86c5485f1716e5b8dec26",
     "externalId": "87242191",
     "source": "ingresso",
@@ -23712,6 +23186,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-666aaba8edf50792c7967a4cd93fc44b",
+    "externalId": "87973974",
+    "source": "ingresso",
+    "cinemaId": "uci-tacaruna",
+    "programmingDate": "2026-12-22",
+    "auditorium": "Sala 7",
+    "startsAt": "2026-12-23T01:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973974&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
   },
   {
     "id": "ingresso-9ddb235f28dd49138e6af1221beb82bd",
@@ -24620,6 +24116,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-4c70200ec123067dd46027cb0da3fc16",
+    "externalId": "87974026",
+    "source": "ingresso",
+    "cinemaId": "uci-recife-de-lux",
+    "programmingDate": "2026-12-23",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-23T16:25:00.000Z",
+    "language": "dublado",
+    "format": "VIP",
+    "attributes": [
+      "Vip",
+      "Dublado",
+      "VIP",
+      "DUB"
+    ],
+    "price": 66.11,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87974026&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
     "id": "ingresso-88b70c8dc38df53382a3e52826eb29bf",
     "externalId": "87245604",
     "source": "ingresso",
@@ -24733,28 +24251,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-f1221a9e48ff7878a57c6bb20c99d3b7",
-    "externalId": "87950798",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-23",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-23T16:50:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 66.11,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950798&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
     "id": "ingresso-46df08c8803a10d41e53820bd52f2e8a",
@@ -25502,6 +24998,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-ad61aeed6a80fa8771b8d1a0e8728a37",
+    "externalId": "87974017",
+    "source": "ingresso",
+    "cinemaId": "uci-recife-de-lux",
+    "programmingDate": "2026-12-23",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-23T18:40:00.000Z",
+    "language": "dublado",
+    "format": "VIP",
+    "attributes": [
+      "Vip",
+      "Dublado",
+      "VIP",
+      "DUB"
+    ],
+    "price": 66.11,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87974017&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
+  },
+  {
     "id": "ingresso-ed2d0db2e21d3309c7b07c869624a46c",
     "externalId": "87970645",
     "source": "ingresso",
@@ -25593,28 +25111,6 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-57791005e87d695837b8ee82874a94cb",
-    "externalId": "87950752",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-23",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-23T19:10:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 66.11,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950752&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-95c32da277af8a2353878c15ce29e97a"
   },
   {
     "id": "ingresso-9acf2c1dc9d3e8de52525a54c320212d",
@@ -26161,28 +25657,6 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
-    "id": "ingresso-bd0deb9a2d154594a987a48c41f1c88d",
-    "externalId": "87950522",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-23",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-23T21:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950522&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
     "id": "ingresso-cf1ef6a79e995002e34f8f50ea0f4166",
     "externalId": "87883334",
     "source": "ingresso",
@@ -26445,6 +25919,28 @@
     ],
     "price": 88.91,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242489&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-637a3c42780f44de1b6e901ac9247866",
+    "externalId": "87973978",
+    "source": "ingresso",
+    "cinemaId": "uci-tacaruna",
+    "programmingDate": "2026-12-23",
+    "auditorium": "Sala 7",
+    "startsAt": "2026-12-23T21:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973978&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -27095,28 +26591,6 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
-    "id": "ingresso-1c8cfe3dc8e6089da63c7172f81ebe82",
-    "externalId": "87950595",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-23",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-24T00:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950595&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
-  },
-  {
     "id": "ingresso-9853402f11b8cb404dddc0ceb1f34a9f",
     "externalId": "87883416",
     "source": "ingresso",
@@ -27643,6 +27117,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-c590d74e2854b2372a0192fa3aa6c134",
+    "externalId": "87973981",
+    "source": "ingresso",
+    "cinemaId": "uci-tacaruna",
+    "programmingDate": "2026-12-23",
+    "auditorium": "Sala 7",
+    "startsAt": "2026-12-24T01:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973981&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
   },
   {
     "id": "ingresso-706ce7894bf76f4560bf60a538ed2f9a",
