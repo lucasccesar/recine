@@ -4815,122 +4815,6 @@
     ]
   },
   {
-    "id": "filme-velox-1146a2251ea4a953ab071e7450c3e312",
-    "title": "O Homem do Fraque Verde",
-    "originalTitle": "O homem do fraque verde",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/o-homem-do-fraque-verde_94214_evento.webp?26090912",
-    "durationMinutes": 74,
-    "classification": "12",
-    "genres": [
-      "Documentario"
-    ],
-    "releaseDate": "2027-01-07",
-    "externalIds": {
-      "velox": "94214"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/o-homem-do-fraque-verde_94214_evento.webp?26090912",
-    "tmdbId": 1717013,
-    "tmdbOriginalTitle": "O Homem do Fraque Verde",
-    "synopsis": "A história e a mística do Homem da Meia-Noite, personagem icônico do Carnaval de Olinda.  Desde 1932, o boneco gigante percorre as ladeiras históricas da cidade, sempre à meia-noite do sábado para o domingo de Carnaval, conduzindo um cortejo que reúne mais de 300 mil foliões — entre manifestações de fé, devoção popular e a rica miscigenação religiosa brasileira.",
-    "originalReleaseYear": 2026,
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/7KxkpiMsufENKpj6MX9TAz6JJND.jpg",
-    "voteCount": 0,
-    "productionCountries": [
-      "BR"
-    ],
-    "isNational": true,
-    "tmdbVideos": [],
-    "trailerUrl": "https://www.youtube.com/embed/ERL4_2INFas?enablejsapi=1"
-  },
-  {
-    "id": "filme-velox-176150e6a9fcfa2088598d068ee775ea",
-    "title": "Para Vigo Me Voy!",
-    "originalTitle": "Para Vigo me voy!",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/para-vigo-me-voy_98040_evento.webp?26112126",
-    "trailerUrl": "https://www.youtube.com/embed/o6MzkN8f7XI?si=JPemBLeqRunRVDPT&enablejsapi=1",
-    "durationMinutes": 98,
-    "classification": "12",
-    "genres": [
-      "Documentario"
-    ],
-    "releaseDate": "2026-12-03",
-    "externalIds": {
-      "velox": "98040"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/para-vigo-me-voy_98040_evento.webp?26112126",
-    "tmdbId": 1477082,
-    "imdbId": "tt36959167",
-    "tmdbOriginalTitle": "Para Vigo Me Voy!",
-    "synopsis": "Mergulhando na obra de Carlos Diegues, cineasta que retratou a história e o espírito do Brasil desde 1961, o longa navega entre seus filmes e sua trajetória pessoal, recuperando entrevistas do diretor ao longo de seis décadas e apresentando imagens inéditas da última filmagem de Diegues, Deus ainda é brasileiro.",
-    "originalReleaseYear": 2026,
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/2AaovPHwSoKgkH73MbdJVn5bOrB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/qOt2fDCHxHJAXAs4cjthIWNXywh.jpg",
-    "voteCount": 0,
-    "productionCountries": [
-      "BR"
-    ],
-    "isNational": true,
-    "tmdbVideos": []
-  },
-  {
-    "id": "filme-velox-218cff9e0d87fc2143ee5c1fe6ef119c",
-    "title": "Uma Infância Alemã",
-    "originalTitle": "Amrum",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/uma-infancia-alema_88762_evento.webp?26061326",
-    "trailerUrl": "https://www.youtube.com/embed/6b0m6zvbGxk?si=xddq-5KAcpNrxrgQ&enablejsapi=1",
-    "durationMinutes": 93,
-    "classification": "14",
-    "genres": [
-      "Drama"
-    ],
-    "releaseDate": "2026-06-25",
-    "externalIds": {
-      "velox": "88762"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/uma-infancia-alema_88762_evento.webp?26061326",
-    "tmdbId": 1269644,
-    "imdbId": "tt22507216",
-    "tmdbOriginalTitle": "Amrum",
-    "synopsis": "Verão de 1945. Nanning é um garoto de 12 anos que caça focas, pesca à noite e trabalha arduamente nos campos para ajudar a mãe a sustentar a família. Com a morte de Hitler, surgem conflitos novos, e um segredo de família ameaça destruir a frágil paz recém-descoberta na ilha de Amrum.",
-    "originalReleaseYear": 2025,
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/yOthd3JqGOSy1BjgvBcmdS7RPnc.jpg",
-    "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/ganpIWjNoVbxckEQe6ocG3ouowG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/oiiQVnnEY4M2pz6iZkq59ls9fP.jpg",
-    "score": 7.164,
-    "voteCount": 131,
-    "productionCountries": [
-      "DE",
-      "BE"
-    ],
-    "isNational": false,
-    "tmdbVideos": [
-      {
-        "key": "-izT0MKkvZY",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2025-10-30T10:35:32.000Z"
-      },
-      {
-        "key": "MspUGvCHVNg",
-        "name": "5 Questions With Karl-Walter Lindenlaub (Amrum)",
-        "type": "Featurette",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2026-07-06T21:08:36.000Z"
-      },
-      {
-        "key": "jMEXPmF8FxU",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2025-05-07T11:01:58.000Z"
-      }
-    ]
-  },
-  {
     "id": "filme-velox-241e642940fa5941d6b60a278da91fae",
     "title": "Três Vezes Adeus",
     "originalTitle": "Tre ciotole",
@@ -5297,36 +5181,6 @@
         "publishedAt": "2026-10-05T18:41:48.000Z"
       }
     ]
-  },
-  {
-    "id": "filme-velox-3a2f347e4f8f59e5e6aa1d69a7546d54",
-    "title": "Os Irmãos Segreto",
-    "originalTitle": "I fratelli Segreto",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/os-irmaos-segreto_99172_evento.webp?26121626",
-    "durationMinutes": 78,
-    "classification": "12",
-    "genres": [
-      "Documentario"
-    ],
-    "releaseDate": "2026-11-26",
-    "externalIds": {
-      "velox": "99172"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/os-irmaos-segreto_99172_evento.webp?26121626",
-    "tmdbId": 1800849,
-    "tmdbOriginalTitle": "Os Irmãos Segreto",
-    "synopsis": "Da pobreza na Itália às noites vibrantes do Rio de Janeiro, Pasquale, Gaetano e Alfonso Segreto encontram no entretenimento um caminho para mudar de vida. Entre pequenos delitos, ambições e conflitos familiares, os três irmãos italianos tornam-se empresários da diversão e protagonistas do nascimento do cinema brasileiro.",
-    "originalReleaseYear": 2026,
-    "tmdbOriginalReleaseDate": "2026-11-26",
-    "tmdbBrazilianReleaseDate": "2026-11-26",
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/sNn2NSx18FffICqFyxalwibqahk.jpg",
-    "voteCount": 0,
-    "productionCountries": [
-      "BR",
-      "IT"
-    ],
-    "isNational": true,
-    "tmdbVideos": []
   },
   {
     "id": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8",
@@ -5935,34 +5789,6 @@
     "tmdbVideos": []
   },
   {
-    "id": "filme-velox-8a304b07034758275c5fb9db9189196a",
-    "title": "BuenosAires",
-    "originalTitle": "BuenosAires",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/buenosaires_88752_evento.webp?26051540",
-    "durationMinutes": 70,
-    "classification": "10",
-    "genres": [
-      "Documentario"
-    ],
-    "releaseDate": "2026-06-11",
-    "externalIds": {
-      "velox": "88752"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/buenosaires_88752_evento.webp?26051540",
-    "tmdbId": 1576547,
-    "tmdbOriginalTitle": "BuenosAires",
-    "synopsis": "Buenos Aires é uma pequena cidade brasileira que tem o mesmo nome da capital da Argentina. Seus moradores celebram essa coincidência nominal com a criação de vínculos afetivos manifestados no futebol e na cultura durante a última Copa do Mundo.",
-    "originalReleaseYear": 2026,
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/hCXdZXcNdgFwjmQ4iK75Mkt1UuJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/5l7pTXyFymTS8HtlRVcMySV54Mi.jpg",
-    "voteCount": 0,
-    "productionCountries": [
-      "BR"
-    ],
-    "isNational": true,
-    "tmdbVideos": []
-  },
-  {
     "id": "filme-velox-94e0d72c282c1aba87fc2154f6ac012c",
     "title": "Salomé",
     "originalTitle": "Salomé",
@@ -6059,35 +5885,6 @@
         "publishedAt": "2026-09-27T20:58:55.000Z"
       }
     ]
-  },
-  {
-    "id": "filme-velox-bf3622b9ff162b1859ef57b6977eab99",
-    "title": "Aqui Não Entra Luz",
-    "originalTitle": "Aqui Não Entra Luz",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/aqui-nao-entra-luz_88472_evento.webp?26040128",
-    "durationMinutes": 78,
-    "classification": "10",
-    "genres": [
-      "Documentario"
-    ],
-    "releaseDate": "2026-05-07",
-    "externalIds": {
-      "velox": "88472"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/aqui-nao-entra-luz_88472_evento.webp?26040128",
-    "tmdbId": 1539301,
-    "imdbId": "tt42254052",
-    "tmdbOriginalTitle": "Aqui Não Entra Luz",
-    "synopsis": "Entre memórias pessoais e pesquisas históricas, uma cineasta, filha de uma trabalhadora doméstica, percorre quatro estados brasileiros historicamente marcados pela escravidão. Ao investigar como a arquitetura foi projetada para segregar corpos e sustentar hierarquias, ela encontra mulheres que enfrentam esse legado e lutam para que suas filhas possam sonhar outros destinos.",
-    "originalReleaseYear": 2026,
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/lpFvUruByCj7PR6ABBJQ7k5lCCr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/dZwYDtm9a59oyrvCxZphXUsYyXr.jpg",
-    "voteCount": 0,
-    "productionCountries": [
-      "BR"
-    ],
-    "isNational": true,
-    "tmdbVideos": []
   },
   {
     "id": "filme-velox-c41558760f113acb5786eb5e72301c5c",
