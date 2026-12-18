@@ -1,22 +1,21 @@
 {
-  "updatedAt": "2026-12-17T21:46:30.422Z",
+  "updatedAt": "2026-12-18T13:46:18.160Z",
   "coverage": {
-    "start": "2026-12-17",
+    "start": "2026-12-18",
     "end": "2027-01-27"
   },
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-17T21:46:30.422Z"
+      "updatedAt": "2026-12-18T13:46:18.160Z"
     },
     "velox": {
       "status": "ok",
-      "updatedAt": "2026-12-17T21:46:30.422Z"
+      "updatedAt": "2026-12-18T13:46:18.160Z"
     }
   },
   "mock": false,
   "dates": [
-    "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
@@ -40,13 +39,13 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-17T21:46:30.422Z",
+    "attemptedAt": "2026-12-18T13:46:18.160Z",
     "requests": {
       "ingresso": {
         "programming": 6
       },
       "velox": {
-        "programming": 18
+        "programming": 16
       }
     },
     "scopes": {
@@ -54,7 +53,6 @@
         {
           "target": "cinemark-riomar",
           "dates": [
-            "2026-12-17",
             "2026-12-18",
             "2026-12-19",
             "2026-12-20",
@@ -77,12 +75,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 444
+          "sessions": 421
         },
         {
           "target": "uci-shopping-recife",
           "dates": [
-            "2026-12-17",
             "2026-12-18",
             "2026-12-19",
             "2026-12-20",
@@ -106,12 +103,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 222
+          "sessions": 221
         },
         {
           "target": "uci-recife-de-lux",
           "dates": [
-            "2026-12-17",
             "2026-12-18",
             "2026-12-19",
             "2026-12-20",
@@ -123,12 +119,11 @@
             "2026-12-29"
           ],
           "status": "ok",
-          "sessions": 91
+          "sessions": 86
         },
         {
           "target": "uci-tacaruna",
           "dates": [
-            "2026-12-17",
             "2026-12-18",
             "2026-12-19",
             "2026-12-20",
@@ -152,12 +147,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 241
+          "sessions": 232
         },
         {
           "target": "uci-plaza",
           "dates": [
-            "2026-12-17",
             "2026-12-18",
             "2026-12-19",
             "2026-12-20",
@@ -181,12 +175,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 168
+          "sessions": 162
         },
         {
           "target": "kinoplex-boa-vista",
           "dates": [
-            "2026-12-17",
             "2026-12-18",
             "2026-12-19",
             "2026-12-20",
@@ -209,27 +202,17 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 226
+          "sessions": 220
         }
       ],
       "velox": [
         {
           "target": "FJN",
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "dates": [
-            "2026-12-17",
             "2026-12-18",
             "2026-12-19",
             "2026-12-20"
-          ],
-          "status": "ok",
-          "sessions": 8
-        },
-        {
-          "target": "FJN",
-          "date": "2026-12-18",
-          "dates": [
-            "2026-12-18"
           ],
           "status": "ok",
           "sessions": 10
@@ -254,9 +237,8 @@
         },
         {
           "target": "RSV",
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "dates": [
-            "2026-12-17",
             "2026-12-18",
             "2026-12-19",
             "2026-12-20",
@@ -270,15 +252,6 @@
             "2026-12-28",
             "2026-12-29",
             "2026-12-30"
-          ],
-          "status": "ok",
-          "sessions": 13
-        },
-        {
-          "target": "RSV",
-          "date": "2026-12-18",
-          "dates": [
-            "2026-12-18"
           ],
           "status": "ok",
           "sessions": 13
@@ -445,12 +418,12 @@
       "search": 0,
       "details": 0
     },
-    "matched": 36,
+    "matched": 31,
     "ambiguous": 0,
     "unmatched": 0,
     "unchecked": 0,
     "special": 0,
-    "cached": 36,
+    "cached": 31,
     "filled": {},
     "errors": [],
     "review": []

@@ -4725,46 +4725,6 @@
     ]
   },
   {
-    "id": "filme-velox-0c3f82deec40354f811bc7b98cdb5199",
-    "title": "Morte e vida Madalena",
-    "originalTitle": "Morte e vida Madalena",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/morte-e-vida-madalena_84954_evento.webp?26021947",
-    "trailerUrl": "https://www.youtube.com/embed/I3rWtj_TpyY?si=nbCjeDQEkYUNTcAB&enablejsapi=1",
-    "durationMinutes": 85,
-    "classification": "16",
-    "genres": [
-      "Comédia Dramática"
-    ],
-    "releaseDate": "2026-09-17",
-    "externalIds": {
-      "velox": "84954"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/morte-e-vida-madalena_84954_evento.webp?26021947",
-    "tmdbId": 1480321,
-    "imdbId": "tt37186231",
-    "tmdbOriginalTitle": "Morte e Vida Madalena",
-    "synopsis": "Madalena é uma produtora de cinema tendo que lidar com a morte recente do pai, sua gravidez de 8 meses e a produção de uma ficção científica B onde tudo parece dar errado. Quando Davi, o diretor do filme e seu ex-marido, desaparece misteriosamente do set, Madalena precisa fazer das tripas coração para conseguir terminar o filme antes do bebê nascer.",
-    "originalReleaseYear": 2026,
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/5IP6wl9Dlr0N0WP2dAhGeBS78Ye.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/1DlC1Enn7wGG3B99m3fB66r53r1.jpg",
-    "score": 6,
-    "voteCount": 2,
-    "productionCountries": [
-      "BR"
-    ],
-    "isNational": true,
-    "tmdbVideos": [
-      {
-        "key": "yslO810eIhs",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "official": false,
-        "language": "en",
-        "publishedAt": "2025-08-29T12:55:53.000Z"
-      }
-    ]
-  },
-  {
     "id": "filme-velox-0dc1cf78d926d21e45504c9112e10a15",
     "title": "Samba Traoré",
     "originalTitle": "Samba Traoré",
@@ -5414,59 +5374,6 @@
     ]
   },
   {
-    "id": "filme-velox-4feaf58375eca9bab16c9c7cec1d02c4",
-    "title": "Jim Queen",
-    "originalTitle": "Jim Queen",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/jim-queen_95822_evento.webp?26104238",
-    "trailerUrl": "https://www.youtube.com/embed/PURxUxj7FqM?si=3Ea9kMrO4wJPR5vq&enablejsapi=1",
-    "durationMinutes": 85,
-    "classification": "18",
-    "genres": [
-      "Animação"
-    ],
-    "releaseDate": "2026-11-19",
-    "externalIds": {
-      "velox": "95822"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/jim-queen_95822_evento.webp?26104238",
-    "tmdbId": 1061798,
-    "imdbId": "tt36955518",
-    "tmdbOriginalTitle": "Jim Queen à la recherche de la Chloroqueer",
-    "synopsis": "Jim, ícone sexy da cena queer, vê sua vida virar de cabeça pra baixo quando contrai Heterotopzis, um vírus estranho que transforma homens gays... em héteros. A partir de então, todos viram as costas pra ele, exceto seu último seguidor (e primeiro admirador), Lucien, um jovem que luta pra se aceitar. Juntos, eles partirão em busca de um remédio misterioso capaz de curar Jim e evitar a extinção da sua comunidade.",
-    "originalReleaseYear": 2026,
-    "tmdbOriginalReleaseDate": "2026-06-17",
-    "tmdbInternationalReleaseDate": "2026-05-17",
-    "tmdbBrazilianReleaseDate": "2026-11-19",
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/bILLk1YLaCWmJrhBXXWfYqZpMr8.jpg",
-    "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/nvmGrOzolKlW1z90rLudSjPm9cG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/vQw05sfFEVCVpysDAU5C8NU1gMO.jpg",
-    "score": 7.8,
-    "voteCount": 118,
-    "productionCountries": [
-      "FR",
-      "BE"
-    ],
-    "isNational": false,
-    "tmdbVideos": [
-      {
-        "key": "CHof1Bc8oeM",
-        "name": "Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2026-07-22T22:12:32.000Z"
-      },
-      {
-        "key": "VUN0wdxUI7o",
-        "name": "Official Clip",
-        "type": "Clip",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2026-05-29T02:50:17.000Z"
-      }
-    ]
-  },
-  {
     "id": "filme-velox-57bef418410b12d5e1a26ab1c8521003",
     "title": "Anistia 79",
     "originalTitle": "Anistia 79",
@@ -5493,46 +5400,6 @@
     ],
     "isNational": true,
     "tmdbVideos": []
-  },
-  {
-    "id": "filme-velox-69169bb4d8d0a4629a64611f6184b366",
-    "title": "Consequências Paralelas",
-    "originalTitle": "Consequências paralelas",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/consequencias-paralelas_94178_evento.webp?26090036",
-    "trailerUrl": "https://www.youtube.com/embed/wF2aoaBudUo?si=DFCVi8yzfnd1ShuB&enablejsapi=1",
-    "durationMinutes": 80,
-    "classification": "14",
-    "genres": [
-      "Suspense"
-    ],
-    "releaseDate": "2026-10-15",
-    "externalIds": {
-      "velox": "94178"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/consequencias-paralelas_94178_evento.webp?26090036",
-    "tmdbId": 1312325,
-    "imdbId": "tt32821479",
-    "tmdbOriginalTitle": "Consequências Paralelas",
-    "synopsis": "Max e seus amigos, Pedro e Bruna, descobrem uma máquina do tempo e decidem testá-la. O que começa como uma aventura rapidamente se transforma em pesadelo quando Pedro, inexplicavelmente, tenta matar Max, que precisa voltar alguns segundos no passado, repetidas vezes, para sobreviver e descobrir a verdade. Presos em uma linha temporal instável, os três amigos enfrentam verdades sombrias sobre si mesmos, o peso de suas escolhas e as consequências imprevisíveis de tentar reescrever o destino.",
-    "originalReleaseYear": 2026,
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/cI4VHendujuxnXzuOX8b8jLJl5m.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/pUru4nzbQMJQQyiosJC0308ZDF1.jpg",
-    "score": 6,
-    "voteCount": 1,
-    "productionCountries": [
-      "BR"
-    ],
-    "isNational": true,
-    "tmdbVideos": [
-      {
-        "key": "83GZgAPphCQ",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "official": false,
-        "language": "en",
-        "publishedAt": "2024-08-29T19:56:38.000Z"
-      }
-    ]
   },
   {
     "id": "filme-velox-692a1bf8877be6c12e8ea90092150f88",
@@ -5789,47 +5656,6 @@
     "tmdbVideos": []
   },
   {
-    "id": "filme-velox-94e0d72c282c1aba87fc2154f6ac012c",
-    "title": "Salomé",
-    "originalTitle": "Salomé",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/salome_96978_evento.webp?26105630",
-    "durationMinutes": 117,
-    "classification": "18",
-    "genres": [
-      "Ficção"
-    ],
-    "releaseDate": "2026-10-16",
-    "externalIds": {
-      "velox": "96978"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/salome_96978_evento.webp?26105630",
-    "tmdbId": 1291199,
-    "imdbId": "tt34954646",
-    "tmdbOriginalTitle": "Salomé",
-    "synopsis": "Cecília, uma jovem modelo de sucesso, retorna a Recife, sua cidade-natal, para passar o natal com a mãe. Certa noite, um vizinho que ela não vê há muito tempo, João, lhe mostra um misterioso frasco contendo uma substância verde tóxica. Cecília começa a se apaixonar por João, mas também descobre que ele está envolvido com uma estranha seita ao redor da figura de Salomé, a sanguinária princesa bíblica.",
-    "originalReleaseYear": 2024,
-    "tmdbOriginalReleaseDate": "2024-10-16",
-    "tmdbInternationalReleaseDate": "2024-10-16",
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/zRKOb9xkC1NZ3l3nGySJJoPeO0w.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/1NYOa4W7eYxclqXo6LlJ8DiWrKq.jpg",
-    "trailerUrl": "https://www.youtube.com/watch?v=1zeFRmZU3VM",
-    "voteCount": 0,
-    "productionCountries": [
-      "BR"
-    ],
-    "isNational": true,
-    "tmdbVideos": [
-      {
-        "key": "1zeFRmZU3VM",
-        "name": "\"Salomé\" - André Antônio TRAILER",
-        "type": "Trailer",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2024-10-16T09:44:40.000Z"
-      }
-    ]
-  },
-  {
     "id": "filme-velox-b91ad701216c338c7fa90e670de4dcf3",
     "title": "NAZA",
     "originalTitle": "NAZA",
@@ -6071,45 +5897,5 @@
         "publishedAt": "2026-02-12T09:01:25.000Z"
       }
     ]
-  },
-  {
-    "id": "filme-velox-ff1b6297f6e1abf0d8c9cd86e53a655c",
-    "title": "A Margem do Rio",
-    "originalTitle": "A Margem do Rio",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/a-margem-do-rio_100276_evento.webp?26121927",
-    "durationMinutes": 118,
-    "classification": "18",
-    "genres": [
-      "Drama"
-    ],
-    "releaseDate": "2027-01-07",
-    "externalIds": {
-      "velox": "100276"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/a-margem-do-rio_100276_evento.webp?26121927",
-    "tmdbId": 1405205,
-    "imdbId": "tt33037670",
-    "tmdbOriginalTitle": "A Margem do Rio",
-    "synopsis": "Ambientado no Recife, cidade entrecortada por rios e manguezais, o filme acompanha Izaquiel, um jovem auxiliar de serviços gerais cuja busca noturna por encontros secretos no mangue o leva até Jeremias, um pescador intrigante e magnético. À medida que uma ameaça externa invade o lugar trazendo violência, os dois embarcam em uma jornada pelas profundezas do manguezal, onde realidade e mito se entrelaçam.",
-    "originalReleaseYear": 2027,
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/rQrDcFyTUdiYdXtNYWpQeeJG4aa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/id5rKImunbsVa9CZNVt7zMmLKe3.jpg",
-    "voteCount": 0,
-    "productionCountries": [
-      "BR",
-      "DE"
-    ],
-    "isNational": true,
-    "tmdbVideos": [
-      {
-        "key": "tMO1mMrSr5A",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "official": false,
-        "language": "en",
-        "publishedAt": "2026-09-29T10:36:10.000Z"
-      }
-    ],
-    "trailerUrl": "https://www.youtube.com/embed/rxIVGLrbYl8?enablejsapi=1"
   }
 ]
