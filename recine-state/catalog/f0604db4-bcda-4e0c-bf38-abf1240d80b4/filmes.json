@@ -4819,9 +4819,9 @@
     "id": "filme-velox-28a2218d5c7a348eed15469243659376",
     "title": "A Bola Preta",
     "originalTitle": "La bola negra",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/a-bola-preta_100108_evento.webp?26125428",
+    "poster": "https://img.veloxtickets.com/content/titulos/evento/a-bola-preta_100108_evento.webp?26123925",
     "durationMinutes": 155,
-    "classification": "18",
+    "classification": "16",
     "genres": [
       "Romance"
     ],
@@ -4829,7 +4829,7 @@
     "externalIds": {
       "velox": "100108"
     },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/a-bola-preta_100108_evento.webp?26125428",
+    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/a-bola-preta_100108_evento.webp?26123925",
     "tmdbId": 1422041,
     "imdbId": "tt35511966",
     "tmdbOriginalTitle": "La bola negra",
@@ -4977,36 +4977,6 @@
         "publishedAt": "2026-09-07T00:30:04.000Z"
       }
     ]
-  },
-  {
-    "id": "filme-velox-30fe2944e78f5d5b81a399fbd92f1fd6",
-    "title": "Anatomia do caos",
-    "originalTitle": "Anatomia do caos",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/anatomia-do-caos_90072_evento.webp?26122033",
-    "durationMinutes": 104,
-    "classification": "12",
-    "genres": [
-      "Documentario"
-    ],
-    "releaseDate": "2026-07-02",
-    "externalIds": {
-      "velox": "90072"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/anatomia-do-caos_90072_evento.webp?26122033",
-    "tmdbId": 1705584,
-    "imdbId": "tt35095917",
-    "tmdbOriginalTitle": "Anatomia do Caos",
-    "synopsis": "Com acesso inédito ao Senado, a diretora Dandara Ferreira acompanha de dentro a trajetória completa da CPI da Covid-19 e transforma esse material exclusivo no registro cinematográfico de um dos momentos mais marcantes da pandemia no Brasil.",
-    "originalReleaseYear": 2026,
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/iLrhuzTyKc5Gms5WmfXNdTJmCtN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/aGqSBR1znZdSEBsS6loM1m1tRjl.jpg",
-    "score": 8.5,
-    "voteCount": 4,
-    "productionCountries": [
-      "BR"
-    ],
-    "isNational": true,
-    "tmdbVideos": []
   },
   {
     "id": "filme-velox-33e2606f24aebda2460c587062c1b863",
@@ -5374,147 +5344,11 @@
     ]
   },
   {
-    "id": "filme-velox-57bef418410b12d5e1a26ab1c8521003",
-    "title": "Anistia 79",
-    "originalTitle": "Anistia 79",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/anistia-79_91384_evento.webp?26085529",
-    "durationMinutes": 105,
-    "classification": "12",
-    "genres": [
-      "Documentario"
-    ],
-    "releaseDate": "2026-08-20",
-    "externalIds": {
-      "velox": "91384"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/anistia-79_91384_evento.webp?26085529",
-    "tmdbId": 1611769,
-    "tmdbOriginalTitle": "Anistia 79",
-    "synopsis": "Roma, junho de 1979. Exilados brasileiros filmam a Conferência Internacional pela Anistia no Brasil, o maior encontro da esquerda brasileira fora do país. Quase meio século depois, essas imagens reacendem o debate sobre a manutenção do aparato repressivo da ditadura e a impunidade dos torturadores.",
-    "originalReleaseYear": 2026,
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/946BzAqJpXNPoFKKT5fLAKAbMzE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/gWhU724R7ExeGqhtDIQPfECwzXq.jpg",
-    "voteCount": 0,
-    "productionCountries": [
-      "BR"
-    ],
-    "isNational": true,
-    "tmdbVideos": []
-  },
-  {
-    "id": "filme-velox-692a1bf8877be6c12e8ea90092150f88",
-    "title": "O Momento",
-    "originalTitle": "The Moment",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/o-momento_100294_evento.webp?26122326",
-    "durationMinutes": 103,
-    "classification": "16",
-    "genres": [
-      "Comédia Dramática"
-    ],
-    "releaseDate": "2026-12-10",
-    "externalIds": {
-      "velox": "100294"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/o-momento_100294_evento.webp?26122326",
-    "tmdbId": 1422562,
-    "imdbId": "tt35524793",
-    "tmdbOriginalTitle": "The Moment",
-    "synopsis": "Uma estrela pop em ascensão lida com a complexidade da fama e as pressões da indústria enquanto se prepara para sua primeira turnê de arena.",
-    "originalReleaseYear": 2026,
-    "tmdbOriginalReleaseDate": "2026-01-30",
-    "tmdbInternationalReleaseDate": "2026-01-23",
-    "tmdbBrazilianReleaseDate": "2026-02-19",
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/br52pIFl1dLvoDwMtFtmm6BapIH.jpg",
-    "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/dYgCgTqqMnWdsnP2XirdcFB28ch.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/lQUsfSUcai6ZOHQHgobSlF0IDUV.jpg",
-    "trailerUrl": "https://www.youtube.com/watch?v=2oiLhpZp7sY",
-    "score": 6.2,
-    "voteCount": 107,
-    "productionCountries": [
-      "US"
-    ],
-    "isNational": false,
-    "tmdbVideos": [
-      {
-        "key": "2oiLhpZp7sY",
-        "name": "Trailer",
-        "type": "Trailer",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2025-12-16T16:27:12.000Z"
-      },
-      {
-        "key": "Pxqhi7Sgvu8",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2025-12-11T14:00:46.000Z"
-      },
-      {
-        "key": "KakDfHhDKg0",
-        "name": "Interview with director Aidan Zamiri",
-        "type": "Featurette",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2026-02-20T11:54:33.000Z"
-      },
-      {
-        "key": "0wfpyt9Zc70",
-        "name": "All The Way For This?",
-        "type": "Clip",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2026-02-04T22:19:24.000Z"
-      },
-      {
-        "key": "e9PRb32vfsM",
-        "name": "Brat Card",
-        "type": "Clip",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2026-02-04T22:17:56.000Z"
-      },
-      {
-        "key": "bIk4DpJA104",
-        "name": "A. G. Cook - Residue (Official Video)",
-        "type": "Featurette",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2026-01-27T17:00:31.000Z"
-      },
-      {
-        "key": "0caeztSuBbs",
-        "name": "Teaser",
-        "type": "Teaser",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2025-11-21T20:49:01.000Z"
-      },
-      {
-        "key": "9-LlnenSEF4",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2025-11-20T14:00:29.000Z"
-      },
-      {
-        "key": "ey5YrCNH09g",
-        "name": "Coming 2026",
-        "type": "Teaser",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2025-10-27T14:00:58.000Z"
-      }
-    ]
-  },
-  {
     "id": "filme-velox-6c051b3f3eaab60ab19b74dbb0774b42",
     "title": "O Sentido da Vida",
     "originalTitle": "Soudain",
     "poster": "https://img.veloxtickets.com/content/titulos/evento/o-sentido-da-vida_97108_evento.webp?26122032",
-    "durationMinutes": 195,
+    "durationMinutes": 196,
     "classification": "14",
     "genres": [
       "Genérico",
@@ -5586,47 +5420,6 @@
     ]
   },
   {
-    "id": "filme-velox-82f7fb70c7a18e3ad1762ba6e1f3f490",
-    "title": "A Condessa Sangrenta",
-    "originalTitle": "Die Blutgräfin",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/a-condessa-sangrenta_100238_evento.webp?26120626",
-    "durationMinutes": 119,
-    "classification": "16",
-    "genres": [
-      "Thriller"
-    ],
-    "releaseDate": "2026-12-10",
-    "externalIds": {
-      "velox": "100238"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/a-condessa-sangrenta_100238_evento.webp?26120626",
-    "tmdbId": 1251608,
-    "imdbId": "tt28151657",
-    "tmdbOriginalTitle": "Die Blutgräfin",
-    "synopsis": "Décadas após seu misterioso desaparecimento, a Condessa Sangrenta ressurge na Viena dos dias atuais, onde reencontra sua fiel criada, Hermine, para procurar um livro perigoso, capaz de destruir todo o mal — inclusive todos os vampiros, assim como elas. As duas partem em uma caça ao tesouro pelos magníficos locais históricos da cidade e recrutam o melancólico sobrinho da condessa — um vampiro vegetariano chamado Bubi — e seu psicoterapeuta, enquanto ampliam as buscas até a região da Boêmia. Enquanto isso, uma dupla de vampirologistas e um inspetor de polícia seguem obstinadamente seus passos.",
-    "originalReleaseYear": 2026,
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/umVTLVc7sjLqEMClbkvIA2SjOLg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/9IdxfMvkZzO8wjnygz784OzaK03.jpg",
-    "score": 4,
-    "voteCount": 2,
-    "productionCountries": [
-      "AT",
-      "LU",
-      "DE"
-    ],
-    "isNational": false,
-    "tmdbVideos": [
-      {
-        "key": "jNG343pAJxI",
-        "name": "DIE BLUTGRÄFIN - TEASER",
-        "type": "Teaser",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2026-06-17T08:17:25.000Z"
-      }
-    ]
-  },
-  {
     "id": "filme-velox-858aaf0da213ac3071a9fe05272dbb9e",
     "title": "Talismã",
     "originalTitle": "Talismã",
@@ -5654,63 +5447,6 @@
     ],
     "isNational": true,
     "tmdbVideos": []
-  },
-  {
-    "id": "filme-velox-b91ad701216c338c7fa90e670de4dcf3",
-    "title": "NAZA",
-    "originalTitle": "NAZA",
-    "poster": "https://img.veloxtickets.com/content/titulos/evento/naza_95076_evento.webp?26090428",
-    "durationMinutes": 80,
-    "classification": "14",
-    "genres": [
-      "Documentario"
-    ],
-    "releaseDate": "2026-10-01",
-    "externalIds": {
-      "velox": "95076"
-    },
-    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/naza_95076_evento.webp?26090428",
-    "tmdbId": 1755291,
-    "imdbId": "tt44766123",
-    "tmdbOriginalTitle": "NAZA",
-    "synopsis": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
-    "originalReleaseYear": 2026,
-    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
-    "trailerUrl": "https://www.youtube.com/watch?v=40KW6knYMo4",
-    "score": 8.107,
-    "voteCount": 192,
-    "productionCountries": [
-      "US",
-      "GB"
-    ],
-    "isNational": false,
-    "tmdbVideos": [
-      {
-        "key": "40KW6knYMo4",
-        "name": "Exclusive Trailer [Subtitled]",
-        "type": "Trailer",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2026-09-25T14:46:09.000Z"
-      },
-      {
-        "key": "HgGR59tmy7U",
-        "name": "NAZA Introduction with Producers James Wilson and Harry Davies",
-        "type": "Featurette",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2026-09-29T00:37:01.000Z"
-      },
-      {
-        "key": "K-b4DxbhQmY",
-        "name": "Yuval Abraham and Rachel Szor on NAZA",
-        "type": "Featurette",
-        "official": true,
-        "language": "en",
-        "publishedAt": "2026-09-27T20:58:55.000Z"
-      }
-    ]
   },
   {
     "id": "filme-velox-c41558760f113acb5786eb5e72301c5c",
