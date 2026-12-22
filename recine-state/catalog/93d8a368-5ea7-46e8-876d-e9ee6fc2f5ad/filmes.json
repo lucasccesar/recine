@@ -501,6 +501,694 @@
     ]
   },
   {
+    "id": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6",
+    "title": "Angry Birds 3 - O Filme",
+    "originalTitle": "The Angry Birds Movie 3",
+    "durationMinutes": 98,
+    "releaseYear": 2026,
+    "genres": [
+      "Animação"
+    ],
+    "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/angry-birds-3-o-filme/3d1ceb34-47a7-4427-b4ee-eac2380e8939.webp",
+    "productionCountries": [
+      "FI",
+      "JP",
+      "US",
+      "IN",
+      "HK",
+      "GB"
+    ],
+    "isNational": false,
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=Sb028w-XGxs",
+    "providerPosterUrl": "https://ingresso-a.akamaihd.net/prd/img/movie/angry-birds-3-o-filme/3d1ceb34-47a7-4427-b4ee-eac2380e8939.webp",
+    "externalIds": {
+      "ingresso": "30652"
+    },
+    "tmdbId": 1300926,
+    "imdbId": "tt32557122",
+    "tmdbOriginalTitle": "The Angry Birds Movie 3",
+    "synopsis": "Acompanhe Red em uma aventura inédita que se tornará a mais importante de sua vida. O pássaro mais irritado do mundo terá que lidar com a paternidade ao mesmo tempo em que faz de tudo para salvar o mundo.",
+    "originalReleaseYear": 2026,
+    "tmdbOriginalReleaseDate": "2026-12-23",
+    "tmdbInternationalReleaseDate": "2026-12-10",
+    "tmdbBrazilianReleaseDate": "2027-01-01",
+    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/xiDH4CAZoyQTEjiCXdb5XYtLAGx.jpg",
+    "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+    "tmdbVideos": [
+      {
+        "key": "V92AbQih65s",
+        "name": "Trailer Oficial Dobrado",
+        "type": "Trailer",
+        "official": true,
+        "language": "pt",
+        "publishedAt": "2026-07-02T08:00:07.000Z"
+      },
+      {
+        "key": "FjYzudbOzlY",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-11-04T13:59:35.000Z"
+      },
+      {
+        "key": "a9DB_aUMzME",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-06-29T13:00:01.000Z"
+      },
+      {
+        "key": "R_nNJ36X5a8",
+        "name": "One Angry Family!",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-21T21:00:06.000Z"
+      },
+      {
+        "key": "5a_8BhilYjI",
+        "name": "Hatchlings Christmas",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-21T17:27:56.000Z"
+      },
+      {
+        "key": "D9HQfesZzuI",
+        "name": "Get Your Tickets Now",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-21T16:42:00.000Z"
+      },
+      {
+        "key": "z3Mh3oDS48g",
+        "name": "Too Much Paprika",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-21T13:00:06.000Z"
+      },
+      {
+        "key": "vJIEf5a8LSk",
+        "name": "Psalm West",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-21T11:29:56.000Z"
+      },
+      {
+        "key": "xsSM_pEgrrQ",
+        "name": "This Party Is Just Getting Started",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-21T07:00:08.000Z"
+      },
+      {
+        "key": "I9MymtFcXHA",
+        "name": "Its Race Time",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-20T16:00:14.000Z"
+      },
+      {
+        "key": "Ebal7zX3GdM",
+        "name": "No R-egg-rets",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-20T12:21:10.000Z"
+      },
+      {
+        "key": "9b5ri5cLoGA",
+        "name": "Angry Birds Movie 3 Birds in Real Life: Samuel Nails Every Impression!",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-20T07:00:24.000Z"
+      },
+      {
+        "key": "Kw4nnPOMBNw",
+        "name": "Let it Drop",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-19T22:00:06.000Z"
+      },
+      {
+        "key": "-LiDbVW1ohg",
+        "name": "Still time to get those presents delivered",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-19T19:00:37.000Z"
+      },
+      {
+        "key": "VbmwvpgXM98",
+        "name": "Lost Dad Alert",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-19T13:00:31.000Z"
+      },
+      {
+        "key": "Pqaj01Kd7D0",
+        "name": "Meet Salish Matter's Favorite Bird Family",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-19T10:00:11.000Z"
+      },
+      {
+        "key": "CHAAIgNXMII",
+        "name": "Funcle Time",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-19T05:00:19.000Z"
+      },
+      {
+        "key": "HCK_CwLoIXs",
+        "name": "Team Chuck vs. Team Sonic",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-18T22:00:24.000Z"
+      },
+      {
+        "key": "gh4CKLlL65M",
+        "name": "John and Red live parallel lives!",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-18T19:00:15.000Z"
+      },
+      {
+        "key": "IWgKKek48iU",
+        "name": "Bird Dazzled",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-18T17:52:08.000Z"
+      },
+      {
+        "key": "B6qkW_kxxz4",
+        "name": "Grab your flock and slingshot into summer with Angry Birds Movie 3 on Boxing Day!",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-18T03:48:14.000Z"
+      },
+      {
+        "key": "5vibv6n9Cvw",
+        "name": "Angry Birds Movie 3 characters just dropped on Roblox!",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-17T20:13:21.000Z"
+      },
+      {
+        "key": "Y7ceL3rjRoc",
+        "name": "Salish & Jordan, Challenge Accepted!",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-17T19:00:23.000Z"
+      },
+      {
+        "key": "Fun8px30sa4",
+        "name": "Red-dy or not, here we come. Jason Sudeikis is Red in The Angry Birds Movie 3",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-17T14:58:45.000Z"
+      },
+      {
+        "key": "pvapyGaiBR4",
+        "name": "Check off the list!",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-17T10:29:21.000Z"
+      },
+      {
+        "key": "vC53Edthf2M",
+        "name": "Comedy All-Star Cast",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-17T10:00:08.000Z"
+      },
+      {
+        "key": "HudiABH0pZg",
+        "name": "Salish Matter goes to Jingle Ball for ANGRY BIRDS 3!",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-17T06:17:22.000Z"
+      },
+      {
+        "key": "JAm95oehbzo",
+        "name": "Holiday Stress Season",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-16T22:00:06.000Z"
+      },
+      {
+        "key": "YOTqv3tU-JA",
+        "name": "Emma Myers, the real reason behind \"leave me alone!\" On the Red Carpet with Angry Birds 3",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-16T19:00:19.000Z"
+      },
+      {
+        "key": "LksrsHsOAj0",
+        "name": "Chuck's Fine Print",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-16T15:48:24.000Z"
+      },
+      {
+        "key": "IEo3_mRsj0s",
+        "name": "\"Guess Who?\"",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-16T10:52:20.000Z"
+      },
+      {
+        "key": "EjT0RNPT54A",
+        "name": "Your Whole Feed in One Movie!",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-16T04:00:10.000Z"
+      },
+      {
+        "key": "tlGS0sUfyNQ",
+        "name": "Who Isn’t in This Cast?",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-15T22:00:11.000Z"
+      },
+      {
+        "key": "5uRCePlB4s0",
+        "name": "Asking Walker Scobell some really tough questions on the Angry Birds 3 red carpet!",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-15T19:00:29.000Z"
+      },
+      {
+        "key": "aOTGqLisUlI",
+        "name": "An Olly Jolly Christmas Animated Short",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-15T15:00:13.000Z"
+      },
+      {
+        "key": "T3X0WMrtjRg",
+        "name": "LA Premiere",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-15T10:15:41.000Z"
+      },
+      {
+        "key": "ISgGkXNJmyE",
+        "name": "TV Spots: \"A Family Story Like No Other\"",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-14T23:33:44.000Z"
+      },
+      {
+        "key": "9UKjj4rmCmU",
+        "name": "Rachel Bloom talks motherhood, science & all things Silver on the red carpet of Angry Birds 3!",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-14T19:00:31.000Z"
+      },
+      {
+        "key": "jCpLSRpq46E",
+        "name": "Slingshot",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-14T18:32:45.000Z"
+      },
+      {
+        "key": "hL_AKDDbTO0",
+        "name": "The Whole Flock",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-13T20:15:05.000Z"
+      },
+      {
+        "key": "x5LpZ6GKMuI",
+        "name": "uh-oh",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-12T22:31:41.000Z"
+      },
+      {
+        "key": "E3BUnXmTTR4",
+        "name": "TV Spot: \"Hamazon Delivery on the way\"",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-12T22:00:27.000Z"
+      },
+      {
+        "key": "cNLfTeHekQU",
+        "name": "Rachel & Silver",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-12T18:00:32.000Z"
+      },
+      {
+        "key": "xV71p-lo-nE",
+        "name": "Photo Recreation",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-12T16:00:16.000Z"
+      },
+      {
+        "key": "oqiER86IrtI",
+        "name": "The Cast is Beak",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-12T14:00:31.000Z"
+      },
+      {
+        "key": "gKQpvTxASHI",
+        "name": "World’s Worst Foley Artists",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-12T10:00:35.000Z"
+      },
+      {
+        "key": "hfrKcodLrI4",
+        "name": "TV Spot: \"Dinner Time\"",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-12T10:00:14.000Z"
+      },
+      {
+        "key": "wySZu0wR_Ak",
+        "name": "TV Spot: “What’s your Coffee Order?”",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-12T10:00:12.000Z"
+      },
+      {
+        "key": "fjL059Hih1k",
+        "name": "TV Spot: \"Poker Night\"",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-11T22:00:25.000Z"
+      },
+      {
+        "key": "VjAzL_y1R-8",
+        "name": "We hit the red carpet for The Angry Birds Movie 3… and you won’t believe what happened!",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-11T21:08:20.000Z"
+      },
+      {
+        "key": "NC9qyg7VmjY",
+        "name": "Who doesn't love Fuzzy?",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-11T19:00:10.000Z"
+      },
+      {
+        "key": "wBlzj6bNXOk",
+        "name": "We Wish You An Angry Christmas",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-11T09:30:22.000Z"
+      },
+      {
+        "key": "i4ho3OhWlb0",
+        "name": "Gather the flock and get the hottest tickets in town.",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-11T05:04:30.000Z"
+      },
+      {
+        "key": "cEFrE7LcPHk",
+        "name": "These birdies are flinging onto your screens",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-11T01:00:05.000Z"
+      },
+      {
+        "key": "OgVjT7qb8JY",
+        "name": "Peeping and cheeping. Check out Maitreyi Ramakrishnan and Anna Cathcart in The Angry Birds Movie 3.",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-10T23:11:06.000Z"
+      },
+      {
+        "key": "nY3TNjlL1LA",
+        "name": "They’re all squawk",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-10T19:00:12.000Z"
+      },
+      {
+        "key": "ywq24BgVstM",
+        "name": "Straight from the birdie’s beak",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-10T15:00:17.000Z"
+      },
+      {
+        "key": "_loaTfWPHGI",
+        "name": "Get your tickets now! Get your tickets now!",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-10T07:00:05.000Z"
+      },
+      {
+        "key": "4CyVBLLv5ww",
+        "name": "TV Spot: \"Slay Queen\"",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-10T02:00:10.000Z"
+      },
+      {
+        "key": "T8APGokzXlo",
+        "name": "TV Spot: \"Explain it to me like I'm Stupid\"",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-09T23:00:09.000Z"
+      },
+      {
+        "key": "SbLr2tYodDs",
+        "name": "TV Spot: \"EGGstinct\"",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-09T20:00:11.000Z"
+      },
+      {
+        "key": "BVHm2fsS4lU",
+        "name": "Salish vs. Jordan: Let the slingshot battle begin!",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-09T17:59:04.000Z"
+      },
+      {
+        "key": "cQCBbaFfg8c",
+        "name": "The Whole Flock On Lock",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-09T10:20:47.000Z"
+      },
+      {
+        "key": "vyZRiJjEjMU",
+        "name": "You heard Mr Beast.",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-08T16:35:55.000Z"
+      },
+      {
+        "key": "k9DyzUtBlBU",
+        "name": "Get Your Tickets Now",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-08T11:33:43.000Z"
+      },
+      {
+        "key": "mYN4wg7Q3Ac",
+        "name": "Christmas Hatched Early",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-07T18:30:39.000Z"
+      },
+      {
+        "key": "nadvVwirR5U",
+        "name": "How it feels watching Angry Birds 3",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-05T09:30:30.000Z"
+      },
+      {
+        "key": "OUAR0aX5zCQ",
+        "name": "Meet The Flock Featurette",
+        "type": "Behind the Scenes",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-03T21:00:21.000Z"
+      },
+      {
+        "key": "i9EbLzWBuZI",
+        "name": "A mission to save their home",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-03T12:02:26.000Z"
+      },
+      {
+        "key": "C8TCYdGPJsY",
+        "name": "Things Are Heating Up",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-02T12:16:14.000Z"
+      },
+      {
+        "key": "_3p6zTWK0lg",
+        "name": "Painting Red From Angry Birds Movie 3",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-01T19:00:35.000Z"
+      },
+      {
+        "key": "n3EW_EUoXt8",
+        "name": "Tickets Out Now!",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-01T10:02:59.000Z"
+      },
+      {
+        "key": "LKPQpmImuLY",
+        "name": "MEET OLLY, a Bundle of Chaotic Energy!",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-11-29T19:00:12.000Z"
+      },
+      {
+        "key": "7obvY6n15UA",
+        "name": "Macy’s had a contingency plan. Ours was to wing it. Happy Thanksgiving from The Angry Birds Movie 3!",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-11-27T15:32:31.000Z"
+      },
+      {
+        "key": "csnQeEzDiv4",
+        "name": "Happy Thanksgiving from @salishmatter and our entire Angry Birds Movie 3 flock!",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-11-25T20:02:25.000Z"
+      },
+      {
+        "key": "upoeH59m7j4",
+        "name": "Skip the Turkey",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-11-24T18:38:23.000Z"
+      },
+      {
+        "key": "11rbSl96SZM",
+        "name": "Fuzzy is missing",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-11-19T12:00:38.000Z"
+      },
+      {
+        "key": "QRmKBY_OJkY",
+        "name": "Sneak Peek of JISOO's “Sun Showers” at the Kids’ Choice Awards",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-11-15T17:00:43.000Z"
+      },
+      {
+        "key": "wbK9N2rT0tI",
+        "name": "Trailer #2 Announcement",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-11-03T17:04:08.000Z"
+      },
+      {
+        "key": "XyAnyuypfSk",
+        "name": "Sneak peek at Psalm West recording!",
+        "type": "Behind the Scenes",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2025-11-20T18:00:08.000Z"
+      },
+      {
+        "key": "8_nX4qQU1Wc",
+        "name": "NOW IN PRODUCTION!",
+        "type": "Teaser",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2024-06-06T14:30:02.000Z"
+      }
+    ],
+    "score": 6,
+    "voteCount": 3
+  },
+  {
     "id": "filme-ingresso-756ca7728955a66bfdd9a515eff08078",
     "title": "Duna - Parte 3",
     "originalTitle": "Dune: Part Three",
@@ -4608,6 +5296,245 @@
         "language": "en",
         "publishedAt": "2026-09-07T00:30:04.000Z"
       }
+    ]
+  },
+  {
+    "id": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8",
+    "title": "O Covarde",
+    "originalTitle": "Coward",
+    "externalIds": {
+      "velox": "98088"
+    },
+    "tmdbId": 1437981,
+    "genres": [
+      "Drama"
+    ],
+    "poster": "https://img.veloxtickets.com/content/titulos/evento/o-covarde_98088_evento.webp?26113126",
+    "trailerUrl": "https://www.youtube.com/embed/hPZetCaYs3I?si=4hugI3JlAmdY4yLr&enablejsapi=1",
+    "durationMinutes": 128,
+    "classification": "16",
+    "releaseDate": "2026-12-31",
+    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/o-covarde_98088_evento.webp?26113126",
+    "imdbId": "tt39328391",
+    "tmdbOriginalTitle": "Les Braves",
+    "synopsis": "Em 1916, em plena Primeira Guerra Mundial, o jovem soldado belga Pierre é enviado para o brutal fronte de batalha das trincheiras. Para tentar manter a sanidade, ele decide juntar-se a uma trupe de teatro improvisada nos bastidores da linha inimiga. Lá, Pierre conhece Francis, o líder criativo do grupo, e os dois acabam desenvolvendo uma intensa e secreta história de amor.",
+    "originalReleaseYear": 2026,
+    "tmdbOriginalReleaseDate": "2026-10-21",
+    "tmdbInternationalReleaseDate": "2026-05-21",
+    "tmdbBrazilianReleaseDate": "2026-12-31",
+    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/pePsTAhnEc7w7jUU3lI7l1SNnN9.jpg",
+    "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/qy5ytiCeyR9uW5HsLDOFaOQ8yEr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
+    "tmdbVideos": [
+      {
+        "key": "T1SAZTIZnrQ",
+        "name": "Coward - Official Trailer",
+        "type": "Trailer",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-10-21T20:41:56.000Z"
+      },
+      {
+        "key": "wF_pSyIW8I0",
+        "name": "Official Trailer [Subtitled]",
+        "type": "Trailer",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-10-21T12:00:29.000Z"
+      },
+      {
+        "key": "zELcqKfRKOI",
+        "name": "COWARD trailer | BFI London Film Festival 2026 – 7-18 October",
+        "type": "Trailer",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-09-07T08:34:38.000Z"
+      },
+      {
+        "key": "OLE3mUSpf_Y",
+        "name": "Official Clip [Subtitled]",
+        "type": "Clip",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-05-17T09:07:45.000Z"
+      }
+    ],
+    "score": 7.5,
+    "voteCount": 38,
+    "productionCountries": [
+      "BE",
+      "FR",
+      "NL",
+      "GB"
+    ],
+    "isNational": false
+  },
+  {
+    "id": "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72",
+    "title": "Tigre De Papel",
+    "originalTitle": "Paper Tiger",
+    "externalIds": {
+      "velox": "100298",
+      "ingresso": "33284"
+    },
+    "tmdbId": 1381273,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Suspense",
+      "Thriller",
+      "Policial"
+    ],
+    "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/tigre-de-papel/d6d9c2e0-508d-4660-abc9-c41c01bef581.webp",
+    "trailerUrl": "https://www.youtube.com/watch?v=ozPsIFCOloc",
+    "durationMinutes": 115,
+    "classification": "14",
+    "releaseDate": "2027-01-07",
+    "providerPosterUrl": "https://ingresso-a.akamaihd.net/prd/img/movie/tigre-de-papel/d6d9c2e0-508d-4660-abc9-c41c01bef581.webp",
+    "releaseYear": 2026,
+    "backdrop": "https://ingresso-a.akamaihd.net/prd/img/movie/tigre-de-papel/c52a3267-3db9-452c-b4fa-befd45515f77.webp",
+    "aliasIds": [
+      "filme-ingresso-b1bf001127a9c63a3f4dd8c0e7d7ccce"
+    ],
+    "isNational": true,
+    "imdbId": "tt34385689",
+    "tmdbOriginalTitle": "Paper Tiger",
+    "synopsis": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio boa demais para ser verdade, os dois se envolvem com o perigoso mundo da máfia russa, e os laços familiares começam a se romper, com consequências que mudam suas vidas para sempre.",
+    "originalReleaseYear": 2026,
+    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
+    "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+    "tmdbVideos": [
+      {
+        "key": "dUxQ3ltEEwU",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-11-24T19:31:46.000Z"
+      },
+      {
+        "key": "MLwTyQOhBkw",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-09-22T16:00:25.000Z"
+      },
+      {
+        "key": "RQyhX0FxBs8",
+        "name": "James Gray on Paper Tiger | FLC Luminaries",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-11T21:19:10.000Z"
+      },
+      {
+        "key": "yBbTkmtA7us",
+        "name": "Red Carpet with Adam Driver, Scarlett Johansson & James Gray",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-12-03T15:07:48.000Z"
+      },
+      {
+        "key": "u4ZV4hDVwaI",
+        "name": "PAPER TIGER with director James Gray and Richard Linklater in conversation",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-11-19T22:08:23.000Z"
+      },
+      {
+        "key": "UZC4qOE8t-E",
+        "name": "Meet Gary Featurette",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-11-09T18:20:55.000Z"
+      },
+      {
+        "key": "kcve5gHuyHM",
+        "name": "James Gray Introduces Paper Tiger at the 64th New York Film Festival",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-11-09T13:00:29.000Z"
+      },
+      {
+        "key": "t0M-GFEN9rg",
+        "name": "Meet Irwin Featurette",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-11-04T22:50:38.000Z"
+      },
+      {
+        "key": "Kd_5EBhTfjo",
+        "name": "First Look Featurette",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-10-26T15:14:50.000Z"
+      },
+      {
+        "key": "nvqV8_RdbI0",
+        "name": "Scarlett Johansson on reuniting with Adam Driver 7 years after Marriage Story",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-10-11T13:15:14.000Z"
+      },
+      {
+        "key": "0GhwDgzagnY",
+        "name": "Adam Driver admires James Gray’s work on the LFF carpet for Paper Tiger",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-10-11T07:45:40.000Z"
+      },
+      {
+        "key": "WlRGvd7VdWE",
+        "name": "James Gray Introduces Paper Tiger at the 64th New York Film Festival",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-09-27T11:01:09.000Z"
+      },
+      {
+        "key": "Ey0ECU81Tcg",
+        "name": "Scarlett Johansson, Adam Driver, Miles Teller, and James Gray on Paper Tiger",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-09-26T20:13:03.000Z"
+      },
+      {
+        "key": "h9VJPhTrhDs",
+        "name": "James Gray, Adam Driver, and Miles Teller on Paper Tiger",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-09-25T19:53:16.000Z"
+      },
+      {
+        "key": "ldCb77jXIsM",
+        "name": "Official Teaser Trailer",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-08-10T16:00:22.000Z"
+      }
+    ],
+    "score": 6.976,
+    "voteCount": 84,
+    "productionCountries": [
+      "US",
+      "BR",
+      "IT",
+      "FR",
+      "CY",
+      "GB",
+      "QA"
     ]
   },
   {

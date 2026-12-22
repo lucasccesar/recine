@@ -110,6 +110,15 @@
     "tmdbId": 1260263
   },
   {
+    "id": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6",
+    "title": "Angry Birds 3 - O Filme",
+    "originalTitle": "The Angry Birds Movie 3",
+    "externalIds": {
+      "ingresso": "30652"
+    },
+    "tmdbId": 1300926
+  },
+  {
     "id": "filme-ingresso-756ca7728955a66bfdd9a515eff08078",
     "aliasIds": [
       "filme-velox-a2035e7fe9355bdc67f309556e057a77"
@@ -432,9 +441,13 @@
   },
   {
     "id": "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72",
-    "title": "Tigre de papel",
+    "aliasIds": [
+      "filme-ingresso-b1bf001127a9c63a3f4dd8c0e7d7ccce"
+    ],
+    "title": "Tigre De Papel",
     "originalTitle": "Paper Tiger",
     "externalIds": {
+      "ingresso": "33284",
       "velox": "100298"
     },
     "tmdbId": 1381273
