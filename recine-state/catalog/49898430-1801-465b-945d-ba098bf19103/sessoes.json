@@ -1,1570 +1,5 @@
 [
   {
-    "id": "velox-9214f8ce0719b751d745f95802e68863",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2026-12-22",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2026-12-22T16:40:00.000Z",
-    "language": "nacional",
-    "attributes": [
-      "Nacional",
-      "NAC",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-e0042e830ec6a7b81fa45e11ec68821d"
-  },
-  {
-    "id": "velox-fb7b33b82e87f3231933d3b12bc48978",
-    "externalRoomId": "RSVS02",
-    "programmingDate": "2026-12-22",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 02",
-    "startsAt": "2026-12-22T17:10:00.000Z",
-    "language": "dublado",
-    "attributes": [
-      "Dublado",
-      "DUB",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-a9c896fe236820c4fcc77720b94fea3f",
-    "externalRoomId": "RSVS01",
-    "programmingDate": "2026-12-22",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 01",
-    "startsAt": "2026-12-22T17:30:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-8b6f2b47fbb1002cc87f14a5ecc48e19",
-    "externalRoomId": "RSVS04",
-    "programmingDate": "2026-12-22",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 04",
-    "startsAt": "2026-12-22T17:40:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "velox-f4b215bb4e60e9b3f4928304d56eec1d",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2026-12-22",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2026-12-22T18:30:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-55948c6096be1b350671c53490b1a8a6"
-  },
-  {
-    "id": "velox-c9f3303666dcf5c4634a80ba1e7839e6",
-    "externalRoomId": "RSVS02",
-    "programmingDate": "2026-12-22",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 02",
-    "startsAt": "2026-12-22T20:30:00.000Z",
-    "language": "dublado",
-    "attributes": [
-      "Dublado",
-      "DUB",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-4bb4a2317478d41bf0d9482664bbf866",
-    "externalRoomId": "RSVS04",
-    "programmingDate": "2026-12-22",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 04",
-    "startsAt": "2026-12-22T20:40:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "velox-a2a322055032f6967efa454c34afc0d8",
-    "externalRoomId": "RSVS01",
-    "programmingDate": "2026-12-22",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 01",
-    "startsAt": "2026-12-22T20:50:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-780bc0bad5224ead0e2902cb35b8215f",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2026-12-22",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2026-12-22T21:00:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-2c184b3f5e00bf583c8ff61327618867"
-  },
-  {
-    "id": "ingresso-e6a5d6182dbf5002f6ad66f31c77b946",
-    "externalId": "87237519",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 11",
-    "startsAt": "2026-12-22T22:00:00.000Z",
-    "language": "legendado",
-    "format": "3D",
-    "attributes": [
-      "3D",
-      "Legendado",
-      "LEG"
-    ],
-    "price": 47.88,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87237519&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-342ce7c3e7f9bd0dff7bd9799adf951d",
-    "externalId": "87246996",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 5",
-    "startsAt": "2026-12-22T22:05:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87246996&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-6fd220931c2c388015b7a1a7471c5cf5",
-    "externalId": "87169924",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 10",
-    "startsAt": "2026-12-22T22:05:00.000Z",
-    "language": "dublado",
-    "format": "XPLUS",
-    "formats": [
-      "3D",
-      "XPLUS"
-    ],
-    "attributes": [
-      "3D",
-      "XPLUS",
-      "Dublado",
-      "DUB"
-    ],
-    "price": 44.46,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87169924&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-bb3a7cb5c8b1689264d2079f0d4f2ffc",
-    "externalId": "87336521",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 8",
-    "startsAt": "2026-12-22T22:05:00.000Z",
-    "language": "dublado",
-    "format": "Infinity Vision",
-    "attributes": [
-      "Infinity Vision",
-      "Dublado",
-      "INFINITY VISION",
-      "DUB"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87336521&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-349c02e69abc8214813dad0fda4bde3e",
-    "externalId": "87970636",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Bradesco Prime 1",
-    "startsAt": "2026-12-22T22:10:00.000Z",
-    "language": "legendado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Legendado",
-      "VIP",
-      "LEG"
-    ],
-    "price": 71.81,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970636&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-3f93132ed21999b3b598c8ea0f67000d",
-    "externalId": "87245088",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 4",
-    "startsAt": "2026-12-22T22:20:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "formats": [
-      "3D",
-      "VIP"
-    ],
-    "attributes": [
-      "3D",
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 70.67,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87245088&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-13ff79899ab577fb5f3f2570f5b1790b",
-    "externalId": "87977785",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 9",
-    "startsAt": "2026-12-22T22:25:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87977785&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-95c32da277af8a2353878c15ce29e97a"
-  },
-  {
-    "id": "ingresso-159a618530afd3d30391bcb48e8ba70b",
-    "externalId": "87242350",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 9",
-    "startsAt": "2026-12-22T22:30:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242350&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-6e6224f3f44e9f94c52d8427e5936836",
-    "externalId": "87883381",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-22T22:30:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 41.04,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87883381&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-980c3e4212257b5838f296fa6f3e9033",
-    "externalId": "87242933",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 4",
-    "startsAt": "2026-12-22T22:50:00.000Z",
-    "language": "dublado",
-    "format": "3D",
-    "attributes": [
-      "3D",
-      "Dublado",
-      "DUB"
-    ],
-    "price": 47.88,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242933&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-c9714c6be989121ff400c0ab83cf75a2",
-    "externalId": "87883393",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 2",
-    "startsAt": "2026-12-22T22:50:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 41.04,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87883393&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-fcb6d20ae87cda994e8c63a1ca22c257",
-    "externalId": "87991184",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 5",
-    "startsAt": "2026-12-22T23:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87991184&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-38bae3da09f39e1683e747ab1fdf4270",
-    "externalId": "87413859",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 6",
-    "startsAt": "2026-12-22T23:20:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 41.04,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87413859&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-4bc2fb37fadcbe2b8b40fadbb39f0ca8",
-    "externalId": "87245028",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-22T23:20:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87245028&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-a085f0ce36a02822214b5053647b8d6d",
-    "externalId": "87238978",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 5",
-    "startsAt": "2026-12-22T23:20:00.000Z",
-    "language": "dublado",
-    "format": "3D",
-    "attributes": [
-      "3D",
-      "Dublado",
-      "DUB"
-    ],
-    "price": 45.6,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87238978&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-bee0cb8f152e4c3e12b9448df103a449",
-    "externalId": "87245602",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 5",
-    "startsAt": "2026-12-22T23:20:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87245602&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-cf04ac6eb19d9eb9e42ccdfa6de2fc7c",
-    "externalId": "87416638",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-22T23:20:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "D-Box",
-      "Legendado",
-      "D-BOX",
-      "LEG"
-    ],
-    "price": 58.13,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87416638&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-b59ee1b6ce66db7a56c95448e8d65d45",
-    "externalId": "87242447",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 10",
-    "startsAt": "2026-12-22T23:30:00.000Z",
-    "language": "dublado",
-    "format": "3D",
-    "attributes": [
-      "3D",
-      "Dublado",
-      "DUB"
-    ],
-    "price": 47.88,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242447&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-1b487e14bdd78765c3a8a0aa15c00ad4",
-    "externalId": "87238570",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 4",
-    "startsAt": "2026-12-22T23:40:00.000Z",
-    "language": "dublado",
-    "format": "3D",
-    "attributes": [
-      "3D",
-      "Dublado",
-      "DUB"
-    ],
-    "price": 45.6,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87238570&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-3d20bc7a6bd454635da5634c8cc83925",
-    "externalId": "11f1f7e849530edf80e69ae9bbbc5a12",
-    "externalRoomId": "RSVS04",
-    "programmingDate": "2026-12-22",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 04",
-    "startsAt": "2026-12-22T23:40:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "disponivel",
-    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Duna-Parte-3/PMC-Moviemax-Rosa-e-Silva/2026-12-22/11f1f7e849530edf80e69ae9bbbc5a12",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-762c8512d64287a4fd4d88448f49ce38",
-    "externalId": "87168651",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 12",
-    "startsAt": "2026-12-22T23:45:00.000Z",
-    "language": "legendado",
-    "format": "XD",
-    "formats": [
-      "3D",
-      "XD",
-      "Infinity Vision"
-    ],
-    "attributes": [
-      "3D",
-      "XD",
-      "D-Box",
-      "Infinity Vision",
-      "Legendado",
-      "D-BOX",
-      "INFINITY VISION",
-      "LEG"
-    ],
-    "price": 82.07,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87168651&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-1d71a5727d6926ac503b7b25ba0ba154",
-    "externalId": "87336547",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-22T23:50:00.000Z",
-    "language": "legendado",
-    "format": "Infinity Vision",
-    "attributes": [
-      "Infinity Vision",
-      "Legendado",
-      "INFINITY VISION",
-      "LEG"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87336547&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-a1ee67f46f92a8d6f436a029c988445e",
-    "externalId": "87247021",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-22T23:50:00.000Z",
-    "language": "dublado",
-    "format": "3D",
-    "attributes": [
-      "3D",
-      "Dublado",
-      "DUB"
-    ],
-    "price": 44.46,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87247021&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-d3b0b1d4caab0690ba7283a9f7ab4b29",
-    "externalId": "87245632",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 1",
-    "startsAt": "2026-12-22T23:50:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87245632&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-3ab4af3aa134b9beba334fbe6516935d",
-    "externalId": "11f1f7e849530ee380e69ae9bbbc5a12",
-    "externalRoomId": "RSVS02",
-    "programmingDate": "2026-12-22",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 02",
-    "startsAt": "2026-12-22T23:50:00.000Z",
-    "language": "dublado",
-    "attributes": [
-      "Dublado",
-      "DUB",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "disponivel",
-    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Vingadores-Doutor-Destino/PMC-Moviemax-Rosa-e-Silva/2026-12-22/11f1f7e849530ee380e69ae9bbbc5a12",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-0266cec4301aebcbe146a0946a1d60ee",
-    "externalId": "87883329",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 1",
-    "startsAt": "2026-12-23T00:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 41.04,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87883329&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-85d8ef73fda86c5485f1716e5b8dec26",
-    "externalId": "87242191",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 8",
-    "startsAt": "2026-12-23T00:10:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242191&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-a6e2c353c51d052a78f2a79c3c90c803",
-    "externalId": "87487763",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 1",
-    "startsAt": "2026-12-23T00:10:00.000Z",
-    "language": "legendado",
-    "format": "IMAX",
-    "attributes": [
-      "IMAX",
-      "Legendado",
-      "LEG"
-    ],
-    "price": 50.16,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487763&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-b544236e000ef88dd1a3716bca1fff5b",
-    "externalId": "87950606",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 6",
-    "startsAt": "2026-12-23T00:10:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950606&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-69f5ce6f8367624bdb9604550f97fe7f",
-    "externalId": "11f1f7e849530ee780e69ae9bbbc5a12",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2026-12-22",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2026-12-23T00:10:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "disponivel",
-    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Tudo-Pode-Ser-Visto/PMC-Moviemax-Rosa-e-Silva/2026-12-22/11f1f7e849530ee780e69ae9bbbc5a12",
-    "movieId": "filme-velox-2c184b3f5e00bf583c8ff61327618867"
-  },
-  {
-    "id": "velox-f18566bb5f33f36d57555a344bfac684",
-    "externalId": "11f1bdce0efc81fd80e69ae9bbbc5a12",
-    "externalRoomId": "RSVS01",
-    "programmingDate": "2026-12-22",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 01",
-    "startsAt": "2026-12-23T00:10:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "disponivel",
-    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Vingadores-Doutor-Destino/PMC-Moviemax-Rosa-e-Silva/2026-12-22/11f1bdce0efc81fd80e69ae9bbbc5a12",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-86f0d3e9e637a9571d234b5c4c274f8d",
-    "externalId": "87245055",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 1",
-    "startsAt": "2026-12-23T00:20:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87245055&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-19903db9b5a3c46cc292295caf83c679",
-    "externalId": "87246999",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 4",
-    "startsAt": "2026-12-23T00:30:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87246999&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-41a801aef6250aac7ba8bacf0423be1d",
-    "externalId": "87970620",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 6",
-    "startsAt": "2026-12-23T00:30:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970620&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-43994aaa01db20f59297405a9b2292a4",
-    "externalId": "87170007",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 9",
-    "startsAt": "2026-12-23T00:30:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87170007&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-69e948923dbf535468d09c8e322825f4",
-    "externalId": "87487790",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-23T00:40:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87487790&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-69faef0842acde9a436ee89efddf8fc3",
-    "externalId": "87950777",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 2",
-    "startsAt": "2026-12-23T00:40:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950777&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-80fa409dc715184def813172273aa78b",
-    "externalId": "87486339",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 4",
-    "startsAt": "2026-12-23T00:40:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486339&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-d425740e19362164ee1040d3cf6cb7d5",
-    "externalId": "87486766",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 2",
-    "startsAt": "2026-12-23T00:40:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87486766&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-54a7c17187104b98754c7fe01a070db1",
-    "externalId": "87970618",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 5",
-    "startsAt": "2026-12-23T00:45:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970618&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-c80d3301608d2b464ee7cc877c93832c",
-    "externalId": "87336914",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 2",
-    "startsAt": "2026-12-23T00:45:00.000Z",
-    "language": "legendado",
-    "format": "Infinity Vision",
-    "attributes": [
-      "Infinity Vision",
-      "Legendado",
-      "INFINITY VISION",
-      "LEG"
-    ],
-    "price": 66.11,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87336914&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-0fce3f3a9fc559dc77c6a1adf5c9dee4",
-    "externalId": "87950623",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 2",
-    "startsAt": "2026-12-23T01:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950623&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-5c5509b1d38df9343582dc560049d2dd",
-    "externalId": "87970615",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-23T01:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970615&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-666aaba8edf50792c7967a4cd93fc44b",
-    "externalId": "87973974",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-23T01:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87973974&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
-  },
-  {
-    "id": "ingresso-9ddb235f28dd49138e6af1221beb82bd",
-    "externalId": "87245027",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 10",
-    "startsAt": "2026-12-23T01:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87245027&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-b0d9c82ba168a0eb60f49ccf642ecb5d",
-    "externalId": "87242718",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Bradesco Prime 2",
-    "startsAt": "2026-12-23T01:00:00.000Z",
-    "language": "legendado",
-    "format": "VIP",
-    "formats": [
-      "VIP",
-      "3D"
-    ],
-    "attributes": [
-      "Vip",
-      "3D",
-      "Legendado",
-      "VIP",
-      "LEG"
-    ],
-    "price": 79.79,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242718&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-a259250c86150161819f1d0600dd74dc",
-    "externalId": "87991271",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 9",
-    "startsAt": "2026-12-23T01:05:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87991271&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-4ede5a12cd4ae01500921ec7d1105e54",
-    "externalId": "87245842",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 5",
-    "startsAt": "2026-12-23T01:30:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 37.62,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87245842&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-570321052cce285c6273f87966d2872a",
-    "externalId": "87237518",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 11",
-    "startsAt": "2026-12-23T01:30:00.000Z",
-    "language": "legendado",
-    "format": "3D",
-    "attributes": [
-      "3D",
-      "Legendado",
-      "LEG"
-    ],
-    "price": 47.88,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87237518&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-b8570f4eb8c4accb0d1e5b426b9daa30",
-    "externalId": "87169921",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 10",
-    "startsAt": "2026-12-23T01:30:00.000Z",
-    "language": "dublado",
-    "format": "XPLUS",
-    "formats": [
-      "3D",
-      "XPLUS"
-    ],
-    "attributes": [
-      "3D",
-      "XPLUS",
-      "Dublado",
-      "DUB"
-    ],
-    "price": 44.46,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87169921&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-dc9194e99a9daa04cb9b222e329c6035",
-    "externalId": "87336539",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 8",
-    "startsAt": "2026-12-23T01:30:00.000Z",
-    "language": "dublado",
-    "format": "Infinity Vision",
-    "attributes": [
-      "Infinity Vision",
-      "Dublado",
-      "INFINITY VISION",
-      "DUB"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87336539&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-8ba741e7c9020d8cd385b0928b43b148",
-    "externalId": "87970638",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Bradesco Prime 1",
-    "startsAt": "2026-12-23T01:40:00.000Z",
-    "language": "legendado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Legendado",
-      "VIP",
-      "LEG"
-    ],
-    "price": 71.81,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970638&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-447fcefd35d996cbba5a0f18da705dd5",
-    "externalId": "87970627",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 9",
-    "startsAt": "2026-12-23T01:50:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970627&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-544e3974d71baf5817e3e14788af497d",
-    "externalId": "87242761",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 4",
-    "startsAt": "2026-12-23T02:20:00.000Z",
-    "language": "dublado",
-    "format": "3D",
-    "attributes": [
-      "3D",
-      "Dublado",
-      "DUB"
-    ],
-    "price": 47.88,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87242761&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-96f4452e0d1c4e2e2db585cb2b595850",
-    "externalId": "87970628",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 10",
-    "startsAt": "2026-12-23T02:40:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970628&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
-  },
-  {
-    "id": "ingresso-6f33c00f77320c97c9219295cb4ccde2",
-    "externalId": "87970501",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 12",
-    "startsAt": "2026-12-23T02:55:00.000Z",
-    "language": "legendado",
-    "format": "XD",
-    "attributes": [
-      "XD",
-      "Legendado",
-      "LEG"
-    ],
-    "price": 50.16,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970501&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-95c32da277af8a2353878c15ce29e97a"
-  },
-  {
-    "id": "ingresso-9c0e996643978b0df9f609f1a9836194",
-    "externalId": "87970466",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-22",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-23T02:55:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 38.76,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970466&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
-  },
-  {
-    "id": "ingresso-7d9872e5e4d8b093013dfaa4f76002b0",
-    "externalId": "87970648",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-23",
-    "auditorium": "Sala 4",
-    "startsAt": "2026-12-23T13:15:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 43.32,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970648&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
-  },
-  {
-    "id": "ingresso-d002cb54b9de26ea5e130b6ebc0c3c72",
-    "externalId": "87168503",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-23",
-    "auditorium": "Sala 12",
-    "startsAt": "2026-12-23T13:15:00.000Z",
-    "language": "dublado",
-    "format": "XD",
-    "formats": [
-      "3D",
-      "XD",
-      "Infinity Vision"
-    ],
-    "attributes": [
-      "3D",
-      "XD",
-      "D-Box",
-      "Infinity Vision",
-      "Dublado",
-      "D-BOX",
-      "INFINITY VISION",
-      "DUB"
-    ],
-    "price": 91.19,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87168503&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-a308a55310666c4e9ae26b39e70ae3b7",
-    "externalId": "87970644",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-23",
-    "auditorium": "Sala 9",
-    "startsAt": "2026-12-23T13:20:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 34.2,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970644&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=shrek-25-aniversario",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-770f10f8445a5eb8819b498aa9e37246"
-  },
-  {
-    "id": "ingresso-9cbbcef8535457816a5ebc4f9fd3faa8",
-    "externalId": "87970489",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-23",
-    "auditorium": "Sala 3",
-    "startsAt": "2026-12-23T13:25:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 43.32,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970489&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
-  },
-  {
-    "id": "ingresso-a38f40a4f494e095b6f0441bf1664eac",
-    "externalId": "87970649",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-23",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-23T13:30:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 43.32,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87970649&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-5ea465cac29915e173bcb1bac5f094b9",
-    "externalId": "87879051",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-23",
-    "auditorium": "Sala 8",
-    "startsAt": "2026-12-23T13:40:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 43.32,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87879051&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
     "id": "ingresso-4a263449e0c57075c68368b5d5476228",
     "externalId": "87970611",
     "source": "ingresso",
@@ -2562,6 +997,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-67fbfc94d420e198906f431fd52e63fa",
+    "externalId": "87950676",
+    "source": "ingresso",
+    "cinemaId": "uci-shopping-recife",
+    "programmingDate": "2026-12-23",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-23T17:50:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 38.76,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87950676&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-a6aec542b762755b00acd997c3c87f91",
     "externalId": "87950620",
     "source": "ingresso",
@@ -3075,6 +1532,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-60ebc1c043f5c4e51e91bce1ce701218",
+    "externalId": "88011258",
+    "source": "ingresso",
+    "cinemaId": "uci-shopping-recife",
+    "programmingDate": "2026-12-23",
+    "auditorium": "Sala 9",
+    "startsAt": "2026-12-23T19:40:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 38.76,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88011258&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-b8a43de9ec16c5f75838a0941ab37993",
@@ -4008,6 +2487,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-19038361916a8ff672b78bfcd928f6f6",
+    "externalId": "87977789",
+    "source": "ingresso",
+    "cinemaId": "uci-shopping-recife",
+    "programmingDate": "2026-12-23",
+    "auditorium": "Sala 9",
+    "startsAt": "2026-12-23T22:40:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 38.76,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87977789&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-95c32da277af8a2353878c15ce29e97a"
+  },
+  {
     "id": "ingresso-506f37b43b35841faf86b1898bb203dc",
     "externalId": "87242542",
     "source": "ingresso",
@@ -4843,6 +3344,28 @@
     "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
   },
   {
+    "id": "ingresso-7f368666206a80a9c52714c701720a64",
+    "externalId": "88011343",
+    "source": "ingresso",
+    "cinemaId": "uci-shopping-recife",
+    "programmingDate": "2026-12-23",
+    "auditorium": "Sala 9",
+    "startsAt": "2026-12-24T01:20:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 38.76,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88011343&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-706ce7894bf76f4560bf60a538ed2f9a",
     "externalId": "87170054",
     "source": "ingresso",
@@ -5428,6 +3951,27 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-14864cee8132613417c5615e54fe3127",
+    "externalId": "88012712",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-24",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-24T16:00:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012712&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-51dccd509a9ed8fb24a232c16cf0b7b6",
     "externalId": "87989063",
     "source": "ingresso",
@@ -5558,6 +4102,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-174e6805d6a1f58c00708af10e6b659d",
+    "externalId": "88012871",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-24",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-24T16:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012871&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-fa67e06d5e0002bbc4ca6ad8b11c8e35",
     "externalId": "88004150",
     "source": "ingresso",
@@ -5622,6 +4188,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-61f344b379337eef5965f1401d7853fc",
+    "externalId": "88012604",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-24",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-24T16:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012604&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-cb825bd77872fe9f3ad59df72fba91e7",
@@ -6725,6 +5313,28 @@
     "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
+    "id": "ingresso-2034aa6ab24937679814f6289444af1c",
+    "externalId": "88012857",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-25T17:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012857&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
     "id": "ingresso-f623a112d5b44301bde700d290b2a796",
     "externalId": "87989169",
     "source": "ingresso",
@@ -6996,6 +5606,27 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-57b6ce60d8a5afbb65727b1e0de8d75b",
+    "externalId": "88012612",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-25T18:20:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012612&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-898967f37e661fedc548127302a3caed",
     "externalId": "87989179",
     "source": "ingresso",
@@ -7040,6 +5671,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-fb8b5814c5e318058b75b93e4f306003",
+    "externalId": "88014767",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-25T18:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 36.48,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014767&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
     "id": "ingresso-4abeae2d44fa252c19506998bd02e790",
     "externalId": "87985624",
     "source": "ingresso",
@@ -7079,6 +5732,28 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87989066&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-d1adcd47140958c1535f355946180ce3",
+    "externalId": "88012866",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-25T18:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012866&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -7361,6 +6036,28 @@
     ],
     "price": 88.91,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87969217&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-9b2cbfe29b60aca8ef270be8c63a64e4",
+    "externalId": "88012608",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-25T20:05:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012608&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -7925,6 +6622,27 @@
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
+    "id": "ingresso-735163783d06d6e8ef3dddb4e5696c1b",
+    "externalId": "88012867",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-25T21:25:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012867&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "velox-252383191b60083973c47a8293abbc2e",
     "externalId": "11f1fd75f8b2213f80e69ae9bbbc5a12",
     "externalRoomId": "RSVS03",
@@ -7967,6 +6685,28 @@
     ],
     "price": 116.27,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334013&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-b0519c2a087f8f6ead47d0f5ee491d30",
+    "externalId": "88014794",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-25T21:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 36.48,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014794&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -8053,6 +6793,28 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87989182&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-b78d259f6e5d547a6e05385994d8356a",
+    "externalId": "88012869",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-25T21:50:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012869&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -8296,6 +7058,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-e830fa99da800f328fe1bdf7371d840c",
+    "externalId": "88012719",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-25T23:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012719&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-057dedf6c039b25da12e41f9da74c610",
@@ -8922,6 +7706,27 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-d64c37c456eec0e8ed983e0d1c3c6048",
+    "externalId": "88012670",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-26T00:30:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012670&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-f1909442a5f7658b77c6ce8bd326afda",
     "externalId": "88004323",
     "source": "ingresso",
@@ -9007,6 +7812,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-e73c9ca9a57b89d36ca99ee068136e7a",
+    "externalId": "88012666",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-25",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-26T00:55:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012666&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-0684daa59c06585a56318c63ddadf842",
@@ -9282,6 +8109,27 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-f94ac64c3ae1a324dc3ecd572a8a9f47",
+    "externalId": "88012718",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-26T14:00:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012718&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-b1886f3b50202ae710ba8c630b9481f5",
     "externalId": "88004072",
     "source": "ingresso",
@@ -9397,6 +8245,50 @@
     ],
     "price": 93.47,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87990357&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-a2c363ec383a240a306e95e835d56a07",
+    "externalId": "88014788",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-26T15:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 36.48,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014788&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-b4794f168cf10d8072cec415f528ec60",
+    "externalId": "88012859",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-26T15:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012859&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -9666,6 +8558,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-ef4dff175b88519b9212aff331a15ab6",
+    "externalId": "88014807",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-26T16:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 36.48,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014807&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
     "id": "ingresso-2841bf93def56fd6054afd9272c74509",
     "externalId": "88004286",
     "source": "ingresso",
@@ -9710,6 +8624,28 @@
     "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
+    "id": "ingresso-8d439d1923d93859f1331c4328f6085d",
+    "externalId": "88012829",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-26T16:15:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012829&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
     "id": "ingresso-f8784771a8501a8d1387e4f411de00de",
     "externalId": "87989122",
     "source": "ingresso",
@@ -9730,6 +8666,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-a45f877b797f1be714a75aceaf9bef42",
+    "externalId": "88014930",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-26T16:20:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 36.48,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014930&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
   },
   {
     "id": "ingresso-2fb19c7319faf270c444f615beae65d5",
@@ -9939,6 +8897,27 @@
     ],
     "price": 36.48,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87883918&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-00820cf5497f79119e837e3c1fd83311",
+    "externalId": "88012833",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-26T17:05:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012833&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -10381,6 +9360,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-dab2f484adef4048d04bf940dae75bdf",
+    "externalId": "88012873",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-26T18:05:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012873&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-b58f8ffe0321662a9937a6c88bee1780",
     "externalId": "87985917",
     "source": "ingresso",
@@ -10442,6 +9443,28 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334014&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-09af675674460a8a9beb7f854ee388c5",
+    "externalId": "88012693",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-26T18:35:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012693&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -10600,6 +9623,28 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/PMC-Moviemax-Rosa-e-Silva/2026-12-26/11f1fd75f8b221a180e69ae9bbbc5a12",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
+  },
+  {
+    "id": "ingresso-89fda4660790986b46821fab9544dac2",
+    "externalId": "88014818",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-26T19:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 36.48,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014818&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-71ca7c2a034174b24cb5490c57a1ed1f",
@@ -10843,6 +9888,27 @@
     ],
     "price": 88.91,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87989961&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-29a4662dcdad78f04693a396adb33b65",
+    "externalId": "88012858",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-26T20:10:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012858&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -11295,6 +10361,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-03b9f6339f3bf5d3723eb6b36a69a6b9",
+    "externalId": "88012778",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-26T21:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012778&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-eb62ac85be27a5cf934ded353162bfed",
     "externalId": "87985933",
     "source": "ingresso",
@@ -11425,6 +10513,28 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Tigre-de-Papel/PMC-Moviemax-Rosa-e-Silva/2026-12-26/11f1fd75f8b221c180e69ae9bbbc5a12",
     "movieId": "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72"
+  },
+  {
+    "id": "ingresso-21b5a8bd45bdf87112c385cc112cc377",
+    "externalId": "88012794",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-26T21:40:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012794&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-5f50b1990c714b39cb5a617878b076f7",
@@ -11560,6 +10670,28 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72"
+  },
+  {
+    "id": "ingresso-aef06500527eb9b8c3ddc7f6619c7d0a",
+    "externalId": "88014811",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-26T22:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 36.48,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014811&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-326fbc8232cdd11db9ed12eed04c55af",
@@ -11803,6 +10935,27 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87989165&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-9482cce38bc464328d6fc2a0debff161",
+    "externalId": "88012622",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-26T23:15:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012622&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -12275,6 +11428,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-53a762de0115bfe2c7b39ee0081de937",
+    "externalId": "88012774",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-27T00:15:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012774&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-a59bf32eecedc5a36578977a3eab145a",
     "externalId": "88004287",
     "source": "ingresso",
@@ -12383,6 +11558,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-a0dbe3f94026eb221b2500c7a8f41a01",
+    "externalId": "88012827",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-26",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-27T00:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012827&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-8986d867875d9858177bafc8681ae458",
@@ -12835,6 +12032,27 @@
     "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
+    "id": "ingresso-03dfd14ff29d60ffb027e24543d45e61",
+    "externalId": "88012722",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-27T14:00:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012722&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-fc1e3dffd90a400c4b1cdeb116397f4f",
     "externalId": "87989172",
     "source": "ingresso",
@@ -12972,6 +12190,50 @@
     ],
     "price": 93.47,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87990157&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-bfb996c77f842ecb12515bc1c495681e",
+    "externalId": "88012793",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-27T15:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012793&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-dc3ea2d153c81993ba611bd8115d7314",
+    "externalId": "88014782",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-27T15:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 36.48,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014782&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -13241,6 +12503,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-9f18555ea6edceda57da5fc649c66663",
+    "externalId": "88014832",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-27T16:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 36.48,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014832&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
     "id": "ingresso-498b0f6af1e82611018063c5214c1ac3",
     "externalId": "88004079",
     "source": "ingresso",
@@ -13261,6 +12545,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-7e1a1242674c664242ca85d7b9f20035",
+    "externalId": "88012709",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-27T16:15:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012709&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
     "id": "ingresso-bf643945c0f34595ab406b12b27c4c4e",
@@ -13305,6 +12611,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-4ea19249d720651b8567bea33e776dc5",
+    "externalId": "88014915",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-27T16:20:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 36.48,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014915&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
   },
   {
     "id": "ingresso-3d890f746c5bfc07859df1a9f0ff15c4",
@@ -13519,6 +12847,27 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-20ddf114c9b1ed2b5fa7e4201c2595a0",
+    "externalId": "88012736",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-27T17:05:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012736&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-3c9b0cc8c33cbf3370f55acf53600390",
     "externalId": "87989173",
     "source": "ingresso",
@@ -13687,6 +13036,28 @@
     ],
     "price": 49.02,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87949696&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-743077a2b292d931b8d756c172bd325c",
+    "externalId": "88013099",
+    "source": "ingresso",
+    "cinemaId": "uci-shopping-recife",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-27T17:30:00.000Z",
+    "language": "legendado",
+    "format": "Infinity Vision",
+    "attributes": [
+      "Infinity Vision",
+      "Legendado",
+      "INFINITY VISION",
+      "LEG"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88013099&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -13934,6 +13305,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-5be2d72796613a9483ca4c1721fed8c1",
+    "externalId": "88012876",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-27T18:05:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012876&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-2f1bd707a59a2e19dd2dd66aff4c5622",
     "externalId": "87985930",
     "source": "ingresso",
@@ -13995,6 +13388,28 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334059&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-8fdfb919ddd02b33448a668043195ab0",
+    "externalId": "88012689",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-27T18:35:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012689&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -14153,6 +13568,28 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/PMC-Moviemax-Rosa-e-Silva/2026-12-27/11f1fd75f8b2221180e69ae9bbbc5a12",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
+  },
+  {
+    "id": "ingresso-6d46935eb4516a2032d79bc2b5efa2a6",
+    "externalId": "88014937",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-27T19:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 36.48,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014937&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-8e73c73cfe0874c1fb2c2271cd0b76d1",
@@ -14445,6 +13882,27 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-da57c779377f1faafcfa9ef67d7b09dc",
+    "externalId": "88012690",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-27T20:10:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012690&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-2b9dcc14aff58b559d448380b11f4557",
     "externalId": "87334161",
     "source": "ingresso",
@@ -14620,6 +14078,28 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954648&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-b229ab08813239f1761253f7b46475b1",
+    "externalId": "88013096",
+    "source": "ingresso",
+    "cinemaId": "uci-shopping-recife",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-27T20:35:00.000Z",
+    "language": "legendado",
+    "format": "Infinity Vision",
+    "attributes": [
+      "Infinity Vision",
+      "Legendado",
+      "INFINITY VISION",
+      "LEG"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88013096&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -14826,6 +14306,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-83a1e1fe93f8c89c6f98a8e41a260f1d",
+    "externalId": "88012644",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-27T21:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012644&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-30b57ef0e05241adaac81ada4d33defe",
     "externalId": "87986104",
     "source": "ingresso",
@@ -14958,6 +14460,28 @@
     "movieId": "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72"
   },
   {
+    "id": "ingresso-2fefa2f0e9c35f6012046e58452e7245",
+    "externalId": "88012786",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-27T21:40:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012786&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-8c50119badd06b73b5efc7646c66e638",
     "externalId": "87990004",
     "source": "ingresso",
@@ -15088,6 +14612,28 @@
     ],
     "price": 58.13,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87333963&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-32b1c1503c7cdeb4e07afbcb60f6039e",
+    "externalId": "88014932",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-27T22:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 36.48,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014932&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -15339,6 +14885,27 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-e1e9387ce443bfb79df179f195fc2413",
+    "externalId": "88012787",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-27T23:15:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012787&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-55026a3a2fbfd593524866dd21f2533e",
     "externalId": "87883765",
     "source": "ingresso",
@@ -15508,6 +15075,28 @@
     ],
     "price": 51.3,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87954660&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-7dc1c5c0a4cbc3ad7cda9ad429ca8e50",
+    "externalId": "88013102",
+    "source": "ingresso",
+    "cinemaId": "uci-shopping-recife",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-27T23:40:00.000Z",
+    "language": "legendado",
+    "format": "Infinity Vision",
+    "attributes": [
+      "Infinity Vision",
+      "Legendado",
+      "INFINITY VISION",
+      "LEG"
+    ],
+    "price": 54.72,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88013102&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -15784,6 +15373,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-303350b1e7c2df9a06d5057be650c129",
+    "externalId": "88012832",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-28T00:15:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012832&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-9333956ba5c06553d3c1fee1794cd430",
     "externalId": "88004115",
     "source": "ingresso",
@@ -15892,6 +15503,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-5df814c55237a114830fbf8a9dd0ae2c",
+    "externalId": "88012708",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-27",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-28T00:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 51.3,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012708&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-0fa6dead0f71fed437cad24b642c7081",
@@ -16442,6 +16075,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-be01d93bbf3fa689a4fa50cae8177f99",
+    "externalId": "88012830",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-28T15:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012830&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-fc18d9e160c8e83a5673f900f648a990",
     "externalId": "87989192",
     "source": "ingresso",
@@ -16459,6 +16114,28 @@
     ],
     "price": 37.62,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87989192&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-fe0888d8042ab58cc1010e09182dd61e",
+    "externalId": "88014951",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-28T15:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014951&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -16528,6 +16205,27 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-770f10f8445a5eb8819b498aa9e37246"
+  },
+  {
+    "id": "ingresso-784ecf7a3966906523d48a9ac3bf29c1",
+    "externalId": "88012711",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-28T15:15:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 33.06,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012711&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-071b1541870f48b0b75d20fe3e2062cd",
@@ -16750,6 +16448,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-fc37c112f4f793d1dd17966e9147fe34",
+    "externalId": "88014820",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-28T16:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014820&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
     "id": "ingresso-7992462bd53e5cd9032dc61d548185da",
     "externalId": "88004432",
     "source": "ingresso",
@@ -16772,6 +16492,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-8704321aaa8899c9c6b1481706acf4b0",
+    "externalId": "88012743",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-28T16:15:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012743&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
     "id": "ingresso-32a1fc550098d0c404988ff0f8095cd6",
     "externalId": "87989145",
     "source": "ingresso",
@@ -16792,6 +16534,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
+    "id": "ingresso-f6af5cb3faaae2d6e60dd439b61fbf87",
+    "externalId": "88015001",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-28T16:20:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88015001&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
   },
   {
     "id": "ingresso-8e338122b3b6143a79e09eb70a62e27e",
@@ -17443,6 +17207,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-dcc11df84c1b1aaed3855301dd2af79a",
+    "externalId": "88012877",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-28T18:05:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012877&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-d4c62effb080152602b4413aec60687f",
     "externalId": "87985839",
     "source": "ingresso",
@@ -17460,6 +17246,27 @@
     ],
     "price": 29.64,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87985839&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-2f3d1c7bb50c30b409ca04ce8a1a4d24",
+    "externalId": "88012856",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-28T18:20:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 33.06,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012856&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -17504,6 +17311,28 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334075&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-5a71abf96653ed210ee2d2aded7b670d",
+    "externalId": "88012614",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-28T18:35:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012614&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -17662,6 +17491,28 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/PMC-Moviemax-Rosa-e-Silva/2026-12-28/11f1fd75f8b2226980e69ae9bbbc5a12",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
+  },
+  {
+    "id": "ingresso-adee3f53dbb0b0b25626734c0876e549",
+    "externalId": "88014845",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-28T19:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014845&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-bbe49806cac554a87e4344a7391ffda1",
@@ -18377,6 +18228,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-859d9c899ee80daa7a6315a57b4324c4",
+    "externalId": "88012789",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-28T21:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012789&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-17c7c5723e27f4731263c99d656c0fa9",
     "externalId": "87986015",
     "source": "ingresso",
@@ -18418,6 +18291,27 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-8f4902f355bbf5653f06b01bd03d45fd",
+    "externalId": "88012691",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-28T21:25:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 33.06,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012691&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-d244bdcf72feceefcc84beaec06cbcf9",
@@ -18484,6 +18378,28 @@
     ],
     "price": 79.79,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334069&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-2b751ad1626e00644601b6c7f4506ef2",
+    "externalId": "88012671",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-28T21:40:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012671&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -18619,6 +18535,28 @@
     ],
     "price": 44.46,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87949691&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-805e26bcb8d95e2216e14c3a8a6fc711",
+    "externalId": "88014819",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-28T22:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014819&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -19315,6 +19253,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-622a653283412c6073990ec49105642f",
+    "externalId": "88012710",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-29T00:15:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012710&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-b5b4c4320d78d55eb48c798f1e9fa098",
     "externalId": "87989167",
     "source": "ingresso",
@@ -19403,6 +19363,27 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-d055a7cfeca99e83211c4d06975050c7",
+    "externalId": "88012788",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-29T00:30:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 33.06,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012788&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-dd67fc4210265426697ef9bd18c8733a",
     "externalId": "88004251",
     "source": "ingresso",
@@ -19423,6 +19404,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-46d31fad2e4f593942969574e1f8d33e",
+    "externalId": "88012683",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-28",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-29T00:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 29.64,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012683&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-4ed8958a6f939e0f2381f421cf3d4c10",
@@ -19946,6 +19949,50 @@
     "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
+    "id": "ingresso-547ca351ebcbad0f3a3b429e6a23eefc",
+    "externalId": "88012658",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-29T15:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012658&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-6749f8ee92ecea769ad84c9b705a7872",
+    "externalId": "88014835",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-29T15:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014835&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-94f9da7dc8ca4574cfeae0410135fc33",
     "externalId": "87989217",
     "source": "ingresso",
@@ -20279,6 +20326,72 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Vingadores-Doutor-Destino/PMC-Moviemax-Rosa-e-Silva/2026-12-29/11f1fd75f8b2227d80e69ae9bbbc5a12",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-9ccaf58755931be566339ad9c7d32fe8",
+    "externalId": "88014815",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-29T16:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014815&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-489a84a9a2178cf6110e58c637f5dc95",
+    "externalId": "88012659",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-29T16:15:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012659&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
+    "id": "ingresso-7d15cc09281de7a9d4db5d6a3956389d",
+    "externalId": "88014851",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-29T16:20:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014851&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
   },
   {
     "id": "ingresso-ad02cad51b9e730f46b6623598989235",
@@ -20816,6 +20929,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-a6abc9db68b311d07f0052d308643d1f",
+    "externalId": "88012623",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-29T18:05:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012623&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-8d0bd74ee7e49776af9a6e4756c127d4",
     "externalId": "87985987",
     "source": "ingresso",
@@ -20877,6 +21012,28 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334105&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-05a771fdda2bfe965ef2ef2669187352",
+    "externalId": "88012792",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-29T18:35:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012792&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -21035,6 +21192,28 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/PMC-Moviemax-Rosa-e-Silva/2026-12-29/11f1fd75f8b2228580e69ae9bbbc5a12",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
+  },
+  {
+    "id": "ingresso-fdb39c2df5c6984c45f87fec076bfaed",
+    "externalId": "88014935",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-29T19:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014935&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-e4c6ac751c59b0d55bb2afd1db9de6ad",
@@ -21499,6 +21678,27 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-b3e46f2d502ebe9a556af2691b94a66c",
+    "externalId": "88012831",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-29T20:45:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 42.18,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012831&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-eb692ec5bc669df79c17acd6642e2051",
     "externalId": "87990187",
     "source": "ingresso",
@@ -21662,6 +21862,50 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-c42a82c51cb01ed01b9139caf1d4a87b",
+    "externalId": "88012834",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-29T21:05:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012834&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-63bf7ddc1ff1815ab93f02324db5a54e",
+    "externalId": "88012665",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-29T21:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012665&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-93aff5f82b075d3a0b3445356bd8d81e",
     "externalId": "87989129",
     "source": "ingresso",
@@ -21791,6 +22035,28 @@
     ],
     "price": 79.79,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334031&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-1fdee3d59e4236229a7f5371f75cf6f0",
+    "externalId": "88012653",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-29T21:40:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012653&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -21926,6 +22192,28 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334107&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-7f17635289b909767b0d0940be992fbe",
+    "externalId": "88014933",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-29T22:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014933&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -22373,6 +22661,27 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-18eaf35d99610f321202e1a37db1376d",
+    "externalId": "88012663",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-29T23:50:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 42.18,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012663&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-2961f71ed9b54cd6b0c1d50603e22cef",
     "externalId": "87985891",
     "source": "ingresso",
@@ -22578,6 +22887,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-560f4c9358d55c45a50a07e082fe6ecd",
+    "externalId": "88012790",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-30T00:15:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012790&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-92390e8c6318e7a38168a6d68c3ade09",
     "externalId": "87989135",
     "source": "ingresso",
@@ -22595,6 +22926,28 @@
     ],
     "price": 37.62,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87989135&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-2e3c6604eb9c0c318fdebb89831ca787",
+    "externalId": "88012713",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 4",
+    "startsAt": "2026-12-30T00:20:00.000Z",
+    "language": "legendado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Legendado",
+      "2D",
+      "LEG"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012713&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -22686,6 +23039,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-e5e20d2a7c2fe32104c877ea2cb5bd13",
+    "externalId": "88012781",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-29",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-30T00:45:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012781&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-5e4a5d4cd03295707731f28c6876299e",
@@ -23187,6 +23562,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-1147b3a012280134b0ffbdeb1decaa33",
+    "externalId": "88012607",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-30T15:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012607&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-16d1181b8cb28214a7486795eee3aa69",
     "externalId": "87989093",
     "source": "ingresso",
@@ -23280,6 +23677,28 @@
     "movieId": "filme-ingresso-770f10f8445a5eb8819b498aa9e37246"
   },
   {
+    "id": "ingresso-1025be114cb25671e3f3394a77b3f002",
+    "externalId": "88012606",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-30T15:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012606&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
+  },
+  {
     "id": "ingresso-ceecf74631bb6de7c89e4b8727379eac",
     "externalId": "88004029",
     "source": "ingresso",
@@ -23300,6 +23719,27 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
+  },
+  {
+    "id": "ingresso-d2a7adbac124f3d8dab7bcb1be24c126",
+    "externalId": "88012694",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-30T15:15:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 42.18,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012694&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-7b98f3a854e18f4c81a81059d2525f89",
@@ -23436,6 +23876,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-2201d582172b11ee73bbc61156d40977",
+    "externalId": "88018294",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-30T16:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88018294&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
+  },
+  {
     "id": "ingresso-d77cabd472c7a29810c3189b5387b037",
     "externalId": "87989215",
     "source": "ingresso",
@@ -23476,6 +23938,28 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Vingadores-Doutor-Destino/PMC-Moviemax-Rosa-e-Silva/2026-12-30/11f1fd75f8b2229980e69ae9bbbc5a12",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-4d446a277184feaeaa15a0df66c38cbf",
+    "externalId": "88015002",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-30T16:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88015002&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
   },
   {
     "id": "ingresso-30bb196902326ca5898b4869e9e78dab",
@@ -23520,6 +24004,28 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
+  },
+  {
+    "id": "ingresso-5b0204226488fb884d75d83c3a24c80d",
+    "externalId": "88015007",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-30T16:20:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88015007&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
   },
   {
     "id": "ingresso-aa7d32423cee45e2ad0d0efd5111cabd",
@@ -23885,6 +24391,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-5b8c1e0a1844a5bffe78f9af7fc1023a",
+    "externalId": "88012759",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-30T17:20:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012759&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
+  },
+  {
     "id": "ingresso-cd6a93477ce03406048b0803c5944785",
     "externalId": "87990031",
     "source": "ingresso",
@@ -24193,6 +24721,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-01680d656ff2546c36de9e8733e51283",
+    "externalId": "88012721",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-30T18:05:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012721&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-0887a86c9cc9f63c37914a8923682d6e",
     "externalId": "87989126",
     "source": "ingresso",
@@ -24232,6 +24782,27 @@
     ],
     "price": 37.62,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87989220&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-bf339f8c500f0872cb61b7125fa47041",
+    "externalId": "88012667",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-30T18:20:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 42.18,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012667&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -24414,6 +24985,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-46e0c810a732a1158f4e9ab4461378f8",
+    "externalId": "88014825",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-30T19:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014825&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
     "id": "ingresso-eaa109d20acd3f5c4b15fb4613b6162f",
     "externalId": "87989196",
     "source": "ingresso",
@@ -24518,6 +25111,28 @@
     ],
     "price": 37.62,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87995249&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
+  },
+  {
+    "id": "ingresso-c779c50fd87aac33df3ca59be7e022b7",
+    "externalId": "88012784",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-30T19:30:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012784&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
@@ -25127,6 +25742,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-7809c22310637cf736449e81af347e6c",
+    "externalId": "88012702",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-30T21:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012702&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-e7ff48bed498ab2a8c4e9642ea66bef7",
     "externalId": "87989201",
     "source": "ingresso",
@@ -25168,6 +25805,27 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-5cb948914968d55699a38f4aae37f8e6",
+    "externalId": "88012675",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-30T21:25:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 42.18,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012675&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-67ae3c79b1937291457ab3ae37ae4b1e",
@@ -25256,6 +25914,28 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87995233&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
+    "preSale": true,
+    "status": "pre-venda",
+    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
+  },
+  {
+    "id": "ingresso-742b67761bb36d8cd75aadfe2fce1b09",
+    "externalId": "88012746",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-30T21:40:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012746&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
@@ -25413,6 +26093,28 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=87968768&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "ingresso-a06195e3d7947d17f8b0c1705dfc1b73",
+    "externalId": "88014922",
+    "source": "ingresso",
+    "cinemaId": "kinoplex-boa-vista",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 6",
+    "startsAt": "2026-12-30T22:10:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 45.6,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88014922&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
@@ -26040,6 +26742,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-b8f36aad2e7aaa4e5b134cc2cb956b75",
+    "externalId": "88012828",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 2",
+    "startsAt": "2026-12-31T00:00:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012828&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
     "id": "ingresso-09a85ca67f2a797b0dbadc6ea4dc2a29",
     "externalId": "87989221",
     "source": "ingresso",
@@ -26131,6 +26855,28 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "ingresso-8b4484e32849c5a53abdd37f9f8485b1",
+    "externalId": "88012780",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 1",
+    "startsAt": "2026-12-31T00:15:00.000Z",
+    "language": "dublado",
+    "format": "2D",
+    "attributes": [
+      "Normal",
+      "Dublado",
+      "2D",
+      "DUB"
+    ],
+    "price": 37.62,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012780&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
     "id": "ingresso-e391845d2bc228d61bc7429f5f399727",
     "externalId": "87989225",
     "source": "ingresso",
@@ -26195,6 +26941,27 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
+  },
+  {
+    "id": "ingresso-511c945ce30848fd99c46b0e6c2cb440",
+    "externalId": "88012783",
+    "source": "ingresso",
+    "cinemaId": "uci-plaza",
+    "programmingDate": "2026-12-30",
+    "auditorium": "Sala 3",
+    "startsAt": "2026-12-31T00:30:00.000Z",
+    "language": "dublado",
+    "format": "3D",
+    "attributes": [
+      "3D",
+      "Dublado",
+      "DUB"
+    ],
+    "price": 42.18,
+    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88012783&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
+    "preSale": false,
+    "status": "disponivel",
+    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
     "id": "ingresso-799c5df0b42efb70e7a6324c6fbdcf01",
