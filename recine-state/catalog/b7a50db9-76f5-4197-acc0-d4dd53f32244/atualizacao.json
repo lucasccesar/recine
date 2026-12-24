@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:46:28.793Z",
+  "updatedAt": "2026-12-24T15:46:10.921Z",
   "coverage": {
     "start": "2026-12-24",
     "end": "2027-01-27"
@@ -7,11 +7,11 @@
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-24T11:46:28.793Z"
+      "updatedAt": "2026-12-24T15:46:10.921Z"
     },
     "velox": {
       "status": "ok",
-      "updatedAt": "2026-12-24T11:46:28.793Z"
+      "updatedAt": "2026-12-24T15:46:10.921Z"
     }
   },
   "mock": false,
@@ -33,7 +33,7 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-24T11:46:28.793Z",
+    "attemptedAt": "2026-12-24T15:46:10.921Z",
     "requests": {
       "ingresso": {
         "programming": 6
@@ -64,7 +64,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 329
+          "sessions": 316
         },
         {
           "target": "uci-shopping-recife",
@@ -86,7 +86,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 200
+          "sessions": 197
         },
         {
           "target": "uci-recife-de-lux",
@@ -191,7 +191,7 @@
             "2026-12-30"
           ],
           "status": "ok",
-          "sessions": 9
+          "sessions": 6
         },
         {
           "target": "RSV",
