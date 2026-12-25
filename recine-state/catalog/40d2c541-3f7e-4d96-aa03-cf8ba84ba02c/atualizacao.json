@@ -1,22 +1,21 @@
 {
-  "updatedAt": "2026-12-24T21:46:11.575Z",
+  "updatedAt": "2026-12-25T13:46:33.614Z",
   "coverage": {
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-27"
   },
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-24T21:46:11.575Z"
+      "updatedAt": "2026-12-25T13:46:33.614Z"
     },
     "velox": {
       "status": "ok",
-      "updatedAt": "2026-12-24T21:46:11.575Z"
+      "updatedAt": "2026-12-25T13:46:33.614Z"
     }
   },
   "mock": false,
   "dates": [
-    "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
@@ -33,13 +32,13 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-24T21:46:11.575Z",
+    "attemptedAt": "2026-12-25T13:46:33.614Z",
     "requests": {
       "ingresso": {
         "programming": 6
       },
       "velox": {
-        "programming": 8
+        "programming": 7
       }
     },
     "scopes": {
@@ -166,33 +165,23 @@
       "velox": [
         {
           "target": "FJN",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "dates": [
-            "2026-12-24"
+            "2026-12-25"
           ],
           "status": "empty",
           "sessions": 0
         },
         {
           "target": "RSV",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "dates": [
-            "2026-12-24",
             "2026-12-25",
             "2026-12-26",
             "2026-12-27",
             "2026-12-28",
             "2026-12-29",
             "2026-12-30"
-          ],
-          "status": "ok",
-          "sessions": 6
-        },
-        {
-          "target": "RSV",
-          "date": "2026-12-25",
-          "dates": [
-            "2026-12-25"
           ],
           "status": "ok",
           "sessions": 13
