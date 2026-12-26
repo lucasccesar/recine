@@ -1,22 +1,21 @@
 {
-  "updatedAt": "2026-12-25T13:46:33.614Z",
+  "updatedAt": "2026-12-26T13:46:29.106Z",
   "coverage": {
-    "start": "2026-12-25",
+    "start": "2026-12-26",
     "end": "2027-01-27"
   },
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-25T13:46:33.614Z"
+      "updatedAt": "2026-12-26T13:46:29.106Z"
     },
     "velox": {
       "status": "ok",
-      "updatedAt": "2026-12-25T13:46:33.614Z"
+      "updatedAt": "2026-12-26T13:46:29.106Z"
     }
   },
   "mock": false,
   "dates": [
-    "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
@@ -32,13 +31,13 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-25T13:46:33.614Z",
+    "attemptedAt": "2026-12-26T13:46:29.106Z",
     "requests": {
       "ingresso": {
         "programming": 6
       },
       "velox": {
-        "programming": 7
+        "programming": 6
       }
     },
     "scopes": {
@@ -46,7 +45,6 @@
         {
           "target": "cinemark-riomar",
           "dates": [
-            "2026-12-25",
             "2026-12-26",
             "2026-12-27",
             "2026-12-28",
@@ -62,12 +60,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 304
+          "sessions": 265
         },
         {
           "target": "uci-shopping-recife",
           "dates": [
-            "2026-12-25",
             "2026-12-26",
             "2026-12-27",
             "2026-12-28",
@@ -83,12 +80,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 191
+          "sessions": 160
         },
         {
           "target": "uci-recife-de-lux",
           "dates": [
-            "2026-12-25",
             "2026-12-26",
             "2026-12-27",
             "2026-12-28",
@@ -96,12 +92,11 @@
             "2026-12-30"
           ],
           "status": "ok",
-          "sessions": 86
+          "sessions": 75
         },
         {
           "target": "uci-tacaruna",
           "dates": [
-            "2026-12-25",
             "2026-12-26",
             "2026-12-27",
             "2026-12-28",
@@ -117,12 +112,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 197
+          "sessions": 170
         },
         {
           "target": "uci-plaza",
           "dates": [
-            "2026-12-25",
             "2026-12-26",
             "2026-12-27",
             "2026-12-28",
@@ -138,12 +132,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 120
+          "sessions": 105
         },
         {
           "target": "kinoplex-boa-vista",
           "dates": [
-            "2026-12-25",
             "2026-12-26",
             "2026-12-27",
             "2026-12-28",
@@ -159,38 +152,28 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 132
+          "sessions": 119
         }
       ],
       "velox": [
         {
           "target": "FJN",
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "dates": [
-            "2026-12-25"
+            "2026-12-26"
           ],
           "status": "empty",
           "sessions": 0
         },
         {
           "target": "RSV",
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "dates": [
-            "2026-12-25",
             "2026-12-26",
             "2026-12-27",
             "2026-12-28",
             "2026-12-29",
             "2026-12-30"
-          ],
-          "status": "ok",
-          "sessions": 13
-        },
-        {
-          "target": "RSV",
-          "date": "2026-12-26",
-          "dates": [
-            "2026-12-26"
           ],
           "status": "ok",
           "sessions": 13
