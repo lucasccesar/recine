@@ -1,22 +1,21 @@
 {
-  "updatedAt": "2026-12-27T13:46:20.448Z",
+  "updatedAt": "2026-12-28T13:46:17.294Z",
   "coverage": {
-    "start": "2026-12-27",
+    "start": "2026-12-28",
     "end": "2027-01-27"
   },
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-27T13:46:20.448Z"
+      "updatedAt": "2026-12-28T13:46:17.294Z"
     },
     "velox": {
       "status": "ok",
-      "updatedAt": "2026-12-27T13:46:20.448Z"
+      "updatedAt": "2026-12-28T13:46:17.294Z"
     }
   },
   "mock": false,
   "dates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
@@ -30,13 +29,13 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-27T13:46:20.448Z",
+    "attemptedAt": "2026-12-28T13:46:17.294Z",
     "requests": {
       "ingresso": {
         "programming": 6
       },
       "velox": {
-        "programming": 5
+        "programming": 4
       }
     },
     "scopes": {
@@ -44,7 +43,6 @@
         {
           "target": "cinemark-riomar",
           "dates": [
-            "2026-12-27",
             "2026-12-28",
             "2026-12-29",
             "2026-12-30",
@@ -58,12 +56,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 194
+          "sessions": 140
         },
         {
           "target": "uci-shopping-recife",
           "dates": [
-            "2026-12-27",
             "2026-12-28",
             "2026-12-29",
             "2026-12-30",
@@ -77,23 +74,21 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 124
+          "sessions": 90
         },
         {
           "target": "uci-recife-de-lux",
           "dates": [
-            "2026-12-27",
             "2026-12-28",
             "2026-12-29",
             "2026-12-30"
           ],
           "status": "ok",
-          "sessions": 60
+          "sessions": 45
         },
         {
           "target": "uci-tacaruna",
           "dates": [
-            "2026-12-27",
             "2026-12-28",
             "2026-12-29",
             "2026-12-30",
@@ -107,12 +102,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 139
+          "sessions": 108
         },
         {
           "target": "uci-plaza",
           "dates": [
-            "2026-12-27",
             "2026-12-28",
             "2026-12-29",
             "2026-12-30",
@@ -126,12 +120,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 85
+          "sessions": 65
         },
         {
           "target": "kinoplex-boa-vista",
           "dates": [
-            "2026-12-27",
             "2026-12-28",
             "2026-12-29",
             "2026-12-30",
@@ -145,36 +138,26 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 100
+          "sessions": 81
         }
       ],
       "velox": [
         {
           "target": "FJN",
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "dates": [
-            "2026-12-27"
+            "2026-12-28"
           ],
           "status": "empty",
           "sessions": 0
         },
         {
           "target": "RSV",
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "dates": [
-            "2026-12-27",
             "2026-12-28",
             "2026-12-29",
             "2026-12-30"
-          ],
-          "status": "ok",
-          "sessions": 13
-        },
-        {
-          "target": "RSV",
-          "date": "2026-12-28",
-          "dates": [
-            "2026-12-28"
           ],
           "status": "ok",
           "sessions": 13
@@ -199,7 +182,7 @@
         }
       ]
     },
-    "duplicateFilms": 4,
+    "duplicateFilms": 3,
     "duplicateSessions": 0,
     "retainedSessions": 0
   },
@@ -232,20 +215,6 @@
         "field": "classification",
         "ingresso": "14",
         "velox": "12"
-      },
-      {
-        "movieId": "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72",
-        "title": "Tigre De Papel",
-        "field": "classification",
-        "ingresso": "14",
-        "velox": "16"
-      },
-      {
-        "movieId": "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72",
-        "title": "Tigre De Papel",
-        "field": "releaseYear",
-        "ingresso": 2026,
-        "velox": 2027
       }
     ],
     "excludedEvents": [
@@ -255,7 +224,7 @@
           "ingresso": "34380"
         },
         "reason": "Show musical transmitido na sessão Live Viewing.",
-        "sessions": 8
+        "sessions": 7
       },
       {
         "title": "BTS world tour 'Arirang' in Jakarta: Live viewing",
@@ -273,12 +242,12 @@
       "search": 0,
       "details": 0
     },
-    "matched": 10,
+    "matched": 9,
     "ambiguous": 0,
     "unmatched": 0,
     "unchecked": 0,
     "special": 0,
-    "cached": 10,
+    "cached": 9,
     "filled": {},
     "errors": [],
     "review": []
