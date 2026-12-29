@@ -1,24 +1,30 @@
 {
-  "updatedAt": "2026-12-28T13:46:17.294Z",
+  "updatedAt": "2026-12-29T13:46:29.684Z",
   "coverage": {
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-27"
   },
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-28T13:46:17.294Z"
+      "updatedAt": "2026-12-29T13:46:29.684Z"
     },
     "velox": {
       "status": "ok",
-      "updatedAt": "2026-12-28T13:46:17.294Z"
+      "updatedAt": "2026-12-29T13:46:29.684Z"
     }
   },
   "mock": false,
   "dates": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
     "2027-01-20",
     "2027-01-21",
     "2027-01-22",
@@ -29,13 +35,13 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-28T13:46:17.294Z",
+    "attemptedAt": "2026-12-29T13:46:29.684Z",
     "requests": {
       "ingresso": {
         "programming": 6
       },
       "velox": {
-        "programming": 4
+        "programming": 9
       }
     },
     "scopes": {
@@ -43,9 +49,15 @@
         {
           "target": "cinemark-riomar",
           "dates": [
-            "2026-12-28",
             "2026-12-29",
             "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06",
             "2027-01-20",
             "2027-01-21",
             "2027-01-22",
@@ -56,14 +68,20 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 140
+          "sessions": 374
         },
         {
           "target": "uci-shopping-recife",
           "dates": [
-            "2026-12-28",
             "2026-12-29",
             "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06",
             "2027-01-20",
             "2027-01-21",
             "2027-01-22",
@@ -74,24 +92,36 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 90
+          "sessions": 175
         },
         {
           "target": "uci-recife-de-lux",
           "dates": [
-            "2026-12-28",
             "2026-12-29",
-            "2026-12-30"
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06"
           ],
           "status": "ok",
-          "sessions": 45
+          "sessions": 119
         },
         {
           "target": "uci-tacaruna",
           "dates": [
-            "2026-12-28",
             "2026-12-29",
             "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06",
             "2027-01-20",
             "2027-01-21",
             "2027-01-22",
@@ -102,12 +132,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 108
+          "sessions": 266
         },
         {
           "target": "uci-plaza",
           "dates": [
-            "2026-12-28",
             "2026-12-29",
             "2026-12-30",
             "2027-01-20",
@@ -120,12 +149,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 65
+          "sessions": 46
         },
         {
           "target": "kinoplex-boa-vista",
           "dates": [
-            "2026-12-28",
             "2026-12-29",
             "2026-12-30",
             "2027-01-20",
@@ -138,35 +166,31 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 81
+          "sessions": 62
         }
       ],
       "velox": [
         {
           "target": "FJN",
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "dates": [
-            "2026-12-28"
+            "2026-12-29"
           ],
           "status": "empty",
           "sessions": 0
         },
         {
           "target": "RSV",
-          "date": "2026-12-28",
-          "dates": [
-            "2026-12-28",
-            "2026-12-29",
-            "2026-12-30"
-          ],
-          "status": "ok",
-          "sessions": 13
-        },
-        {
-          "target": "RSV",
           "date": "2026-12-29",
           "dates": [
-            "2026-12-29"
+            "2026-12-29",
+            "2026-12-30",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06"
           ],
           "status": "ok",
           "sessions": 13
@@ -179,10 +203,64 @@
           ],
           "status": "ok",
           "sessions": 13
+        },
+        {
+          "target": "RSV",
+          "date": "2027-01-01",
+          "dates": [
+            "2027-01-01"
+          ],
+          "status": "ok",
+          "sessions": 14
+        },
+        {
+          "target": "RSV",
+          "date": "2027-01-02",
+          "dates": [
+            "2027-01-02"
+          ],
+          "status": "ok",
+          "sessions": 14
+        },
+        {
+          "target": "RSV",
+          "date": "2027-01-03",
+          "dates": [
+            "2027-01-03"
+          ],
+          "status": "ok",
+          "sessions": 14
+        },
+        {
+          "target": "RSV",
+          "date": "2027-01-04",
+          "dates": [
+            "2027-01-04"
+          ],
+          "status": "ok",
+          "sessions": 14
+        },
+        {
+          "target": "RSV",
+          "date": "2027-01-05",
+          "dates": [
+            "2027-01-05"
+          ],
+          "status": "ok",
+          "sessions": 14
+        },
+        {
+          "target": "RSV",
+          "date": "2027-01-06",
+          "dates": [
+            "2027-01-06"
+          ],
+          "status": "ok",
+          "sessions": 14
         }
       ]
     },
-    "duplicateFilms": 3,
+    "duplicateFilms": 6,
     "duplicateSessions": 0,
     "retainedSessions": 0
   },
@@ -215,6 +293,48 @@
         "field": "classification",
         "ingresso": "14",
         "velox": "12"
+      },
+      {
+        "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6",
+        "title": "Angry Birds 3 - O Filme",
+        "field": "durationMinutes",
+        "ingresso": 98,
+        "velox": 95
+      },
+      {
+        "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6",
+        "title": "Angry Birds 3 - O Filme",
+        "field": "releaseYear",
+        "ingresso": 2026,
+        "velox": 2027
+      },
+      {
+        "movieId": "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72",
+        "title": "Tigre De Papel",
+        "field": "classification",
+        "ingresso": "14",
+        "velox": "16"
+      },
+      {
+        "movieId": "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72",
+        "title": "Tigre De Papel",
+        "field": "releaseYear",
+        "ingresso": 2026,
+        "velox": 2027
+      },
+      {
+        "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8",
+        "title": "Covarde",
+        "field": "title",
+        "ingresso": "Covarde",
+        "velox": "O Covarde"
+      },
+      {
+        "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8",
+        "title": "Covarde",
+        "field": "durationMinutes",
+        "ingresso": 127,
+        "velox": 128
       }
     ],
     "excludedEvents": [
@@ -224,7 +344,7 @@
           "ingresso": "34380"
         },
         "reason": "Show musical transmitido na sessão Live Viewing.",
-        "sessions": 7
+        "sessions": 8
       },
       {
         "title": "BTS world tour 'Arirang' in Jakarta: Live viewing",
@@ -239,16 +359,29 @@
   "tmdb": {
     "status": "ok",
     "requests": {
-      "search": 0,
-      "details": 0
+      "search": 1,
+      "details": 2
     },
-    "matched": 9,
+    "matched": 12,
     "ambiguous": 0,
     "unmatched": 0,
     "unchecked": 0,
     "special": 0,
-    "cached": 9,
-    "filled": {},
+    "cached": 11,
+    "filled": {
+      "imdbId": 3,
+      "synopsis": 3,
+      "tmdbOriginalTitle": 3,
+      "originalReleaseYear": 3,
+      "tmdbPosterUrl": 3,
+      "tmdbFallbackPosterUrl": 2,
+      "trailerUrl": 1,
+      "tmdbVideos": 3,
+      "score": 2,
+      "voteCount": 3,
+      "productionCountries": 3,
+      "tmdbId": 1
+    },
     "errors": [],
     "review": []
   }

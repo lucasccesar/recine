@@ -13658,6 +13658,75 @@
           ]
         }
       ]
+    },
+    "filme-ingresso-cb22501602089fad25893ea08a4e4bb2": {
+      "checkedAt": "2026-12-29T13:46:47.673Z",
+      "fingerprint": "filme-1f34f9d20a1a5a3b55cbe879b6aa0668",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1405205,
+        "imdbId": "tt33037670",
+        "synopsis": "Izaquiel passa os dias trabalhando como auxiliar de limpeza numa igreja evangélica do Recife e as noites no mangue às margens do rio, onde busca encontros clandestinos com outros homens. É nesse território perigoso e sedutor que ele conhece Jeremias, um pescador enigmático e magnético. Quando uma onda de ataques brutais passa a ameaçar essa comunidade secreta, Jeremias leva Izaquiel ao coração do manguezal, onde realidade e mito se confundem.",
+        "tmdbOriginalTitle": "A Margem do Rio",
+        "originalReleaseYear": 2027,
+        "tmdbOriginalReleaseDate": "2027-01-07",
+        "tmdbInternationalReleaseDate": "2026-08-11",
+        "tmdbBrazilianReleaseDate": "2027-01-07",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/id5rKImunbsVa9CZNVt7zMmLKe3.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/rQrDcFyTUdiYdXtNYWpQeeJG4aa.jpg",
+        "tmdbVideos": [
+          {
+            "key": "tMO1mMrSr5A",
+            "name": "Official Teaser",
+            "type": "Teaser",
+            "official": false,
+            "language": "en",
+            "publishedAt": "2026-09-29T10:36:10.000Z"
+          }
+        ],
+        "voteCount": 0,
+        "durationMinutes": 117,
+        "productionCountries": [
+          "BR",
+          "DE"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 1405205,
+          "title": "A Margem do Rio",
+          "originalTitle": "A Margem do Rio",
+          "year": 2027,
+          "durationMinutes": 117,
+          "internationalReleaseDate": "2026-08-11",
+          "brazilianReleaseDate": "2027-01-07",
+          "score": 14,
+          "decision": "accepted",
+          "reasons": [
+            "Título confirmado após normalização",
+            "Título original coincide com o principal do TMDB",
+            "Ano informado coincide com a estreia original ou internacional",
+            "Duração próxima",
+            "Título confirmado e vantagem suficiente sobre os demais candidatos"
+          ]
+        },
+        {
+          "id": 150653,
+          "title": "A Terceira Margem do Rio",
+          "originalTitle": "A Terceira Margem do Rio",
+          "year": 1994,
+          "durationMinutes": 99,
+          "internationalReleaseDate": "1994-02-20",
+          "score": -4,
+          "decision": "rejected",
+          "reasons": [
+            "Nenhum título original, local, alternativo ou traduzido coincide",
+            "Ano informado diverge do lançamento original ou internacional",
+            "Duração diverge em mais de dez minutos",
+            "Sem confirmação exata por título ou tradução"
+          ]
+        }
+      ]
     }
   }
 }

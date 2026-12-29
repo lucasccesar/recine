@@ -111,10 +111,14 @@
   },
   {
     "id": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6",
+    "aliasIds": [
+      "filme-velox-8c384004b48eee6daa8d1f211ec23446"
+    ],
     "title": "Angry Birds 3 - O Filme",
     "originalTitle": "The Angry Birds Movie 3",
     "externalIds": {
-      "ingresso": "30652"
+      "ingresso": "30652",
+      "velox": "90064"
     },
     "tmdbId": 1300926
   },
@@ -239,6 +243,15 @@
       "velox": "90060"
     },
     "tmdbId": 1003596
+  },
+  {
+    "id": "filme-ingresso-cb22501602089fad25893ea08a4e4bb2",
+    "title": "A Margem Do Rio",
+    "originalTitle": "A Margem do Rio",
+    "externalIds": {
+      "ingresso": "33735"
+    },
+    "tmdbId": 1405205
   },
   {
     "id": "filme-ingresso-e997b8e666ab51ee9aed77928a66583b",
@@ -432,9 +445,13 @@
   },
   {
     "id": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8",
-    "title": "O Covarde",
+    "aliasIds": [
+      "filme-ingresso-b503b7f4db86929139d37c7698fc0bb9"
+    ],
+    "title": "Covarde",
     "originalTitle": "Coward",
     "externalIds": {
+      "ingresso": "34141",
       "velox": "98088"
     },
     "tmdbId": 1437981
