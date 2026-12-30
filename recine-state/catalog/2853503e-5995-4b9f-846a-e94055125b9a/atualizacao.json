@@ -1,22 +1,21 @@
 {
-  "updatedAt": "2026-12-29T21:46:31.795Z",
+  "updatedAt": "2026-12-30T13:46:33.061Z",
   "coverage": {
-    "start": "2026-12-29",
+    "start": "2026-12-30",
     "end": "2027-01-27"
   },
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-29T21:46:31.795Z"
+      "updatedAt": "2026-12-30T13:46:33.061Z"
     },
     "velox": {
       "status": "ok",
-      "updatedAt": "2026-12-29T21:46:31.795Z"
+      "updatedAt": "2026-12-30T13:46:33.061Z"
     }
   },
   "mock": false,
   "dates": [
-    "2026-12-29",
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
@@ -35,13 +34,13 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-29T21:46:31.795Z",
+    "attemptedAt": "2026-12-30T13:46:33.061Z",
     "requests": {
       "ingresso": {
         "programming": 6
       },
       "velox": {
-        "programming": 9
+        "programming": 8
       }
     },
     "scopes": {
@@ -49,7 +48,6 @@
         {
           "target": "cinemark-riomar",
           "dates": [
-            "2026-12-29",
             "2026-12-30",
             "2026-12-31",
             "2027-01-01",
@@ -68,12 +66,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 347
+          "sessions": 326
         },
         {
           "target": "uci-shopping-recife",
           "dates": [
-            "2026-12-29",
             "2026-12-30",
             "2026-12-31",
             "2027-01-01",
@@ -92,12 +89,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 241
+          "sessions": 233
         },
         {
           "target": "uci-recife-de-lux",
           "dates": [
-            "2026-12-29",
             "2026-12-30",
             "2026-12-31",
             "2027-01-01",
@@ -108,12 +104,11 @@
             "2027-01-06"
           ],
           "status": "ok",
-          "sessions": 109
+          "sessions": 104
         },
         {
           "target": "uci-tacaruna",
           "dates": [
-            "2026-12-29",
             "2026-12-30",
             "2026-12-31",
             "2027-01-01",
@@ -132,12 +127,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 248
+          "sessions": 232
         },
         {
           "target": "uci-plaza",
           "dates": [
-            "2026-12-29",
             "2026-12-30",
             "2026-12-31",
             "2027-01-01",
@@ -156,13 +150,18 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 162
+          "sessions": 156
         },
         {
           "target": "kinoplex-boa-vista",
           "dates": [
-            "2026-12-29",
             "2026-12-30",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06",
             "2027-01-20",
             "2027-01-21",
             "2027-01-22",
@@ -173,24 +172,23 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 49
+          "sessions": 157
         }
       ],
       "velox": [
         {
           "target": "FJN",
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "dates": [
-            "2026-12-29"
+            "2026-12-30"
           ],
           "status": "empty",
           "sessions": 0
         },
         {
           "target": "RSV",
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "dates": [
-            "2026-12-29",
             "2026-12-30",
             "2027-01-01",
             "2027-01-02",
@@ -198,15 +196,6 @@
             "2027-01-04",
             "2027-01-05",
             "2027-01-06"
-          ],
-          "status": "ok",
-          "sessions": 13
-        },
-        {
-          "target": "RSV",
-          "date": "2026-12-30",
-          "dates": [
-            "2026-12-30"
           ],
           "status": "ok",
           "sessions": 13
@@ -344,16 +333,7 @@
         "velox": 128
       }
     ],
-    "excludedEvents": [
-      {
-        "title": "BTS world tour 'Arirang' in Jakarta: Live viewing",
-        "externalIds": {
-          "velox": "98086"
-        },
-        "reason": "Transmissão identificada pelo título e pela classificação do fornecedor: Show",
-        "sessions": 1
-      }
-    ]
+    "excludedEvents": []
   },
   "tmdb": {
     "status": "ok",
@@ -361,13 +341,23 @@
       "search": 0,
       "details": 0
     },
-    "matched": 11,
+    "matched": 12,
     "ambiguous": 0,
     "unmatched": 0,
     "unchecked": 0,
     "special": 0,
-    "cached": 11,
-    "filled": {},
+    "cached": 12,
+    "filled": {
+      "imdbId": 1,
+      "synopsis": 1,
+      "tmdbOriginalTitle": 1,
+      "originalReleaseYear": 1,
+      "tmdbPosterUrl": 1,
+      "tmdbVideos": 1,
+      "score": 1,
+      "voteCount": 1,
+      "productionCountries": 1
+    },
     "errors": [],
     "review": []
   }
