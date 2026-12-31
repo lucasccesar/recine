@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:47:33.608Z",
+  "updatedAt": "2026-12-31T21:46:23.852Z",
   "coverage": {
     "start": "2026-12-31",
     "end": "2027-01-27"
@@ -7,7 +7,7 @@
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-31T18:47:33.608Z"
+      "updatedAt": "2026-12-31T21:46:23.852Z"
     },
     "velox": {
       "status": "error",
@@ -32,7 +32,7 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-31T18:47:33.608Z",
+    "attemptedAt": "2026-12-31T21:46:23.852Z",
     "requests": {
       "ingresso": {
         "programming": 6
