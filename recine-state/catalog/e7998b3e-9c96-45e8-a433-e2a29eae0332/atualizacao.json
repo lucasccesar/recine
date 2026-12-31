@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:46:33.737Z",
+  "updatedAt": "2026-12-31T00:46:34.924Z",
   "coverage": {
     "start": "2026-12-30",
     "end": "2027-01-27"
@@ -7,7 +7,7 @@
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-30T23:46:33.737Z"
+      "updatedAt": "2026-12-31T00:46:34.924Z"
     },
     "velox": {
       "status": "partial",
@@ -34,7 +34,7 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-30T23:46:33.737Z",
+    "attemptedAt": "2026-12-31T00:46:34.924Z",
     "requests": {
       "ingresso": {
         "programming": 6
@@ -66,7 +66,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 292
+          "sessions": 288
         },
         {
           "target": "uci-shopping-recife",
@@ -89,7 +89,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 211
+          "sessions": 208
         },
         {
           "target": "uci-recife-de-lux",
@@ -104,7 +104,7 @@
             "2027-01-06"
           ],
           "status": "ok",
-          "sessions": 91
+          "sessions": 90
         },
         {
           "target": "uci-tacaruna",
@@ -127,7 +127,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 211
+          "sessions": 206
         },
         {
           "target": "uci-plaza",
@@ -150,12 +150,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 140
+          "sessions": 137
         },
         {
           "target": "kinoplex-boa-vista",
           "dates": [
-            "2026-12-30",
             "2027-01-01",
             "2027-01-02",
             "2027-01-03",
@@ -172,7 +171,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 139
+          "sessions": 138
         }
       ],
       "velox": [
