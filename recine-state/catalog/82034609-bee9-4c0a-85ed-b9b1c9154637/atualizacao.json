@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:46:29.043Z",
+  "updatedAt": "2026-12-31T15:46:15.531Z",
   "coverage": {
     "start": "2026-12-31",
     "end": "2027-01-27"
@@ -7,7 +7,7 @@
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-31T13:46:29.043Z"
+      "updatedAt": "2026-12-31T15:46:15.531Z"
     },
     "velox": {
       "status": "error",
@@ -33,7 +33,7 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-31T13:46:29.043Z",
+    "attemptedAt": "2026-12-31T15:46:15.531Z",
     "requests": {
       "ingresso": {
         "programming": 6
@@ -64,7 +64,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 279
+          "sessions": 270
         },
         {
           "target": "uci-shopping-recife",
@@ -144,7 +144,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 136
+          "sessions": 135
         },
         {
           "target": "kinoplex-boa-vista",
