@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:46:10.974Z",
+  "updatedAt": "2026-12-31T18:47:33.608Z",
   "coverage": {
     "start": "2026-12-31",
     "end": "2027-01-27"
@@ -7,7 +7,7 @@
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-31T17:46:10.974Z"
+      "updatedAt": "2026-12-31T18:47:33.608Z"
     },
     "velox": {
       "status": "error",
@@ -16,7 +16,6 @@
   },
   "mock": false,
   "dates": [
-    "2026-12-31",
     "2027-01-01",
     "2027-01-02",
     "2027-01-03",
@@ -33,7 +32,7 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-31T17:46:10.974Z",
+    "attemptedAt": "2026-12-31T18:47:33.608Z",
     "requests": {
       "ingresso": {
         "programming": 6
@@ -47,7 +46,6 @@
         {
           "target": "cinemark-riomar",
           "dates": [
-            "2026-12-31",
             "2027-01-01",
             "2027-01-02",
             "2027-01-03",
@@ -64,12 +62,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 263
+          "sessions": 261
         },
         {
           "target": "uci-shopping-recife",
           "dates": [
-            "2026-12-31",
             "2027-01-01",
             "2027-01-02",
             "2027-01-03",
@@ -86,7 +83,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 199
+          "sessions": 196
         },
         {
           "target": "uci-recife-de-lux",
@@ -104,7 +101,6 @@
         {
           "target": "uci-tacaruna",
           "dates": [
-            "2026-12-31",
             "2027-01-01",
             "2027-01-02",
             "2027-01-03",
@@ -121,12 +117,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 197
+          "sessions": 195
         },
         {
           "target": "uci-plaza",
           "dates": [
-            "2026-12-31",
             "2027-01-01",
             "2027-01-02",
             "2027-01-03",
@@ -143,7 +138,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 130
+          "sessions": 129
         },
         {
           "target": "kinoplex-boa-vista",
