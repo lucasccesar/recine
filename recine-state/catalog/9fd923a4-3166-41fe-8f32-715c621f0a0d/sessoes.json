@@ -1,348 +1,5 @@
 [
   {
-    "id": "velox-c3b60f37d213e41474ad08ab2a61a25b",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2026-12-30",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2026-12-30T16:00:00.000Z",
-    "language": "dublado",
-    "attributes": [
-      "Dublado",
-      "DUB",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-20e3bc1a299e25a83acb5290c4367a7e",
-    "externalRoomId": "RSVS04",
-    "programmingDate": "2026-12-30",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 04",
-    "startsAt": "2026-12-30T17:10:00.000Z",
-    "language": "dublado",
-    "attributes": [
-      "Dublado",
-      "DUB",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-ad9d49346408df05dd33c9afe0b68f4f",
-    "externalRoomId": "RSVS02",
-    "programmingDate": "2026-12-30",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 02",
-    "startsAt": "2026-12-30T17:30:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "velox-83cbacd4257ad3e48fc78d6f4524eeaa",
-    "externalRoomId": "RSVS01",
-    "programmingDate": "2026-12-30",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 01",
-    "startsAt": "2026-12-30T17:50:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-d6baf2fe56e3af2c972edac6866ea22f",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2026-12-30",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2026-12-30T19:00:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
-  },
-  {
-    "id": "velox-12ff0b5be0d6c7df45184d208eb913d0",
-    "externalRoomId": "RSVS04",
-    "programmingDate": "2026-12-30",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 04",
-    "startsAt": "2026-12-30T20:20:00.000Z",
-    "language": "dublado",
-    "attributes": [
-      "Dublado",
-      "DUB",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-4c21ccf370b8fb2c4416dfae6b82a494",
-    "externalRoomId": "RSVS02",
-    "programmingDate": "2026-12-30",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 02",
-    "startsAt": "2026-12-30T20:40:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "velox-dc7b42c8b2eb2d3742087a969616eefb",
-    "externalRoomId": "RSVS01",
-    "programmingDate": "2026-12-30",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 01",
-    "startsAt": "2026-12-30T21:00:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-6aba10ef35950e99f4562c4c84984032",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2026-12-30",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2026-12-30T21:25:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
-  },
-  {
-    "id": "velox-495e4f3e96786cf5fca61b9db48ffe93",
-    "externalRoomId": "RSVS04",
-    "programmingDate": "2026-12-30",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 04",
-    "startsAt": "2026-12-30T23:30:00.000Z",
-    "language": "dublado",
-    "attributes": [
-      "Dublado",
-      "DUB",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-be2b92fbe503c47c3d578c440a7777c2",
-    "externalRoomId": "RSVS02",
-    "programmingDate": "2026-12-30",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 02",
-    "startsAt": "2026-12-30T23:40:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "velox-cb04237a671837a2865bbb953e8bee14",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2026-12-30",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2026-12-30T23:50:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-2c184b3f5e00bf583c8ff61327618867"
-  },
-  {
-    "id": "velox-df169e78528b618fa907eb641a59e8fc",
-    "externalRoomId": "RSVS01",
-    "programmingDate": "2026-12-30",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 01",
-    "startsAt": "2026-12-31T00:10:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-bb3137294a847b131bd875ffea31149f",
-    "externalId": "88004043",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-30",
-    "auditorium": "Sala 9",
-    "startsAt": "2026-12-31T01:45:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 43.32,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88004043&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-3420bb8fc63b26cade678ef1e8d80f15",
-    "externalId": "87334089",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-30",
-    "auditorium": "Sala 4",
-    "startsAt": "2026-12-31T02:20:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 43.32,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=87334089&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-7c19ec02563212e998f2c277402cea50",
-    "externalId": "88004126",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-30",
-    "auditorium": "Sala 5",
-    "startsAt": "2026-12-31T02:30:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 43.32,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88004126&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
-  },
-  {
-    "id": "ingresso-c97d09b8156e78c3d4c05ea51f35d088",
-    "externalId": "88004152",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-30",
-    "auditorium": "Sala 7",
-    "startsAt": "2026-12-31T02:50:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 43.32,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88004152&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
-  },
-  {
-    "id": "ingresso-71c739c1592b768a1c4e5cf2211e94bb",
-    "externalId": "88004314",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2026-12-30",
-    "auditorium": "Sala 12",
-    "startsAt": "2026-12-31T02:55:00.000Z",
-    "language": "dublado",
-    "format": "XD",
-    "attributes": [
-      "XD",
-      "Dublado",
-      "DUB"
-    ],
-    "price": 45.6,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88004314&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=shrek-25-aniversario",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-770f10f8445a5eb8819b498aa9e37246"
-  },
-  {
     "id": "ingresso-3a26c84333d01bf7cd5a4dc572c2bb68",
     "externalId": "88035172",
     "source": "ingresso",
@@ -1334,8 +991,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049132&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
@@ -4384,8 +4041,8 @@
     ],
     "price": 88.91,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=88047586&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
@@ -4472,8 +4129,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049366&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
@@ -7973,8 +7630,8 @@
     ],
     "price": 88.91,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=88047579&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
@@ -8344,8 +8001,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049369&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
@@ -11976,8 +11633,8 @@
     ],
     "price": 88.91,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=88047844&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
@@ -12318,8 +11975,8 @@
     ],
     "price": 54.72,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049168&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
@@ -15885,8 +15542,8 @@
     ],
     "price": 66.11,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=88047605&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
@@ -16183,8 +15840,8 @@
     ],
     "price": 29.64,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049177&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
@@ -19686,8 +19343,8 @@
     ],
     "price": 66.11,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=88047848&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
@@ -20028,8 +19685,8 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049224&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
@@ -23531,8 +23188,8 @@
     ],
     "price": 66.11,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=88047930&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
@@ -23902,8 +23559,8 @@
     ],
     "price": 38.76,
     "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049199&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": true,
-    "status": "pre-venda",
+    "preSale": false,
+    "status": "disponivel",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {

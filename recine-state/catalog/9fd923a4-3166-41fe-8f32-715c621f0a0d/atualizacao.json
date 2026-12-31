@@ -1,22 +1,21 @@
 {
-  "updatedAt": "2026-12-31T01:44:38.863Z",
+  "updatedAt": "2026-12-31T11:46:36.951Z",
   "coverage": {
-    "start": "2026-12-30",
+    "start": "2026-12-31",
     "end": "2027-01-27"
   },
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2026-12-31T01:44:38.863Z"
+      "updatedAt": "2026-12-31T11:46:36.951Z"
     },
     "velox": {
-      "status": "partial",
+      "status": "error",
       "updatedAt": "2026-12-30T13:46:33.061Z"
     }
   },
   "mock": false,
   "dates": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
@@ -34,13 +33,13 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2026-12-31T01:44:38.863Z",
+    "attemptedAt": "2026-12-31T11:46:36.951Z",
     "requests": {
       "ingresso": {
         "programming": 6
       },
       "velox": {
-        "programming": 8
+        "programming": 2
       }
     },
     "scopes": {
@@ -48,7 +47,6 @@
         {
           "target": "cinemark-riomar",
           "dates": [
-            "2026-12-30",
             "2026-12-31",
             "2027-01-01",
             "2027-01-02",
@@ -66,7 +64,7 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 284
+          "sessions": 279
         },
         {
           "target": "uci-shopping-recife",
@@ -173,7 +171,7 @@
       "velox": [
         {
           "target": "FJN",
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "dates": [],
           "status": "error",
           "sessions": 0,
@@ -181,78 +179,17 @@
         },
         {
           "target": "RSV",
-          "date": "2026-12-30",
-          "dates": [
-            "2026-12-30",
-            "2027-01-01",
-            "2027-01-02",
-            "2027-01-03",
-            "2027-01-04",
-            "2027-01-05",
-            "2027-01-06"
-          ],
-          "status": "ok",
-          "sessions": 13
-        },
-        {
-          "target": "RSV",
-          "date": "2027-01-01",
-          "dates": [
-            "2027-01-01"
-          ],
-          "status": "ok",
-          "sessions": 14
-        },
-        {
-          "target": "RSV",
-          "date": "2027-01-02",
-          "dates": [
-            "2027-01-02"
-          ],
-          "status": "ok",
-          "sessions": 14
-        },
-        {
-          "target": "RSV",
-          "date": "2027-01-03",
-          "dates": [
-            "2027-01-03"
-          ],
-          "status": "ok",
-          "sessions": 14
-        },
-        {
-          "target": "RSV",
-          "date": "2027-01-04",
-          "dates": [
-            "2027-01-04"
-          ],
-          "status": "ok",
-          "sessions": 14
-        },
-        {
-          "target": "RSV",
-          "date": "2027-01-05",
-          "dates": [
-            "2027-01-05"
-          ],
-          "status": "ok",
-          "sessions": 14
-        },
-        {
-          "target": "RSV",
-          "date": "2027-01-06",
-          "dates": [
-            "2027-01-06"
-          ],
-          "status": "ok",
-          "sessions": 14
+          "date": "2026-12-31",
+          "dates": [],
+          "status": "error",
+          "sessions": 0,
+          "error": "Velox retornou outra data no seletor: 2027-01-01"
         }
       ]
     },
     "duplicateFilms": 6,
     "duplicateSessions": 0,
-    "retainedSessions": 0
+    "retainedSessions": 84
   },
   "catalog": {
     "conflicts": [
@@ -335,12 +272,12 @@
       "search": 0,
       "details": 0
     },
-    "matched": 12,
+    "matched": 11,
     "ambiguous": 0,
     "unmatched": 0,
     "unchecked": 0,
     "special": 0,
-    "cached": 12,
+    "cached": 11,
     "filled": {},
     "errors": [],
     "review": []
