@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:46:10.865Z",
+  "updatedAt": "2027-01-01T14:46:18.877Z",
   "coverage": {
     "start": "2027-01-01",
     "end": "2027-01-27"
@@ -7,7 +7,7 @@
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2027-01-01T13:46:10.865Z"
+      "updatedAt": "2027-01-01T14:46:18.877Z"
     },
     "velox": {
       "status": "partial",
@@ -32,7 +32,7 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2027-01-01T13:46:10.865Z",
+    "attemptedAt": "2027-01-01T14:46:18.877Z",
     "requests": {
       "ingresso": {
         "programming": 6
