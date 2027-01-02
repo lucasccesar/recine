@@ -13727,6 +13727,127 @@
           ]
         }
       ]
+    },
+    "filme-velox-c2b171e51895d874265c838b9ae884b6": {
+      "checkedAt": "2027-01-02T13:46:50.413Z",
+      "fingerprint": "filme-45e914b327e8e1e38971f0a5eb0994af",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1758974,
+        "synopsis": "Road movie que viaja do Rio de Janeiro ao sertão da Bahia. Com a ajuda de três sobreviventes, a produção revisita um massacre de 1971, ocorrido sob a ditadura militar. O ataque tirou a vida do capitão Carlos Lamarca — inimigo público número um do regime — e de José Campos Barreto (Zequinha), líder comunitário e ex-dirigente de uma das raras greves operárias após o golpe militar. Após anos de medo e esquecimento, as cidades da tragédia hoje homenageiam ambos os homens.",
+        "tmdbOriginalTitle": "O Sertão das Nossas Memórias",
+        "originalReleaseYear": 2026,
+        "tmdbOriginalReleaseDate": "2026-10-02",
+        "tmdbInternationalReleaseDate": "2026-12-05",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/86QvHLkKW0x3pMF3Dc3NSudD62J.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/pxWKguXRwFBsAsQpuWjzYkxKnxv.jpg",
+        "tmdbVideos": [],
+        "voteCount": 0,
+        "durationMinutes": 100,
+        "productionCountries": [
+          "BR"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 1758974,
+          "title": "O Sertão das Nossas Memórias",
+          "originalTitle": "O Sertão das Nossas Memórias",
+          "year": 2026,
+          "durationMinutes": 100,
+          "internationalReleaseDate": "2026-12-05",
+          "score": 13,
+          "decision": "accepted",
+          "reasons": [
+            "Título confirmado após normalização",
+            "Título original coincide com o principal do TMDB",
+            "Ano da data local coincide com o de uma exibição brasileira",
+            "Duração idêntica",
+            "Título confirmado e vantagem suficiente sobre os demais candidatos"
+          ]
+        }
+      ]
+    },
+    "filme-velox-c08a2c015445e280ee222d823e2ab939": {
+      "checkedAt": "2027-01-02T13:46:50.413Z",
+      "fingerprint": "filme-4abb73e4ef7693112ad6aad8701e594b",
+      "status": "matched",
+      "data": {
+        "tmdbId": 1564614,
+        "imdbId": "tt39143902",
+        "synopsis": "Dois adolescentes precisam escapar de um monstro violento capaz de se transformar na pessoa que a vítima mais deseja no mundo. Por estarem apaixonados, a criatura assume a aparência de um para atrair o outro, transformando o afeto em uma armadilha de sobrevivência.",
+        "tmdbOriginalTitle": "Leviticus",
+        "originalReleaseYear": 2026,
+        "tmdbOriginalReleaseDate": "2026-06-17",
+        "tmdbInternationalReleaseDate": "2026-01-23",
+        "tmdbBrazilianReleaseDate": "2026-11-26",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ekFr4AyEpwyIHK1R3VOYDXN2PqL.jpg",
+        "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/5M2dI8TJeRNY3Aeidhp3Ujrb3aI.jpg",
+        "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=WXuK0vlFxII",
+        "tmdbVideos": [
+          {
+            "key": "WXuK0vlFxII",
+            "name": "Official Trailer",
+            "type": "Trailer",
+            "official": true,
+            "language": "en",
+            "publishedAt": "2026-04-22T16:00:59.000Z"
+          },
+          {
+            "key": "SAbdJ64fa8M",
+            "name": "Deliverance Clip",
+            "type": "Clip",
+            "official": true,
+            "language": "en",
+            "publishedAt": "2026-06-16T21:32:54.000Z"
+          },
+          {
+            "key": "yaDmMc1nRN8",
+            "name": "Adrian Chiarella, Joe Bird, and Stacy Clausen on Leviticus",
+            "type": "Featurette",
+            "official": true,
+            "language": "en",
+            "publishedAt": "2026-04-10T22:23:21.000Z"
+          },
+          {
+            "key": "iAirBVlk2-A",
+            "name": "Meet the Artist 2026: Adrian Chiarella on “Leviticus”",
+            "type": "Featurette",
+            "official": true,
+            "language": "en",
+            "publishedAt": "2025-12-31T18:12:57.000Z"
+          }
+        ],
+        "score": 6.844,
+        "voteCount": 719,
+        "durationMinutes": 88,
+        "productionCountries": [
+          "AU",
+          "US"
+        ]
+      },
+      "evidence": [
+        {
+          "id": 1564614,
+          "title": "Leviticus: Ritual de Sangue",
+          "originalTitle": "Leviticus",
+          "year": 2026,
+          "durationMinutes": 88,
+          "internationalReleaseDate": "2026-01-23",
+          "brazilianReleaseDate": "2026-11-26",
+          "score": 20,
+          "decision": "accepted",
+          "reasons": [
+            "Títulos local e original confirmados",
+            "Título original coincide com o principal do TMDB",
+            "Dois títulos distintos identificam a mesma obra",
+            "Data do fornecedor coincide com uma estreia ou exibição brasileira",
+            "Duração idêntica",
+            "Título confirmado e vantagem suficiente sobre os demais candidatos"
+          ]
+        }
+      ]
     }
   }
 }

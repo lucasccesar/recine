@@ -1,1897 +1,5 @@
 [
   {
-    "id": "velox-6974bdac9e43f5e57745b8cc110fbe5b",
-    "externalRoomId": "RSVS01",
-    "programmingDate": "2027-01-01",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 01",
-    "startsAt": "2027-01-01T17:00:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
-  },
-  {
-    "id": "velox-92ea82e79a7e851e4790ca69a2337063",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2027-01-01",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2027-01-01T17:20:00.000Z",
-    "language": "dublado",
-    "attributes": [
-      "Dublado",
-      "DUB",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
-  },
-  {
-    "id": "velox-750d90b682337d9ac93581d2946af09f",
-    "externalRoomId": "RSVS02",
-    "programmingDate": "2027-01-01",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 02",
-    "startsAt": "2027-01-01T17:50:00.000Z",
-    "language": "dublado",
-    "attributes": [
-      "Dublado",
-      "DUB",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-aa5eedd07c52f05a586bccea7e240b48",
-    "externalRoomId": "RSVS04",
-    "programmingDate": "2027-01-01",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 04",
-    "startsAt": "2027-01-01T18:20:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "velox-2507a66692b516fad0bcd7c1e0ddd2fe",
-    "externalRoomId": "RSVS01",
-    "programmingDate": "2027-01-01",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 01",
-    "startsAt": "2027-01-01T19:20:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
-  },
-  {
-    "id": "velox-71a4d4fa144daa82784aa4c6e3953891",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2027-01-01",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2027-01-01T19:20:00.000Z",
-    "language": "dublado",
-    "attributes": [
-      "Dublado",
-      "DUB",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
-  },
-  {
-    "id": "ingresso-85d3373f55ab3113d9df8592617bef9c",
-    "externalId": "88052124",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 5",
-    "startsAt": "2027-01-01T20:45:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88052124&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-a4fe04d66fa1e337ba4d68d4acf7c0a7",
-    "externalId": "88066810",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 10",
-    "startsAt": "2027-01-01T20:45:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88066810&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-977793513f2adad9040e9cd71a92c09e",
-    "externalId": "88049133",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 5",
-    "startsAt": "2027-01-01T20:50:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049133&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
-  },
-  {
-    "id": "velox-76c5690425902edddb5687ef11360c7c",
-    "externalRoomId": "RSVS02",
-    "programmingDate": "2027-01-01",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 02",
-    "startsAt": "2027-01-01T20:50:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "encerrada",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-87a30aea12a10b10cf9159b7c3b2aab3",
-    "externalId": "88035345",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 12",
-    "startsAt": "2027-01-01T21:00:00.000Z",
-    "language": "dublado",
-    "format": "XD",
-    "formats": [
-      "3D",
-      "XD",
-      "Infinity Vision"
-    ],
-    "attributes": [
-      "3D",
-      "XD",
-      "D-Box",
-      "Infinity Vision",
-      "Dublado",
-      "D-BOX",
-      "INFINITY VISION",
-      "DUB"
-    ],
-    "price": 121.97,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035345&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-feb982123668717d4fbc946eb0af29ea",
-    "externalId": "88066970",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 3",
-    "startsAt": "2027-01-01T21:00:00.000Z",
-    "language": "legendado",
-    "format": "Infinity Vision",
-    "attributes": [
-      "Infinity Vision",
-      "Legendado",
-      "INFINITY VISION",
-      "LEG"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88066970&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-03575ca6acfdd6db70fdb0d2ca396218",
-    "externalId": "88066059",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 3",
-    "startsAt": "2027-01-01T21:05:00.000Z",
-    "language": "dublado",
-    "format": "3D",
-    "attributes": [
-      "3D",
-      "Dublado",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88066059&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-d2cd54f09df4a78576308da868d84cfc",
-    "externalId": "88052132",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 3",
-    "startsAt": "2027-01-01T21:10:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88052132&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-ee6a0da33f1312fc485fee10582298d2",
-    "externalId": "88078212",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 5",
-    "startsAt": "2027-01-01T21:15:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 36.48,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88078212&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
-  },
-  {
-    "id": "ingresso-20cfe16eb9262bcdd2840c2830d269ac",
-    "externalId": "88065460",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 1",
-    "startsAt": "2027-01-01T21:20:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88065460&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
-  },
-  {
-    "id": "ingresso-3efddba08ef7fdb0e3340f0052ffc27d",
-    "externalId": "88047672",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 1",
-    "startsAt": "2027-01-01T21:20:00.000Z",
-    "language": "legendado",
-    "format": "IMAX",
-    "attributes": [
-      "IMAX",
-      "Legendado",
-      "LEG"
-    ],
-    "price": 59.27,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88047672&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-47a040501ab54d354ddc79f4b3e9d563",
-    "externalId": "88066965",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 7",
-    "startsAt": "2027-01-01T21:20:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88066965&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-66b2bac03b0e98f86e6cbf4010eeb73f",
-    "externalId": "88035385",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 7",
-    "startsAt": "2027-01-01T21:20:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 57,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035385&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-875eaf8e45265d7c4953e02399b50750",
-    "externalId": "88078247",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 2",
-    "startsAt": "2027-01-01T21:20:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 36.48,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88078247&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-c5d9ca8ce92fc86fb18f29c4d4ad5aa5",
-    "externalId": "88052117",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 7",
-    "startsAt": "2027-01-01T21:20:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88052117&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
-  },
-  {
-    "id": "velox-93e025ab5a7fcf167cf1f507e3eddcf7",
-    "externalId": "11f202e84cd6535980e69ae9bbbc5a12",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2027-01-01",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2027-01-01T21:20:00.000Z",
-    "language": "dublado",
-    "attributes": [
-      "Dublado",
-      "DUB",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "disponivel",
-    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Angry-Birds-3-O-Filme/PMC-Moviemax-Rosa-e-Silva/2027-01-01/11f202e84cd6535980e69ae9bbbc5a12",
-    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
-  },
-  {
-    "id": "ingresso-19e1d0f03643338f2cc1fd3e20e57918",
-    "externalId": "88049144",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 2",
-    "startsAt": "2027-01-01T21:25:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049144&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=tigre-de-papel",
-    "preSale": true,
-    "status": "pre-venda",
-    "movieId": "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72"
-  },
-  {
-    "id": "ingresso-5087b167c83dc8a5da5c4fac5a67b6ee",
-    "externalId": "88047583",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 4",
-    "startsAt": "2027-01-01T21:30:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "formats": [
-      "3D",
-      "VIP"
-    ],
-    "attributes": [
-      "3D",
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 93.47,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88047583&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-7b780a06b354b41207106597cd17ba45",
-    "externalId": "88035306",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 8",
-    "startsAt": "2027-01-01T21:30:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 57,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035306&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
-  },
-  {
-    "id": "velox-e053735310802aee5a5bd671ea451d08",
-    "externalId": "11f202e84cd6536980e69ae9bbbc5a12",
-    "externalRoomId": "RSVS04",
-    "programmingDate": "2027-01-01",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 04",
-    "startsAt": "2027-01-01T21:30:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "disponivel",
-    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Tigre-de-Papel/PMC-Moviemax-Rosa-e-Silva/2027-01-01/11f202e84cd6536980e69ae9bbbc5a12",
-    "movieId": "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72"
-  },
-  {
-    "id": "ingresso-276617099c8bfba4acac1451e803d030",
-    "externalId": "88065366",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 4",
-    "startsAt": "2027-01-01T21:40:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 29.64,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88065366&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-55e19f3dcf64c4776389c9774f913bf5",
-    "externalId": "88049142",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 1",
-    "startsAt": "2027-01-01T21:40:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049142&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-c2e2f9a2d527142f35ec563979e76f1f",
-    "externalId": "88052142",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 2",
-    "startsAt": "2027-01-01T21:40:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88052142&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-7bc5963c85f3046282cdcbe1c4e43d51",
-    "externalId": "11f202e84cd6537980e69ae9bbbc5a12",
-    "externalRoomId": "RSVS01",
-    "programmingDate": "2027-01-01",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 01",
-    "startsAt": "2027-01-01T21:40:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "disponivel",
-    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/PMC-Moviemax-Rosa-e-Silva/2027-01-01/11f202e84cd6537980e69ae9bbbc5a12",
-    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
-  },
-  {
-    "id": "ingresso-ef2d5685dd863e45bb348c6f71767e55",
-    "externalId": "88066844",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 9",
-    "startsAt": "2027-01-01T21:50:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88066844&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
-  },
-  {
-    "id": "ingresso-f224cc284a14850b6f9d897ee680876e",
-    "externalId": "88035668",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 5",
-    "startsAt": "2027-01-01T21:50:00.000Z",
-    "language": "nacional",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Nacional",
-      "2D",
-      "NAC"
-    ],
-    "price": 57,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035668&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=a-margem-do-rio",
-    "preSale": true,
-    "status": "pre-venda",
-    "movieId": "filme-ingresso-cb22501602089fad25893ea08a4e4bb2"
-  },
-  {
-    "id": "ingresso-f3e9979656b803781548cd655c99dc85",
-    "externalId": "88050664",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 10",
-    "startsAt": "2027-01-01T21:55:00.000Z",
-    "language": "dublado",
-    "format": "XPLUS",
-    "formats": [
-      "3D",
-      "XPLUS",
-      "Infinity Vision"
-    ],
-    "attributes": [
-      "3D",
-      "XPLUS",
-      "Infinity Vision",
-      "Dublado",
-      "INFINITY VISION",
-      "DUB"
-    ],
-    "price": 59.27,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88050664&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-051f582b9895cb545e2589cfdb50da97",
-    "externalId": "88065369",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 5",
-    "startsAt": "2027-01-01T22:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88065369&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-7bb8c94b640da761076d229553670551",
-    "externalId": "88035279",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 4",
-    "startsAt": "2027-01-01T22:00:00.000Z",
-    "language": "legendado",
-    "format": "3D",
-    "attributes": [
-      "3D",
-      "Legendado",
-      "LEG"
-    ],
-    "price": 68.39,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035279&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-c52009454a93f9c685ad0e60b2dd6fcc",
-    "externalId": "88066739",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 8",
-    "startsAt": "2027-01-01T22:00:00.000Z",
-    "language": "dublado",
-    "format": "Infinity Vision",
-    "attributes": [
-      "Infinity Vision",
-      "Dublado",
-      "INFINITY VISION",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88066739&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-6aef1c28fa7da2a7b0bf23fb51d10ec6",
-    "externalId": "88035384",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Bradesco Prime 1",
-    "startsAt": "2027-01-01T22:05:00.000Z",
-    "language": "legendado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Legendado",
-      "VIP",
-      "LEG"
-    ],
-    "price": 102.59,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035384&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "indisponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-5d63fb2cac60fa694d308e44005f5b28",
-    "externalId": "88047580",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 3",
-    "startsAt": "2027-01-01T22:10:00.000Z",
-    "language": "legendado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Legendado",
-      "VIP",
-      "LEG"
-    ],
-    "price": 88.91,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88047580&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=tigre-de-papel",
-    "preSale": true,
-    "status": "pre-venda",
-    "movieId": "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72"
-  },
-  {
-    "id": "ingresso-8aa3d1ff07e3cd1bab70bc2d23e48d05",
-    "externalId": "88052102",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 1",
-    "startsAt": "2027-01-01T22:10:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88052102&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
-  },
-  {
-    "id": "ingresso-4a7fdafa58c3c17322b3aa99dbdeba76",
-    "externalId": "88035192",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 11",
-    "startsAt": "2027-01-01T22:20:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 57,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035192&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-6aec6a78b72a85249fd848cfcab4477b",
-    "externalId": "88078249",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 4",
-    "startsAt": "2027-01-01T22:20:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 36.48,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88078249&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-f9c43c48bbd3b7fb8e88f1475389232b",
-    "externalId": "88078035",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 3",
-    "startsAt": "2027-01-01T22:30:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 36.48,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88078035&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
-  },
-  {
-    "id": "ingresso-6f173b594237b76a7602d9f86f3df213",
-    "externalId": "88035242",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 10",
-    "startsAt": "2027-01-01T22:40:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 57,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035242&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-50a8d3c75fe92f3d87235394e0334e90",
-    "externalId": "88066064",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 2",
-    "startsAt": "2027-01-01T22:45:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88066064&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-e4178c2745e2bb9fc3c29daaa2709213",
-    "externalId": "88049143",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 5",
-    "startsAt": "2027-01-01T22:55:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049143&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=angry-birds-3-o-filme",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
-  },
-  {
-    "id": "ingresso-60b808a54894664e2b8515c3bac257a4",
-    "externalId": "88078566",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 6",
-    "startsAt": "2027-01-01T23:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 36.48,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88078566&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-f4d8784d5e5fbc2819a7fbee24a1753e"
-  },
-  {
-    "id": "ingresso-992b2a93b38cd6f09f63fafa5b198be6",
-    "externalId": "88035305",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 9",
-    "startsAt": "2027-01-01T23:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 57,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035305&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-e7686a11f2a93c366ff935b6986a2637",
-    "externalId": "88052107",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 4",
-    "startsAt": "2027-01-01T23:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 31.92,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88052107&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-13c372673274279ed2c76ce7cfb426b2",
-    "externalId": "88052140",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 9",
-    "startsAt": "2027-01-01T23:10:00.000Z",
-    "language": "dublado",
-    "format": "Infinity Vision",
-    "attributes": [
-      "Infinity Vision",
-      "Dublado",
-      "INFINITY VISION",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88052140&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-341e2d44e7694febf97329680ef355a5",
-    "externalId": "88078068",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 1",
-    "startsAt": "2027-01-01T23:20:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 36.48,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88078068&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-cc6638ce5858bd0e5e9eab2cd1f313d2",
-    "externalId": "88035244",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 6",
-    "startsAt": "2027-01-01T23:20:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 57,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035244&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-a7eed75d673538d256ff64ab8b1b568c",
-    "externalId": "88052138",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 6",
-    "startsAt": "2027-01-01T23:25:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88052138&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-2497496bffe03660cabed24abf799a3e",
-    "externalId": "88065466",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 1",
-    "startsAt": "2027-01-01T23:30:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88065466&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-765401ef426702f72dd490f226c19742",
-    "externalId": "88035181",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 3",
-    "startsAt": "2027-01-01T23:30:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "D-Box",
-      "Legendado",
-      "D-BOX",
-      "LEG"
-    ],
-    "price": 85.49,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035181&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-96966baf857a8e300d63ed000799f1cc",
-    "externalId": "88078243",
-    "source": "ingresso",
-    "cinemaId": "kinoplex-boa-vista",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 5",
-    "startsAt": "2027-01-01T23:30:00.000Z",
-    "language": "nacional",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Nacional",
-      "2D",
-      "NAC"
-    ],
-    "price": 36.48,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88078243&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-66602cd1136eae45f4dad6e9e8bb8dff"
-  },
-  {
-    "id": "velox-e6716c318108a88f1ee30df09c6aa761",
-    "externalId": "11f2039d7f064f6380e69ae9bbbc5a12",
-    "externalRoomId": "RSVS03",
-    "programmingDate": "2027-01-01",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 03",
-    "startsAt": "2027-01-01T23:30:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "disponivel",
-    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Duna-Parte-3/PMC-Moviemax-Rosa-e-Silva/2027-01-01/11f2039d7f064f6380e69ae9bbbc5a12",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-549241d9a86c74cca0741c371ddfd4f5",
-    "externalId": "88052116",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 7",
-    "startsAt": "2027-01-01T23:40:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88052116&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-722670ab6eb6e2d26253fbaff74b808a",
-    "externalId": "88049164",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 4",
-    "startsAt": "2027-01-01T23:40:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049164&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-ee68fbe6cef6e572462781aa90110a26",
-    "externalId": "88035202",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Bradesco Prime 2",
-    "startsAt": "2027-01-01T23:40:00.000Z",
-    "language": "legendado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Legendado",
-      "VIP",
-      "LEG"
-    ],
-    "price": 102.59,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035202&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "indisponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-06a52660be391197543f8b2ec98e8520",
-    "externalId": "11f2039d7f064f7380e69ae9bbbc5a12",
-    "externalRoomId": "RSVS04",
-    "programmingDate": "2027-01-01",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 04",
-    "startsAt": "2027-01-01T23:40:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "disponivel",
-    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Tudo-Pode-Ser-Visto/PMC-Moviemax-Rosa-e-Silva/2027-01-01/11f2039d7f064f7380e69ae9bbbc5a12",
-    "movieId": "filme-velox-2c184b3f5e00bf583c8ff61327618867"
-  },
-  {
-    "id": "ingresso-9956590670a7a321f00dd911f6c4bf86",
-    "externalId": "88047600",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 2",
-    "startsAt": "2027-01-01T23:45:00.000Z",
-    "language": "legendado",
-    "format": "VIP",
-    "formats": [
-      "VIP",
-      "Infinity Vision"
-    ],
-    "attributes": [
-      "Vip",
-      "Infinity Vision",
-      "Legendado",
-      "VIP",
-      "INFINITY VISION",
-      "LEG"
-    ],
-    "price": 88.91,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88047600&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-03b0594a587cef11046cba85ff826eec",
-    "externalId": "88066740",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 10",
-    "startsAt": "2027-01-01T23:50:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88066740&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-a38fb8a9bb83e1ed77cff2f17fc67620",
-    "externalId": "88049154",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 2",
-    "startsAt": "2027-01-01T23:50:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 29.64,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049154&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "velox-21d46aa63bbcb9880557d1ab237265f2",
-    "externalId": "11f202e84cd653a980e69ae9bbbc5a12",
-    "externalRoomId": "RSVS02",
-    "programmingDate": "2027-01-01",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 02",
-    "startsAt": "2027-01-01T23:50:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "disponivel",
-    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Vingadores-Doutor-Destino/PMC-Moviemax-Rosa-e-Silva/2027-01-01/11f202e84cd653a980e69ae9bbbc5a12",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-29b82c0af8e512c843d23ec33cffc800",
-    "externalId": "88052134",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 5",
-    "startsAt": "2027-01-01T23:55:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88052134&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-4a4c77f79a48ae3de7a3fa18b35e1896",
-    "externalId": "88035204",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 8",
-    "startsAt": "2027-01-02T00:00:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 57,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035204&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-a69f8a6f0c0998c64da46e2303573ff0",
-    "externalId": "88066715",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 3",
-    "startsAt": "2027-01-02T00:00:00.000Z",
-    "language": "legendado",
-    "format": "Infinity Vision",
-    "attributes": [
-      "Infinity Vision",
-      "Legendado",
-      "INFINITY VISION",
-      "LEG"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88066715&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "velox-2da066ba100de07785c2364dafdd0e54",
-    "externalId": "11f202e84cd653b980e69ae9bbbc5a12",
-    "externalRoomId": "RSVS01",
-    "programmingDate": "2027-01-01",
-    "cinemaId": "moviemax-rosa-e-silva",
-    "source": "velox",
-    "auditorium": "Rosa e Silva - Sala 01",
-    "startsAt": "2027-01-02T00:00:00.000Z",
-    "language": "legendado",
-    "attributes": [
-      "Legendado",
-      "LEG",
-      "Poltrona Numerada",
-      "NUMERADA"
-    ],
-    "status": "disponivel",
-    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/PMC-Moviemax-Rosa-e-Silva/2027-01-01/11f202e84cd653b980e69ae9bbbc5a12",
-    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
-  },
-  {
-    "id": "ingresso-db016236cac1e46d6b0097600db06c5b",
-    "externalId": "88065871",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 3",
-    "startsAt": "2027-01-02T00:10:00.000Z",
-    "language": "dublado",
-    "format": "3D",
-    "attributes": [
-      "3D",
-      "Dublado",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88065871&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-03f32b7b4a205efdf84e89617db8e266",
-    "externalId": "88066987",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 9",
-    "startsAt": "2027-01-02T00:15:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88066987&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-b187e37474d5d0ba1b59d99fd2859e04",
-    "externalId": "88052126",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 3",
-    "startsAt": "2027-01-02T00:15:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88052126&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-bc13175f55cbd389cc31906165c9b661",
-    "externalId": "88035392",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 12",
-    "startsAt": "2027-01-02T00:20:00.000Z",
-    "language": "legendado",
-    "format": "XD",
-    "formats": [
-      "3D",
-      "XD",
-      "Infinity Vision"
-    ],
-    "attributes": [
-      "3D",
-      "XD",
-      "D-Box",
-      "Infinity Vision",
-      "Legendado",
-      "D-BOX",
-      "INFINITY VISION",
-      "LEG"
-    ],
-    "price": 121.97,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035392&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-19c6629d3c182fb437e016c48397f796",
-    "externalId": "88052109",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 1",
-    "startsAt": "2027-01-02T00:30:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88052109&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-a0d273c16671711d2280fc04ba5f24b5",
-    "externalId": "88035309",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 5",
-    "startsAt": "2027-01-02T00:30:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 57,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035309&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-bcfa4388cfcfdfedac860b8c94c80a3a",
-    "externalId": "88047683",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 1",
-    "startsAt": "2027-01-02T00:30:00.000Z",
-    "language": "legendado",
-    "format": "IMAX",
-    "attributes": [
-      "IMAX",
-      "Legendado",
-      "LEG"
-    ],
-    "price": 59.27,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88047683&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=duna-parte-3",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-756ca7728955a66bfdd9a515eff08078"
-  },
-  {
-    "id": "ingresso-dd241e2e69e716b25ec189916ea7788a",
-    "externalId": "88066876",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 7",
-    "startsAt": "2027-01-02T00:30:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88066876&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-d1b39ff91e17d2509802cc3d2efabab1",
-    "externalId": "88047771",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 4",
-    "startsAt": "2027-01-02T00:35:00.000Z",
-    "language": "dublado",
-    "format": "VIP",
-    "formats": [
-      "3D",
-      "VIP"
-    ],
-    "attributes": [
-      "3D",
-      "Vip",
-      "Dublado",
-      "VIP",
-      "DUB"
-    ],
-    "price": 93.47,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88047771&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-81c7a30537694d91b3bd0cd1a0326638",
-    "externalId": "88035182",
-    "source": "ingresso",
-    "cinemaId": "cinemark-riomar",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 7",
-    "startsAt": "2027-01-02T00:40:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 57,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88035182&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-9bbb21b6ac21804565d0658a0661d889",
-    "externalId": "88047586",
-    "source": "ingresso",
-    "cinemaId": "uci-recife-de-lux",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 3",
-    "startsAt": "2027-01-02T00:40:00.000Z",
-    "language": "legendado",
-    "format": "VIP",
-    "attributes": [
-      "Vip",
-      "Legendado",
-      "VIP",
-      "LEG"
-    ],
-    "price": 88.91,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88047586&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
-  },
-  {
-    "id": "ingresso-3404ef334ed02b150521f53e2a812b0e",
-    "externalId": "88052133",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 2",
-    "startsAt": "2027-01-02T00:45:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88052133&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-620c1117f359a93d106d0ed98ef8802b",
-    "externalId": "88049410",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 1",
-    "startsAt": "2027-01-02T00:45:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049410&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-dc49c0e900413ea80f54f290356707fa",
-    "externalId": "88065467",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 4",
-    "startsAt": "2027-01-02T00:45:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88065467&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-55c00de963249558bb95da03b50027a4",
-    "externalId": "88049366",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 5",
-    "startsAt": "2027-01-02T01:00:00.000Z",
-    "language": "legendado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Legendado",
-      "2D",
-      "LEG"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88049366&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=covarde",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
-  },
-  {
-    "id": "ingresso-e31ebb0c2bdc61154e9f676b88643507",
-    "externalId": "88050657",
-    "source": "ingresso",
-    "cinemaId": "uci-tacaruna",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 10",
-    "startsAt": "2027-01-02T01:00:00.000Z",
-    "language": "dublado",
-    "format": "XPLUS",
-    "formats": [
-      "3D",
-      "XPLUS",
-      "Infinity Vision"
-    ],
-    "attributes": [
-      "3D",
-      "XPLUS",
-      "Infinity Vision",
-      "Dublado",
-      "INFINITY VISION",
-      "DUB"
-    ],
-    "price": 59.27,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88050657&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-8eb0b97e41aaf64fe5233d5296651cdd",
-    "externalId": "88065363",
-    "source": "ingresso",
-    "cinemaId": "uci-plaza",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 5",
-    "startsAt": "2027-01-02T01:05:00.000Z",
-    "language": "dublado",
-    "format": "2D",
-    "attributes": [
-      "Normal",
-      "Dublado",
-      "2D",
-      "DUB"
-    ],
-    "price": 51.3,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88065363&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
-    "id": "ingresso-d090a9a2229f941cb770bdc3a991f3a4",
-    "externalId": "88066975",
-    "source": "ingresso",
-    "cinemaId": "uci-shopping-recife",
-    "programmingDate": "2027-01-01",
-    "auditorium": "Sala 8",
-    "startsAt": "2027-01-02T01:05:00.000Z",
-    "language": "dublado",
-    "format": "Infinity Vision",
-    "attributes": [
-      "Infinity Vision",
-      "Dublado",
-      "INFINITY VISION",
-      "DUB"
-    ],
-    "price": 54.72,
-    "bookingUrl": "https://checkout.ingresso.com/?sessionId=88066975&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=vingadores-doutor-destino",
-    "preSale": false,
-    "status": "disponivel",
-    "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
-  },
-  {
     "id": "ingresso-8a05399a03ec82069fac5721e79f2ca2",
     "externalId": "88035183",
     "source": "ingresso",
@@ -2962,6 +1070,26 @@
     "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
   },
   {
+    "id": "velox-fd05fafdc435957e187ae42596e2172c",
+    "externalId": "11f2046f0b30225380e69ae9bbbc5a12",
+    "externalRoomId": "FJNS01",
+    "programmingDate": "2027-01-02",
+    "cinemaId": "fundacao-porto",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Porto",
+    "startsAt": "2027-01-02T17:40:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Minotauro/Fundacao-Joaquim-Nabuco/2027-01-02/11f2046f0b30225380e69ae9bbbc5a12",
+    "movieId": "filme-velox-02928a17e96e11399549b95c72edc180"
+  },
+  {
     "id": "ingresso-b69c0e847514278e942587393d0040cb",
     "externalId": "88035188",
     "source": "ingresso",
@@ -3517,6 +1645,26 @@
     "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
+    "id": "velox-894635a5c32a0ca9114d86d7fad4cd33",
+    "externalId": "11f2046f0b30225b80e69ae9bbbc5a12",
+    "externalRoomId": "FJNS02",
+    "programmingDate": "2027-01-02",
+    "cinemaId": "fundacao-museu",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Museu",
+    "startsAt": "2027-01-02T19:00:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Sertao-Das-Nossas-Memorias/Fundacao-Joaquim-Nabuco/2027-01-02/11f2046f0b30225b80e69ae9bbbc5a12",
+    "movieId": "filme-velox-c2b171e51895d874265c838b9ae884b6"
+  },
+  {
     "id": "ingresso-536017a1bb7254ad98759f3b270dd193",
     "externalId": "88035248",
     "source": "ingresso",
@@ -3863,6 +2011,26 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "velox-7ec6afda31ae0d4e56d927a60d00ce23",
+    "externalId": "11f2046f0b30226180e69ae9bbbc5a12",
+    "externalRoomId": "FJNS01",
+    "programmingDate": "2027-01-02",
+    "cinemaId": "fundacao-porto",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Porto",
+    "startsAt": "2027-01-02T20:10:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/Fundacao-Joaquim-Nabuco/2027-01-02/11f2046f0b30226180e69ae9bbbc5a12",
+    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
+  },
+  {
     "id": "ingresso-0444acf19182539d851f25a8af1ff18f",
     "externalId": "88035219",
     "source": "ingresso",
@@ -4092,6 +2260,26 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "velox-4a3daf9d90480396dd185497714e1053",
+    "externalId": "11f2046f0b30226780e69ae9bbbc5a12",
+    "externalRoomId": "FJNS02",
+    "programmingDate": "2027-01-02",
+    "cinemaId": "fundacao-museu",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Museu",
+    "startsAt": "2027-01-02T21:00:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Sertao-Das-Nossas-Memorias/Fundacao-Joaquim-Nabuco/2027-01-02/11f2046f0b30226780e69ae9bbbc5a12",
+    "movieId": "filme-velox-c2b171e51895d874265c838b9ae884b6"
   },
   {
     "id": "ingresso-25760b39b2433ff7defbf801fbbcfa30",
@@ -4713,6 +2901,26 @@
     "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
   },
   {
+    "id": "velox-7f3d4105de85a8d246ee525ec3c8e41f",
+    "externalId": "11f2046f0b30226d80e69ae9bbbc5a12",
+    "externalRoomId": "FJNS03",
+    "programmingDate": "2027-01-02",
+    "cinemaId": "fundacao-derby",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Derby",
+    "startsAt": "2027-01-02T22:10:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/A-Margem-do-Rio/Fundacao-Joaquim-Nabuco/2027-01-02/11f2046f0b30226d80e69ae9bbbc5a12",
+    "movieId": "filme-ingresso-cb22501602089fad25893ea08a4e4bb2"
+  },
+  {
     "id": "ingresso-d3c5ef8b02876ee5c9a8bcef66c9dea0",
     "externalId": "88035295",
     "source": "ingresso",
@@ -4755,6 +2963,26 @@
     "preSale": true,
     "status": "pre-venda",
     "movieId": "filme-velox-48a946d1ab8fd7cf3608b41e8ebc6f72"
+  },
+  {
+    "id": "velox-1a3f9a781ddef968c411bf931b0f85a0",
+    "externalId": "11f2046f0b30227380e69ae9bbbc5a12",
+    "externalRoomId": "FJNS01",
+    "programmingDate": "2027-01-02",
+    "cinemaId": "fundacao-porto",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Porto",
+    "startsAt": "2027-01-02T22:30:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Filhas-da-Noite/Fundacao-Joaquim-Nabuco/2027-01-02/11f2046f0b30227380e69ae9bbbc5a12",
+    "movieId": "filme-velox-ca87d3fd0c19e2684500e439e9c907f8"
   },
   {
     "id": "ingresso-44b4301ffd0b9134403abce17c13f410",
@@ -4909,6 +3137,26 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "velox-3779867f80a28a1b46b6a9c895a730d8",
+    "externalId": "11f2046f0b30227980e69ae9bbbc5a12",
+    "externalRoomId": "FJNS02",
+    "programmingDate": "2027-01-02",
+    "cinemaId": "fundacao-museu",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Museu",
+    "startsAt": "2027-01-02T23:00:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Os-Demonios/Fundacao-Joaquim-Nabuco/2027-01-02/11f2046f0b30227980e69ae9bbbc5a12",
+    "movieId": "filme-velox-cb441b1a1b2b59f5193b25da77bddf62"
   },
   {
     "id": "ingresso-a9d81124700c9dfc3943f1a2fa3fba21",
@@ -5417,6 +3665,26 @@
     "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
   },
   {
+    "id": "velox-b92bc7b64876542dc03cd6cdd5733531",
+    "externalId": "11f2046f0b30227f80e69ae9bbbc5a12",
+    "externalRoomId": "FJNS03",
+    "programmingDate": "2027-01-02",
+    "cinemaId": "fundacao-derby",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Derby",
+    "startsAt": "2027-01-03T00:25:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/Fundacao-Joaquim-Nabuco/2027-01-02/11f2046f0b30227f80e69ae9bbbc5a12",
+    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
+  },
+  {
     "id": "ingresso-47a7c03539fff578277b287a10e58959",
     "externalId": "88052230",
     "source": "ingresso",
@@ -5864,6 +4132,24 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "velox-80e2ba90e7c2d2ba12ca26dccd8bd334",
+    "externalRoomId": "FJNS03",
+    "programmingDate": "2027-01-02",
+    "cinemaId": "fundacao-derby",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Derby",
+    "startsAt": "2027-01-03T02:45:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "indisponivel",
+    "movieId": "filme-velox-c08a2c015445e280ee222d823e2ab939"
   },
   {
     "id": "ingresso-47a36f8b7db53175b57ca8f354a5d3b6",
@@ -6722,6 +5008,26 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "velox-3541d9f0a68e72ea56bacabc4f7eea9d",
+    "externalId": "11f2046f0b30229380e69ae9bbbc5a12",
+    "externalRoomId": "FJNS01",
+    "programmingDate": "2027-01-03",
+    "cinemaId": "fundacao-porto",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Porto",
+    "startsAt": "2027-01-03T17:00:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Filhas-da-Noite/Fundacao-Joaquim-Nabuco/2027-01-03/11f2046f0b30229380e69ae9bbbc5a12",
+    "movieId": "filme-velox-ca87d3fd0c19e2684500e439e9c907f8"
+  },
+  {
     "id": "velox-a610e56cca29218627b77e6793b7dde6",
     "externalId": "11f202e84cd654a980e69ae9bbbc5a12",
     "externalRoomId": "RSVS01",
@@ -6740,6 +5046,26 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/PMC-Moviemax-Rosa-e-Silva/2027-01-03/11f202e84cd654a980e69ae9bbbc5a12",
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
+  },
+  {
+    "id": "velox-b5e76c1e915c7198401250448efb834c",
+    "externalId": "11f2046f0b30228d80e69ae9bbbc5a12",
+    "externalRoomId": "FJNS02",
+    "programmingDate": "2027-01-03",
+    "cinemaId": "fundacao-museu",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Museu",
+    "startsAt": "2027-01-03T17:00:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Sertao-Das-Nossas-Memorias/Fundacao-Joaquim-Nabuco/2027-01-03/11f2046f0b30228d80e69ae9bbbc5a12",
+    "movieId": "filme-velox-c2b171e51895d874265c838b9ae884b6"
   },
   {
     "id": "ingresso-e6c018055d010440d78674d071190cf4",
@@ -6847,6 +5173,26 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
+  },
+  {
+    "id": "velox-65d02a409123386a4e8120777dd02a8b",
+    "externalId": "11f2046f0b30229980e69ae9bbbc5a12",
+    "externalRoomId": "FJNS03",
+    "programmingDate": "2027-01-03",
+    "cinemaId": "fundacao-derby",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Derby",
+    "startsAt": "2027-01-03T17:30:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/Fundacao-Joaquim-Nabuco/2027-01-03/11f2046f0b30229980e69ae9bbbc5a12",
+    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
     "id": "ingresso-191256fec5882f2e13eb39c6c62e7411",
@@ -7520,6 +5866,26 @@
     "movieId": "filme-ingresso-a338fa23d09ba8304a74b58ff2dc77ad"
   },
   {
+    "id": "velox-02d706beb640ec7e9b63869b0852f2d1",
+    "externalId": "11f2046f0b30229f80e69ae9bbbc5a12",
+    "externalRoomId": "FJNS02",
+    "programmingDate": "2027-01-03",
+    "cinemaId": "fundacao-museu",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Museu",
+    "startsAt": "2027-01-03T19:00:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Tudo-Pode-Ser-Visto/Fundacao-Joaquim-Nabuco/2027-01-03/11f2046f0b30229f80e69ae9bbbc5a12",
+    "movieId": "filme-velox-2c184b3f5e00bf583c8ff61327618867"
+  },
+  {
     "id": "ingresso-106c629e38ba4c582a40baeea05cb4da",
     "externalId": "88035200",
     "source": "ingresso",
@@ -7584,6 +5950,26 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
+  },
+  {
+    "id": "velox-cb7400074a68cc4a4a4805ebf8c45084",
+    "externalId": "11f2046f0b3022a580e69ae9bbbc5a12",
+    "externalRoomId": "FJNS01",
+    "programmingDate": "2027-01-03",
+    "cinemaId": "fundacao-porto",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Porto",
+    "startsAt": "2027-01-03T19:10:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Minotauro/Fundacao-Joaquim-Nabuco/2027-01-03/11f2046f0b3022a580e69ae9bbbc5a12",
+    "movieId": "filme-velox-02928a17e96e11399549b95c72edc180"
   },
   {
     "id": "ingresso-572b6a22408c1ba4cf42d67aa38c5c59",
@@ -7668,6 +6054,26 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "velox-48e336e80b9720bac6e43fac90cd7117",
+    "externalId": "11f2046f0b3022ab80e69ae9bbbc5a12",
+    "externalRoomId": "FJNS03",
+    "programmingDate": "2027-01-03",
+    "cinemaId": "fundacao-derby",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Derby",
+    "startsAt": "2027-01-03T19:45:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/Fundacao-Joaquim-Nabuco/2027-01-03/11f2046f0b3022ab80e69ae9bbbc5a12",
+    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
     "id": "ingresso-394ae675a73f23de6286e32acbba0edb",
@@ -8490,6 +6896,26 @@
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
+    "id": "velox-877115ed0bedca9626db844c6590c0aa",
+    "externalId": "11f2046f0b3022b180e69ae9bbbc5a12",
+    "externalRoomId": "FJNS01",
+    "programmingDate": "2027-01-03",
+    "cinemaId": "fundacao-porto",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Porto",
+    "startsAt": "2027-01-03T21:40:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Filhas-da-Noite/Fundacao-Joaquim-Nabuco/2027-01-03/11f2046f0b3022b180e69ae9bbbc5a12",
+    "movieId": "filme-velox-ca87d3fd0c19e2684500e439e9c907f8"
+  },
+  {
     "id": "ingresso-0bd22c5a5397cbbf883a6c5204d33a46",
     "externalId": "88065456",
     "source": "ingresso",
@@ -8628,6 +7054,26 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "velox-b75d461c6d6c7fea44bcd36fdf235da8",
+    "externalId": "11f2046f0b3022b780e69ae9bbbc5a12",
+    "externalRoomId": "FJNS03",
+    "programmingDate": "2027-01-03",
+    "cinemaId": "fundacao-derby",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Derby",
+    "startsAt": "2027-01-03T22:00:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Leviticus-Ritual-de-Sangue/Fundacao-Joaquim-Nabuco/2027-01-03/11f2046f0b3022b780e69ae9bbbc5a12",
+    "movieId": "filme-velox-c08a2c015445e280ee222d823e2ab939"
+  },
+  {
     "id": "ingresso-61de3f65ecadeb0a5b22709caab7c202",
     "externalId": "88035298",
     "source": "ingresso",
@@ -8714,6 +7160,26 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
+  },
+  {
+    "id": "velox-533f432af6846a1471d713869fd44143",
+    "externalId": "11f2046f0b3022bd80e69ae9bbbc5a12",
+    "externalRoomId": "FJNS02",
+    "programmingDate": "2027-01-03",
+    "cinemaId": "fundacao-museu",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Museu",
+    "startsAt": "2027-01-03T22:10:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Sertao-Das-Nossas-Memorias/Fundacao-Joaquim-Nabuco/2027-01-03/11f2046f0b3022bd80e69ae9bbbc5a12",
+    "movieId": "filme-velox-c2b171e51895d874265c838b9ae884b6"
   },
   {
     "id": "ingresso-af641dd2f9c1b4e9dce3a2b376367506",
@@ -14560,6 +13026,26 @@
     "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
   },
   {
+    "id": "velox-aa9a5e2a9f57e874c45eaf52609699be",
+    "externalId": "11f2046f0b3022c380e69ae9bbbc5a12",
+    "externalRoomId": "FJNS01",
+    "programmingDate": "2027-01-05",
+    "cinemaId": "fundacao-porto",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Porto",
+    "startsAt": "2027-01-05T17:20:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Filhas-da-Noite/Fundacao-Joaquim-Nabuco/2027-01-05/11f2046f0b3022c380e69ae9bbbc5a12",
+    "movieId": "filme-velox-ca87d3fd0c19e2684500e439e9c907f8"
+  },
+  {
     "id": "ingresso-751cc6751446927183f4e77292aae07e",
     "externalId": "88035344",
     "source": "ingresso",
@@ -14805,6 +13291,26 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "velox-b2e1ab180cfc98d5a58bb37e8f8c362f",
+    "externalId": "11f2046f0b3022c980e69ae9bbbc5a12",
+    "externalRoomId": "FJNS02",
+    "programmingDate": "2027-01-05",
+    "cinemaId": "fundacao-museu",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Museu",
+    "startsAt": "2027-01-05T18:00:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Sertao-Das-Nossas-Memorias/Fundacao-Joaquim-Nabuco/2027-01-05/11f2046f0b3022c980e69ae9bbbc5a12",
+    "movieId": "filme-velox-c2b171e51895d874265c838b9ae884b6"
+  },
+  {
     "id": "ingresso-4a49651df31d499573cc5eecfd0335fb",
     "externalId": "88049223",
     "source": "ingresso",
@@ -14912,6 +13418,26 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
+  },
+  {
+    "id": "velox-c7a66e81e21ddc7c35799e18cad2fc49",
+    "externalId": "11f2046f0b3022cf80e69ae9bbbc5a12",
+    "externalRoomId": "FJNS03",
+    "programmingDate": "2027-01-05",
+    "cinemaId": "fundacao-derby",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Derby",
+    "startsAt": "2027-01-05T18:20:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/Fundacao-Joaquim-Nabuco/2027-01-05/11f2046f0b3022cf80e69ae9bbbc5a12",
+    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
     "id": "velox-d96f4700c5d780902b860f2322599198",
@@ -15358,6 +13884,26 @@
     "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
+    "id": "velox-4dd97248f5b0ca959cf2d818ab4ff4c3",
+    "externalId": "11f2046f0b3022d580e69ae9bbbc5a12",
+    "externalRoomId": "FJNS01",
+    "programmingDate": "2027-01-05",
+    "cinemaId": "fundacao-porto",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Porto",
+    "startsAt": "2027-01-05T19:30:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Minotauro/Fundacao-Joaquim-Nabuco/2027-01-05/11f2046f0b3022d580e69ae9bbbc5a12",
+    "movieId": "filme-velox-02928a17e96e11399549b95c72edc180"
+  },
+  {
     "id": "ingresso-d15687423712170470d036b416e5ca9c",
     "externalId": "88035389",
     "source": "ingresso",
@@ -15530,6 +14076,26 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
+  },
+  {
+    "id": "velox-ebcdb4ee4d796bffb618364352efd4a3",
+    "externalId": "11f2046f0b3022db80e69ae9bbbc5a12",
+    "externalRoomId": "FJNS02",
+    "programmingDate": "2027-01-05",
+    "cinemaId": "fundacao-museu",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Museu",
+    "startsAt": "2027-01-05T20:00:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Sertao-Das-Nossas-Memorias/Fundacao-Joaquim-Nabuco/2027-01-05/11f2046f0b3022db80e69ae9bbbc5a12",
+    "movieId": "filme-velox-c2b171e51895d874265c838b9ae884b6"
   },
   {
     "id": "ingresso-0f885c0da8cd2dcb2613e08ec6e98c28",
@@ -15732,6 +14298,26 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "velox-2ac84f3de067944f8b5f999727e69f1b",
+    "externalId": "11f2046f0b3022e180e69ae9bbbc5a12",
+    "externalRoomId": "FJNS03",
+    "programmingDate": "2027-01-05",
+    "cinemaId": "fundacao-derby",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Derby",
+    "startsAt": "2027-01-05T20:40:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Leviticus-Ritual-de-Sangue/Fundacao-Joaquim-Nabuco/2027-01-05/11f2046f0b3022e180e69ae9bbbc5a12",
+    "movieId": "filme-velox-c08a2c015445e280ee222d823e2ab939"
   },
   {
     "id": "ingresso-df0172f713a9be8b92c9884009a36313",
@@ -16382,6 +14968,46 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "velox-5080ab64e0a10eb01cd7e69c7f0bb9fe",
+    "externalId": "11f2046f0b3022e780e69ae9bbbc5a12",
+    "externalRoomId": "FJNS02",
+    "programmingDate": "2027-01-05",
+    "cinemaId": "fundacao-museu",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Museu",
+    "startsAt": "2027-01-05T22:00:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Os-Demonios/Fundacao-Joaquim-Nabuco/2027-01-05/11f2046f0b3022e780e69ae9bbbc5a12",
+    "movieId": "filme-velox-cb441b1a1b2b59f5193b25da77bddf62"
+  },
+  {
+    "id": "velox-aad204ff523e3fea1bf513970198028c",
+    "externalId": "11f2046f0b3022ed80e69ae9bbbc5a12",
+    "externalRoomId": "FJNS01",
+    "programmingDate": "2027-01-05",
+    "cinemaId": "fundacao-porto",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Porto",
+    "startsAt": "2027-01-05T22:00:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Filhas-da-Noite/Fundacao-Joaquim-Nabuco/2027-01-05/11f2046f0b3022ed80e69ae9bbbc5a12",
+    "movieId": "filme-velox-ca87d3fd0c19e2684500e439e9c907f8"
+  },
+  {
     "id": "ingresso-860322afb02e0847b5653c1659e7bae8",
     "externalId": "88065472",
     "source": "ingresso",
@@ -16468,6 +15094,26 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "velox-dc71a7947aa1b32bbb5b795f138eee08",
+    "externalId": "11f2046f0b3022f380e69ae9bbbc5a12",
+    "externalRoomId": "FJNS03",
+    "programmingDate": "2027-01-05",
+    "cinemaId": "fundacao-derby",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Derby",
+    "startsAt": "2027-01-05T22:30:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/Fundacao-Joaquim-Nabuco/2027-01-05/11f2046f0b3022f380e69ae9bbbc5a12",
+    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
     "id": "ingresso-3ece908e25784e600b50071956319f4e",
@@ -18562,6 +17208,26 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "velox-e47f819670717861752b54f3aa82b934",
+    "externalId": "11f2046f0b3022f980e69ae9bbbc5a12",
+    "externalRoomId": "FJNS01",
+    "programmingDate": "2027-01-06",
+    "cinemaId": "fundacao-porto",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Porto",
+    "startsAt": "2027-01-06T17:40:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Filhas-da-Noite/Fundacao-Joaquim-Nabuco/2027-01-06/11f2046f0b3022f980e69ae9bbbc5a12",
+    "movieId": "filme-velox-ca87d3fd0c19e2684500e439e9c907f8"
+  },
+  {
     "id": "ingresso-686441a837a2f24b12e6e88377a2b2ea",
     "externalId": "88035393",
     "source": "ingresso",
@@ -18584,6 +17250,26 @@
     "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
   },
   {
+    "id": "velox-39506189ffe6738057dc1eba8963c51c",
+    "externalId": "11f2046f0b3022ff80e69ae9bbbc5a12",
+    "externalRoomId": "FJNS02",
+    "programmingDate": "2027-01-06",
+    "cinemaId": "fundacao-museu",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Museu",
+    "startsAt": "2027-01-06T17:50:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Sertao-Das-Nossas-Memorias/Fundacao-Joaquim-Nabuco/2027-01-06/11f2046f0b3022ff80e69ae9bbbc5a12",
+    "movieId": "filme-velox-c2b171e51895d874265c838b9ae884b6"
+  },
+  {
     "id": "velox-39922e81e3d579d2682b4b753bfe912d",
     "externalId": "11f202e84cd6560180e69ae9bbbc5a12",
     "externalRoomId": "RSVS02",
@@ -18602,6 +17288,26 @@
     "status": "disponivel",
     "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Vingadores-Doutor-Destino/PMC-Moviemax-Rosa-e-Silva/2027-01-06/11f202e84cd6560180e69ae9bbbc5a12",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "velox-dd35b9995517882eac865db6492070b8",
+    "externalId": "11f2046f0b30230580e69ae9bbbc5a12",
+    "externalRoomId": "FJNS03",
+    "programmingDate": "2027-01-06",
+    "cinemaId": "fundacao-derby",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Derby",
+    "startsAt": "2027-01-06T17:50:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/Fundacao-Joaquim-Nabuco/2027-01-06/11f2046f0b30230580e69ae9bbbc5a12",
+    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
     "id": "ingresso-10afc92946f1d32799bc54669f038729",
@@ -19333,6 +18039,46 @@
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
   },
   {
+    "id": "velox-87afdbf3ee38bb6c01f3503e744fd94f",
+    "externalId": "11f2046f0b30231180e69ae9bbbc5a12",
+    "externalRoomId": "FJNS01",
+    "programmingDate": "2027-01-06",
+    "cinemaId": "fundacao-porto",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Porto",
+    "startsAt": "2027-01-06T19:50:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Filhas-da-Noite/Fundacao-Joaquim-Nabuco/2027-01-06/11f2046f0b30231180e69ae9bbbc5a12",
+    "movieId": "filme-velox-ca87d3fd0c19e2684500e439e9c907f8"
+  },
+  {
+    "id": "velox-8c66f3da5a28b37b9533c9bb073124b1",
+    "externalId": "11f2046f0b30230b80e69ae9bbbc5a12",
+    "externalRoomId": "FJNS02",
+    "programmingDate": "2027-01-06",
+    "cinemaId": "fundacao-museu",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Museu",
+    "startsAt": "2027-01-06T19:50:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Os-Demonios/Fundacao-Joaquim-Nabuco/2027-01-06/11f2046f0b30230b80e69ae9bbbc5a12",
+    "movieId": "filme-velox-cb441b1a1b2b59f5193b25da77bddf62"
+  },
+  {
     "id": "ingresso-d97daedcb5711ea0cd618dd8c7a3de7d",
     "externalId": "88066995",
     "source": "ingresso",
@@ -19418,6 +18164,26 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "velox-2c5abffef428abaad8d5263defb83354",
+    "externalId": "11f2046f0b30231780e69ae9bbbc5a12",
+    "externalRoomId": "FJNS03",
+    "programmingDate": "2027-01-06",
+    "cinemaId": "fundacao-derby",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Derby",
+    "startsAt": "2027-01-06T20:10:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Covarde/Fundacao-Joaquim-Nabuco/2027-01-06/11f2046f0b30231780e69ae9bbbc5a12",
+    "movieId": "filme-velox-4813c56f9f578d5fc3e3bf41dace78a8"
   },
   {
     "id": "ingresso-1d583157477f2a0764c2cd32ea133098",
@@ -20248,6 +19014,46 @@
     "movieId": "filme-ingresso-71a77e2d44ad7c4451bd236134782db6"
   },
   {
+    "id": "velox-6e9529caee26e49e8a35b7bd832f609f",
+    "externalId": "11f2046f0b30231d80e69ae9bbbc5a12",
+    "externalRoomId": "FJNS02",
+    "programmingDate": "2027-01-06",
+    "cinemaId": "fundacao-museu",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Museu",
+    "startsAt": "2027-01-06T22:00:00.000Z",
+    "language": "nacional",
+    "attributes": [
+      "Nacional",
+      "NAC",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/O-Sertao-Das-Nossas-Memorias/Fundacao-Joaquim-Nabuco/2027-01-06/11f2046f0b30231d80e69ae9bbbc5a12",
+    "movieId": "filme-velox-c2b171e51895d874265c838b9ae884b6"
+  },
+  {
+    "id": "velox-a5b3afa0c8427c04d786e520148907a8",
+    "externalId": "11f2046f0b30232380e69ae9bbbc5a12",
+    "externalRoomId": "FJNS01",
+    "programmingDate": "2027-01-06",
+    "cinemaId": "fundacao-porto",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Porto",
+    "startsAt": "2027-01-06T22:00:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Minotauro/Fundacao-Joaquim-Nabuco/2027-01-06/11f2046f0b30232380e69ae9bbbc5a12",
+    "movieId": "filme-velox-02928a17e96e11399549b95c72edc180"
+  },
+  {
     "id": "ingresso-1db18daa59f7f1fb2ac1cdb5af3f3385",
     "externalId": "88065487",
     "source": "ingresso",
@@ -20312,6 +19118,26 @@
     "preSale": false,
     "status": "disponivel",
     "movieId": "filme-ingresso-c22782acc2cbcfd1cbbef12b67b582dc"
+  },
+  {
+    "id": "velox-2a47cef3779b1fe4d9fd6868dbd201b7",
+    "externalId": "11f2046f0b30232980e69ae9bbbc5a12",
+    "externalRoomId": "FJNS03",
+    "programmingDate": "2027-01-06",
+    "cinemaId": "fundacao-derby",
+    "source": "velox",
+    "auditorium": "Cinema da Fundação/Derby",
+    "startsAt": "2027-01-06T22:30:00.000Z",
+    "language": "legendado",
+    "attributes": [
+      "Legendado",
+      "LEG",
+      "Poltrona Numerada",
+      "NUMERADA"
+    ],
+    "status": "disponivel",
+    "bookingUrl": "https://www.veloxtickets.com/Portal/Ingressos/Cinema/Recife/Leviticus-Ritual-de-Sangue/Fundacao-Joaquim-Nabuco/2027-01-06/11f2046f0b30232980e69ae9bbbc5a12",
+    "movieId": "filme-velox-c08a2c015445e280ee222d823e2ab939"
   },
   {
     "id": "ingresso-79e40791c81c403d98a34f54726c43f6",

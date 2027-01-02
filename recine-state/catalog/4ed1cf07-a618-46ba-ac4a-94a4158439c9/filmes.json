@@ -2675,25 +2675,28 @@
     "id": "filme-ingresso-cb22501602089fad25893ea08a4e4bb2",
     "title": "A Margem Do Rio",
     "originalTitle": "A Margem do Rio",
-    "durationMinutes": 119,
-    "classification": "18",
-    "releaseYear": 2026,
+    "externalIds": {
+      "velox": "100276",
+      "ingresso": "33735"
+    },
+    "tmdbId": 1405205,
     "genres": [
       "Drama",
       "Suspense"
     ],
     "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/a-margem-do-rio/4de939d9-9d26-4fed-bcbc-9b0de4cbe363.webp",
+    "trailerUrl": "https://www.youtube.com/embed/rxIVGLrbYl8?enablejsapi=1",
+    "durationMinutes": 119,
+    "classification": "18",
+    "releaseDate": "2027-01-07",
+    "providerPosterUrl": "https://ingresso-a.akamaihd.net/prd/img/movie/a-margem-do-rio/4de939d9-9d26-4fed-bcbc-9b0de4cbe363.webp",
+    "releaseYear": 2026,
     "productionCountries": [
       "BR",
       "DE"
     ],
     "isNational": true,
     "backdrop": "https://ingresso-a.akamaihd.net/prd/img/movie/a-margem-do-rio/50b81f48-0bca-49bd-ae09-00c1e7b923ad.webp",
-    "providerPosterUrl": "https://ingresso-a.akamaihd.net/prd/img/movie/a-margem-do-rio/4de939d9-9d26-4fed-bcbc-9b0de4cbe363.webp",
-    "externalIds": {
-      "ingresso": "33735"
-    },
-    "tmdbId": 1405205,
     "imdbId": "tt33037670",
     "tmdbOriginalTitle": "A Margem do Rio",
     "synopsis": "Izaquiel passa os dias trabalhando como auxiliar de limpeza numa igreja evangélica do Recife e as noites no mangue às margens do rio, onde busca encontros clandestinos com outros homens. É nesse território perigoso e sedutor que ele conhece Jeremias, um pescador enigmático e magnético. Quando uma onda de ataques brutais passa a ameaçar essa comunidade secreta, Jeremias leva Izaquiel ao coração do manguezal, onde realidade e mito se confundem.",
@@ -2712,7 +2715,10 @@
         "publishedAt": "2026-09-29T10:36:10.000Z"
       }
     ],
-    "voteCount": 0
+    "voteCount": 0,
+    "aliasIds": [
+      "filme-velox-ff1b6297f6e1abf0d8c9cd86e53a655c"
+    ]
   },
   {
     "id": "filme-ingresso-f12287dffe78f264266d6a8d28a72436",
@@ -3675,6 +3681,94 @@
     ]
   },
   {
+    "id": "filme-velox-02928a17e96e11399549b95c72edc180",
+    "title": "Minotauro",
+    "originalTitle": "Minotaur",
+    "externalIds": {
+      "velox": "98054"
+    },
+    "tmdbId": 848700,
+    "genres": [
+      "Drama"
+    ],
+    "poster": "https://img.veloxtickets.com/content/titulos/evento/minotauro_98054_evento.webp?26112422",
+    "trailerUrl": "https://www.youtube.com/embed/jhl2ACX_jlA?si=2yRfOMc8hrwlASNs&enablejsapi=1",
+    "durationMinutes": 141,
+    "classification": "14",
+    "releaseDate": "2026-12-03",
+    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/minotauro_98054_evento.webp?26112422",
+    "imdbId": "tt37118301",
+    "tmdbOriginalTitle": "Minotaure",
+    "synopsis": "Rússia, 2022. Quando Gleb, um diretor de empresa bem-sucedido, se vê sitiado por pressões corporativas crescentes e por um mundo cada vez mais instável, o colapso de sua vida cuidadosamente organizada acelera rumo à violência.",
+    "originalReleaseYear": 2026,
+    "tmdbOriginalReleaseDate": "2026-10-14",
+    "tmdbInternationalReleaseDate": "2026-05-20",
+    "tmdbBrazilianReleaseDate": "2026-12-03",
+    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/3MMxmWhcGJTboXgw6HMAgwbvWuA.jpg",
+    "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/7XH2vaVsishBS0GuCgO3bOXfCaB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
+    "tmdbVideos": [
+      {
+        "key": "wdFIMrC4oW8",
+        "name": "Official HD Trailer [Subtitled]",
+        "type": "Trailer",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-09-24T07:21:42.000Z"
+      },
+      {
+        "key": "hTHeFP0mcuk",
+        "name": "Official Trailer [Subtitled]",
+        "type": "Trailer",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-09-14T14:18:30.000Z"
+      },
+      {
+        "key": "SPt8dTtaajY",
+        "name": "Official Clip [Subtitled]",
+        "type": "Clip",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-11-04T14:47:55.000Z"
+      },
+      {
+        "key": "C44DygNLWEY",
+        "name": "Andrey Zvyagintsev and Iris Lebedeva on Minotaur",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-10-08T22:39:23.000Z"
+      },
+      {
+        "key": "otdheyKxko4",
+        "name": "Andrey Zvyagintsev and Iris Lebedeva on Minotaur",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-10-05T18:56:11.000Z"
+      },
+      {
+        "key": "xXJYasEPpMk",
+        "name": "Clip [Subtitled]",
+        "type": "Clip",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-05-11T14:01:45.000Z"
+      }
+    ],
+    "score": 7.273,
+    "voteCount": 75,
+    "productionCountries": [
+      "FR",
+      "LV",
+      "US",
+      "CH",
+      "DE"
+    ],
+    "isNational": false
+  },
+  {
     "id": "filme-velox-2c184b3f5e00bf583c8ff61327618867",
     "title": "Tudo Pode Ser Visto",
     "originalTitle": "You Can See Everything",
@@ -4007,5 +4101,435 @@
       "QA"
     ],
     "isNational": true
+  },
+  {
+    "id": "filme-velox-c08a2c015445e280ee222d823e2ab939",
+    "title": "Leviticus: Ritual de Sangue",
+    "originalTitle": "Leviticus",
+    "poster": "https://img.veloxtickets.com/content/titulos/evento/leviticus-ritual-de-sangue_95834_evento.webp?26102144",
+    "trailerUrl": "https://www.youtube.com/embed/R2XxQdMiB-0?si=5_GZ-SqReVadw3sD&enablejsapi=1",
+    "durationMinutes": 88,
+    "classification": "16",
+    "genres": [
+      "Terror"
+    ],
+    "productionCountries": [
+      "AU",
+      "US"
+    ],
+    "isNational": false,
+    "releaseDate": "2026-11-26",
+    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/leviticus-ritual-de-sangue_95834_evento.webp?26102144",
+    "externalIds": {
+      "velox": "95834"
+    },
+    "tmdbId": 1564614,
+    "imdbId": "tt39143902",
+    "tmdbOriginalTitle": "Leviticus",
+    "synopsis": "Dois adolescentes precisam escapar de um monstro violento capaz de se transformar na pessoa que a vítima mais deseja no mundo. Por estarem apaixonados, a criatura assume a aparência de um para atrair o outro, transformando o afeto em uma armadilha de sobrevivência.",
+    "originalReleaseYear": 2026,
+    "tmdbOriginalReleaseDate": "2026-06-17",
+    "tmdbInternationalReleaseDate": "2026-01-23",
+    "tmdbBrazilianReleaseDate": "2026-11-26",
+    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/5M2dI8TJeRNY3Aeidhp3Ujrb3aI.jpg",
+    "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ekFr4AyEpwyIHK1R3VOYDXN2PqL.jpg",
+    "tmdbVideos": [
+      {
+        "key": "WXuK0vlFxII",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-04-22T16:00:59.000Z"
+      },
+      {
+        "key": "SAbdJ64fa8M",
+        "name": "Deliverance Clip",
+        "type": "Clip",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-06-16T21:32:54.000Z"
+      },
+      {
+        "key": "yaDmMc1nRN8",
+        "name": "Adrian Chiarella, Joe Bird, and Stacy Clausen on Leviticus",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-04-10T22:23:21.000Z"
+      },
+      {
+        "key": "iAirBVlk2-A",
+        "name": "Meet the Artist 2026: Adrian Chiarella on “Leviticus”",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2025-12-31T18:12:57.000Z"
+      }
+    ],
+    "score": 6.844,
+    "voteCount": 719
+  },
+  {
+    "id": "filme-velox-c2b171e51895d874265c838b9ae884b6",
+    "title": "O Sertão Das Nossas Memórias",
+    "originalTitle": "O sertão das nossas memórias",
+    "poster": "https://img.veloxtickets.com/content/titulos/evento/o-sertao-das-nossas-memorias_98070_evento.webp?26112737",
+    "trailerUrl": "https://www.youtube.com/embed/fld_Rgm4MH4?si=BTtgKvlx-jwCA4Ja&enablejsapi=1",
+    "durationMinutes": 100,
+    "classification": "14",
+    "genres": [
+      "Documentario"
+    ],
+    "productionCountries": [
+      "BR"
+    ],
+    "isNational": true,
+    "releaseDate": "2026-12-10",
+    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/o-sertao-das-nossas-memorias_98070_evento.webp?26112737",
+    "externalIds": {
+      "velox": "98070"
+    },
+    "tmdbId": 1758974,
+    "tmdbOriginalTitle": "O Sertão das Nossas Memórias",
+    "synopsis": "Road movie que viaja do Rio de Janeiro ao sertão da Bahia. Com a ajuda de três sobreviventes, a produção revisita um massacre de 1971, ocorrido sob a ditadura militar. O ataque tirou a vida do capitão Carlos Lamarca — inimigo público número um do regime — e de José Campos Barreto (Zequinha), líder comunitário e ex-dirigente de uma das raras greves operárias após o golpe militar. Após anos de medo e esquecimento, as cidades da tragédia hoje homenageiam ambos os homens.",
+    "originalReleaseYear": 2026,
+    "tmdbOriginalReleaseDate": "2026-10-02",
+    "tmdbInternationalReleaseDate": "2026-12-05",
+    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/pxWKguXRwFBsAsQpuWjzYkxKnxv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/86QvHLkKW0x3pMF3Dc3NSudD62J.jpg",
+    "tmdbVideos": [],
+    "voteCount": 0
+  },
+  {
+    "id": "filme-velox-ca87d3fd0c19e2684500e439e9c907f8",
+    "title": "Filhas da Noite",
+    "originalTitle": "Filhas da Noite",
+    "externalIds": {
+      "velox": "98080"
+    },
+    "tmdbId": 1398369,
+    "genres": [
+      "Documentario"
+    ],
+    "poster": "https://img.veloxtickets.com/content/titulos/evento/filhas-da-noite_98080_evento.webp?26115228",
+    "trailerUrl": "https://www.youtube.com/embed/5eVr7WpmdM8?si=tniDJezxYCuV648z&enablejsapi=1",
+    "durationMinutes": 110,
+    "classification": "14",
+    "releaseDate": "2026-12-17",
+    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/filhas-da-noite_98080_evento.webp?26115228",
+    "imdbId": "tt33428316",
+    "tmdbOriginalTitle": "Filhas da Noite",
+    "synopsis": "Refletidas por um globo espelhado, seis ícones das noites pernambucanas revisitam seus passados e revivem suas mais íntimas memórias. Pioneiras de uma revolução ainda em curso, elas são e sempre serão Filhas da Noite.",
+    "originalReleaseYear": 2024,
+    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/ig1MXAKSAOt45aqkXllH3CGIVwg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qISon0bpbgizDlwqkSGATTRWBxU.jpg",
+    "tmdbVideos": [],
+    "voteCount": 0,
+    "productionCountries": [
+      "BR"
+    ],
+    "isNational": true
+  },
+  {
+    "id": "filme-velox-cb441b1a1b2b59f5193b25da77bddf62",
+    "title": "Os Demônios",
+    "originalTitle": "The Devils",
+    "externalIds": {
+      "velox": "99732"
+    },
+    "tmdbId": 31767,
+    "genres": [
+      "Drama"
+    ],
+    "poster": "https://img.veloxtickets.com/content/titulos/evento/os-demonios_99732_evento.webp?26111222",
+    "durationMinutes": 111,
+    "classification": "18",
+    "releaseDate": "2026-12-04",
+    "providerPosterUrl": "https://img.veloxtickets.com/content/titulos/evento/os-demonios_99732_evento.webp?26111222",
+    "imdbId": "tt0066993",
+    "tmdbOriginalTitle": "The Devils",
+    "synopsis": "Ambientado durante o violento regime católico que tomava conta da França nos idos de 1631, parte da suposta possessão de uma madre-superiora cujas fantasias sexuais com o mais proeminente padre do vilarejo de Loudon resulta num dos mais sangrentos episódios daquela era.",
+    "originalReleaseYear": 1971,
+    "tmdbOriginalReleaseDate": "1971-07-16",
+    "tmdbInternationalReleaseDate": "1971-07-16",
+    "tmdbBrazilianReleaseDate": "2026-12-03",
+    "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/8pL9MIyfqhQSwAATOz7U7tBF1Z1.jpg",
+    "tmdbFallbackPosterUrl": "https://image.tmdb.org/t/p/w500/iwXVHuKQP4kwGZTkl4uSWieTyb2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=z_LVe_dUWKg",
+    "tmdbVideos": [
+      {
+        "key": "z_LVe_dUWKg",
+        "name": "Ken Russell's The Devils | UK trailer | In cinemas 30 October | BFI",
+        "type": "Trailer",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-09-16T14:52:39.000Z"
+      },
+      {
+        "key": "ImeXlanF3iY",
+        "name": "Official Restoration Trailer",
+        "type": "Trailer",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-08-13T16:00:21.000Z"
+      },
+      {
+        "key": "smxb496d04s",
+        "name": "Official Vertical Restoration Trailer",
+        "type": "Trailer",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-08-13T16:00:03.000Z"
+      },
+      {
+        "key": "eCF2S3vchE4",
+        "name": "Trailer",
+        "type": "Trailer",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2012-02-20T16:04:44.000Z"
+      },
+      {
+        "key": "CsR3fFTBstU",
+        "name": "Sin can be caught as easily as the plague.",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-10-19T17:56:09.000Z"
+      },
+      {
+        "key": "GONP326qJf8",
+        "name": "Now Playing In Theaters",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-10-17T18:00:58.000Z"
+      },
+      {
+        "key": "08QrN8H4nz0",
+        "name": "Now Playing In Theaters",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-10-16T22:33:39.000Z"
+      },
+      {
+        "key": "jfADVGeS2xs",
+        "name": "Vanessa Redgrave and Mark Kermode at the UK premiere of KEN RUSSELL’S THE DEVILS",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-10-11T16:53:21.000Z"
+      },
+      {
+        "key": "FuNo0m8TG44",
+        "name": "In Theaters October 16",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-10-07T17:38:43.000Z"
+      },
+      {
+        "key": "aHZegQw6XM8",
+        "name": "From script to screen.",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-10-06T16:52:33.000Z"
+      },
+      {
+        "key": "B7mYqzC8siQ",
+        "name": "Mark Kermode on Ken Russell's The Devils",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-09-28T03:04:36.000Z"
+      },
+      {
+        "key": "oD8VZcYuI-M",
+        "name": "The first ever standee for KEN RUSSELL’S THE DEVILS: 666 pounds and a motion-activated sound chip.",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-09-25T20:06:00.000Z"
+      },
+      {
+        "key": "Ou7W7z8q_vI",
+        "name": "Guillermo del Toro on the uncompromising spirit of Ken Russell.",
+        "type": "Featurette",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-09-22T02:04:33.000Z"
+      },
+      {
+        "key": "UHgFXc0qsoc",
+        "name": "Official Promo - Before & After The Restoration",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-09-10T16:05:05.000Z"
+      },
+      {
+        "key": "LqEU4XyxGc0",
+        "name": "Official Teaser - Pray For Us All",
+        "type": "Teaser",
+        "official": true,
+        "language": "en",
+        "publishedAt": "2026-06-22T16:00:08.000Z"
+      },
+      {
+        "key": "la-WjWnNlwI",
+        "name": "The Real Story Was Even Harder to Watch | The Devils (1971)",
+        "type": "Featurette",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2026-11-19T17:56:37.000Z"
+      },
+      {
+        "key": "_-VGnSkAIhE",
+        "name": "A Most Blasphemous Film: Ken Russell's The Devils",
+        "type": "Featurette",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2024-11-17T20:47:05.000Z"
+      },
+      {
+        "key": "gzPjt-_DpCQ",
+        "name": "William Friedkin on The Devils",
+        "type": "Featurette",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2024-07-15T00:08:43.000Z"
+      },
+      {
+        "key": "ZL6Pr5fUTjI",
+        "name": "Frustrated Nuns of Ken Russell's The Devils 1971 with Vanessa Redgrave and Oliver Reed",
+        "type": "Clip",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2020-11-19T22:57:13.000Z"
+      },
+      {
+        "key": "sgLEBjcPulw",
+        "name": "Intro sequence",
+        "type": "Clip",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2020-07-16T02:10:31.000Z"
+      },
+      {
+        "key": "G9QUMzhcq7g",
+        "name": "On Set Footage",
+        "type": "Behind the Scenes",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2019-02-28T12:13:28.000Z"
+      },
+      {
+        "key": "-kEMK5Kd1nQ",
+        "name": "Director of The Devils 1971",
+        "type": "Behind the Scenes",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2019-02-28T09:45:06.000Z"
+      },
+      {
+        "key": "OtUlFe9epns",
+        "name": "TORTURE CHAMBER",
+        "type": "Clip",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2018-09-20T20:59:25.000Z"
+      },
+      {
+        "key": "Z2yRFymdJuc",
+        "name": "Grandier's Bone (Deleted Scene)",
+        "type": "Clip",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2018-05-16T10:30:13.000Z"
+      },
+      {
+        "key": "1ACQo3KII_o",
+        "name": "Aldous Huxley - On the devils of Loudon and historical philosophical writting",
+        "type": "Featurette",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2017-09-04T09:09:16.000Z"
+      },
+      {
+        "key": "hAY6TFTAmQg",
+        "name": "Kermode Uncut: What To Do About The Devils",
+        "type": "Featurette",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2014-12-16T13:25:40.000Z"
+      },
+      {
+        "key": "JReEgkvSj5U",
+        "name": "Remain Nameless",
+        "type": "Clip",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2013-10-22T21:10:34.000Z"
+      },
+      {
+        "key": "pWlq5YC6V38",
+        "name": "Seven Devils",
+        "type": "Clip",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2013-10-22T19:17:01.000Z"
+      },
+      {
+        "key": "Xeg1yIvalSo",
+        "name": "Hell on Earth   The Desecration & Resurrection of The Devils 2004",
+        "type": "Featurette",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2012-11-13T05:55:44.000Z"
+      },
+      {
+        "key": "hB3GcSSovTk",
+        "name": "Director of Devils",
+        "type": "Featurette",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2012-08-25T08:07:32.000Z"
+      },
+      {
+        "key": "OZtmDhKmvdk",
+        "name": "Dudley Sutton on Ken Russell's The Devils at the Cinema Museum (2011)",
+        "type": "Featurette",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2012-03-17T22:14:38.000Z"
+      },
+      {
+        "key": "0Y52KZqzjVs",
+        "name": "Oliver Reed discusses The Devils",
+        "type": "Featurette",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2011-11-28T15:06:41.000Z"
+      },
+      {
+        "key": "9d_6k_Tm9ws",
+        "name": "Ken Russell on The Devils (1 of 3)",
+        "type": "Behind the Scenes",
+        "official": false,
+        "language": "en",
+        "publishedAt": "2010-09-03T03:59:17.000Z"
+      }
+    ],
+    "score": 7.536,
+    "voteCount": 528,
+    "productionCountries": [
+      "GB"
+    ],
+    "isNational": false
   }
 ]

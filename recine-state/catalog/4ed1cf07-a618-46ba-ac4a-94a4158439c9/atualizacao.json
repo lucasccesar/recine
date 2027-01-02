@@ -1,22 +1,21 @@
 {
-  "updatedAt": "2027-01-01T20:53:28.901Z",
+  "updatedAt": "2027-01-02T13:46:35.811Z",
   "coverage": {
-    "start": "2027-01-01",
+    "start": "2027-01-02",
     "end": "2027-01-27"
   },
   "sources": {
     "ingresso": {
       "status": "ok",
-      "updatedAt": "2027-01-01T20:53:28.901Z"
+      "updatedAt": "2027-01-02T13:46:35.811Z"
     },
     "velox": {
-      "status": "partial",
-      "updatedAt": "2026-12-30T13:46:33.061Z"
+      "status": "ok",
+      "updatedAt": "2027-01-02T13:46:35.811Z"
     }
   },
   "mock": false,
   "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04",
@@ -32,13 +31,13 @@
     "2027-01-27"
   ],
   "collection": {
-    "attemptedAt": "2027-01-01T20:53:28.901Z",
+    "attemptedAt": "2027-01-02T13:46:35.811Z",
     "requests": {
       "ingresso": {
         "programming": 6
       },
       "velox": {
-        "programming": 7
+        "programming": 9
       }
     },
     "scopes": {
@@ -46,7 +45,6 @@
         {
           "target": "cinemark-riomar",
           "dates": [
-            "2027-01-01",
             "2027-01-02",
             "2027-01-03",
             "2027-01-04",
@@ -62,12 +60,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 246
+          "sessions": 230
         },
         {
           "target": "uci-shopping-recife",
           "dates": [
-            "2027-01-01",
             "2027-01-02",
             "2027-01-03",
             "2027-01-04",
@@ -83,12 +80,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 188
+          "sessions": 170
         },
         {
           "target": "uci-recife-de-lux",
           "dates": [
-            "2027-01-01",
             "2027-01-02",
             "2027-01-03",
             "2027-01-04",
@@ -96,12 +92,11 @@
             "2027-01-06"
           ],
           "status": "ok",
-          "sessions": 79
+          "sessions": 72
         },
         {
           "target": "uci-tacaruna",
           "dates": [
-            "2027-01-01",
             "2027-01-02",
             "2027-01-03",
             "2027-01-04",
@@ -117,12 +112,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 185
+          "sessions": 170
         },
         {
           "target": "uci-plaza",
           "dates": [
-            "2027-01-01",
             "2027-01-02",
             "2027-01-03",
             "2027-01-04",
@@ -138,12 +132,11 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 122
+          "sessions": 113
         },
         {
           "target": "kinoplex-boa-vista",
           "dates": [
-            "2027-01-01",
             "2027-01-02",
             "2027-01-03",
             "2027-01-04",
@@ -159,37 +152,58 @@
             "2027-01-27"
           ],
           "status": "ok",
-          "sessions": 131
+          "sessions": 124
         }
       ],
       "velox": [
         {
           "target": "FJN",
-          "date": "2027-01-01",
-          "dates": [],
-          "status": "error",
-          "sessions": 0,
-          "error": "Velox retornou outra data no seletor: 2027-01-02"
-        },
-        {
-          "target": "RSV",
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "dates": [
-            "2027-01-01",
             "2027-01-02",
             "2027-01-03",
-            "2027-01-04",
             "2027-01-05",
             "2027-01-06"
           ],
           "status": "ok",
-          "sessions": 14
+          "sessions": 9
+        },
+        {
+          "target": "FJN",
+          "date": "2027-01-03",
+          "dates": [
+            "2027-01-03"
+          ],
+          "status": "ok",
+          "sessions": 9
+        },
+        {
+          "target": "FJN",
+          "date": "2027-01-05",
+          "dates": [
+            "2027-01-05"
+          ],
+          "status": "ok",
+          "sessions": 9
+        },
+        {
+          "target": "FJN",
+          "date": "2027-01-06",
+          "dates": [
+            "2027-01-06"
+          ],
+          "status": "ok",
+          "sessions": 9
         },
         {
           "target": "RSV",
           "date": "2027-01-02",
           "dates": [
-            "2027-01-02"
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06"
           ],
           "status": "ok",
           "sessions": 14
@@ -232,7 +246,7 @@
         }
       ]
     },
-    "duplicateFilms": 6,
+    "duplicateFilms": 7,
     "duplicateSessions": 0,
     "retainedSessions": 0
   },
@@ -307,6 +321,20 @@
         "field": "durationMinutes",
         "ingresso": 127,
         "velox": 128
+      },
+      {
+        "movieId": "filme-ingresso-cb22501602089fad25893ea08a4e4bb2",
+        "title": "A Margem Do Rio",
+        "field": "durationMinutes",
+        "ingresso": 119,
+        "velox": 117
+      },
+      {
+        "movieId": "filme-ingresso-cb22501602089fad25893ea08a4e4bb2",
+        "title": "A Margem Do Rio",
+        "field": "releaseYear",
+        "ingresso": 2026,
+        "velox": 2027
       }
     ],
     "excludedEvents": []
@@ -314,16 +342,30 @@
   "tmdb": {
     "status": "ok",
     "requests": {
-      "search": 0,
-      "details": 0
+      "search": 3,
+      "details": 2
     },
-    "matched": 11,
+    "matched": 16,
     "ambiguous": 0,
     "unmatched": 0,
     "unchecked": 0,
     "special": 0,
-    "cached": 11,
-    "filled": {},
+    "cached": 14,
+    "filled": {
+      "imdbId": 4,
+      "synopsis": 5,
+      "tmdbOriginalTitle": 5,
+      "originalReleaseYear": 5,
+      "backdrop": 5,
+      "tmdbPosterUrl": 5,
+      "tmdbFallbackPosterUrl": 3,
+      "tmdbVideos": 5,
+      "score": 3,
+      "voteCount": 5,
+      "productionCountries": 5,
+      "tmdbId": 2,
+      "trailerUrl": 1
+    },
     "errors": [],
     "review": []
   }
